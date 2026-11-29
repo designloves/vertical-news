@@ -232,5 +232,11 @@
     "sha": "c8b2a9ada0a2",
     "duration": 125.5,
     "voice": "bf_emma"
+  },
+  "2026-11-29": {
+    "file": "2026-11-29.mp3",
+    "sha": "75393fca7d62",
+    "duration": 213.8,
+    "voice": "bf_emma"
   }
 }
