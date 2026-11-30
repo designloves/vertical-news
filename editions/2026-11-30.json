@@ -1,408 +1,47 @@
 {
  "date": "2026-11-30",
  "weekday": "Monday",
- "covers": "Fri 27 – Mon 30 Nov",
- "glance": "Japan set out plans to inspect and fine frontier AI providers, naming ChatGPT and Claude as examples, and US Black Friday online sales hit a record 13.1 billion dollars as AI-referred shopping grew. In cars and bearings, SKF Vertevo lists in Stockholm on Tuesday, MG will stop building petrol-only cars for China from 2027, and Bolt, Pony.ai and Stellantis began a Level 4 robotaxi pilot in Luxembourg.",
- "brief": "Good morning. Here is Vertical News for Monday the thirtieth of November, covering the weekend from Friday. Our top story: Japan has set out plans to tighten its AI law. Providers of powerful AI services, with ChatGPT and Claude named as examples, would have to guard against misuse such as cyberattacks and report serious incidents. The government could issue orders, carry out on-site inspections and impose penalties, with a bill expected in 2027. In the US, Black Friday online sales reached a record thirteen point one billion dollars, up about eleven percent, and traffic from AI tools converted much better than a year ago. Salesforce says one in five shoppers now starts in an AI tool, but few let an agent buy for them. In bearings, SKF's automotive business, SKF Vertevo, starts trading in Stockholm on Tuesday. Analysts value it at seven to ten billion kronor and expect some early selling by index funds. In the car industry, SAIC's MG will stop building petrol-only cars for China from January 2027. Bolt, Pony dot A I and Stellantis started a Level 4 robotaxi pilot in Luxembourg with a safety operator on board. UK car output rose for a third month, but the SMMT warns of a tariff risk from EU rules of origin. CATL added a one hundred kilowatt-hour swappable battery, and Audi's China brand filed its first range-extender model. In AI, Elon Musk says Google wants to rent more computing power from SpaceX, and three amateurs used code written by Claude to find a possible dwarf planet. For product teams, the AI app builder Rocket will shut down at the end of December, and Replit added a review queue for agent work. Finally, Siemens' Americas automation chief rejected claims that AI will empty factories, and Angel Robotics launched a robot platform with a safety layer between the AI and the motors.",
+ "covers": "Fri 27 – Sun 29 Nov",
+ "glance": "Euro 7 began applying to new car and van type approvals in the EU on Sunday, the same weekend Renault's chief executive said EU rules could add 6,000 euros to each car by 2030. Brussels and Berlin are also softening and extending EV policy, and Google's new rules for how AI agents reach Gmail and Drive are drawing pushback from developers.",
+ "brief": "Here is Vertical News for Monday the thirtieth of November, covering the weekend. The big regulatory moment: Euro 7 started applying on Sunday to new types of cars and light vans seeking EU approval. For the first time, the rules cap brake dust, starting at seven milligrams per kilometre, and require electric car batteries to keep eighty percent of their capacity after five years or one hundred thousand kilometres. All new cars must comply a year from now. On the same weekend, Renault's chief executive François Provost said EU rules since 2020 have added about three thousand euros per car, and could reach six thousand by 2030. He wants a ten-year pause on new requirements. For digital teams, Google's new rules for AI agents are drawing criticism. From February, agents must reach Gmail, Drive and Calendar through Google's own MCP servers or command-line tool, and heavier use will be billed from April. In other news, EU governments are leaning towards voluntary, not binding, targets for electric company cars. Germany's Bundestag voted to extend electric vehicle privileges to 2035 and to tighten the rules for plug-in hybrids. Volkswagen is fighting a one point two billion dollar tax demand in India and says rivals import parts the same way. Fitch kept Stellantis at BBB with a negative outlook. Volkswagen's new small electric cars now have waits of up to twenty-one months. And Siemens launched a fifteen-hundred-volt contactor for megawatt truck charging.",
  "stories": [
-  {
-   "cat": "gen",
-   "top": true,
-   "date": "27 Nov",
-   "headline": "Japan plans inspections and penalties for frontier AI providers, naming ChatGPT and Claude as examples",
-   "why": "A second binding regime next to the EU AI Act will shape the security and incident terms of the models European product teams build on.",
-   "source": "Jiji Press · Nikkei",
-   "body": [
-    "On 27 November, the Japanese government's AI Strategy Expert Council published the outline of an amendment to the country's AI Promotion Act. The current law, passed in May 2025, mainly encourages AI use and has no penalties, and critics have said it leaves the government with little real authority. Jiji Press reports that the outline names ChatGPT and Claude as examples of the high-performance services it would cover, and foreign providers would be included.",
-    "Covered providers would have to take steps against misuse such as AI-powered cyberattacks and report serious incidents to the government. Enforcement would step up from recommendations to formal orders, and ignoring an order would bring penalties. Nikkei reports that ministries could carry out on-site inspections of companies with weak safeguards and that fines could reach 100 million yen, about 0.6 million euros. Jiji does not give an amount, so that figure is less certain. The bill is expected to go to the Diet in 2027, and the threshold for which firms are covered is still open.",
-    "For European teams, this adds Japan to the places where model suppliers must document safeguards and report incidents. Expect these duties to show up in vendor contracts and API terms."
-   ],
-   "links": [
-    {
-     "label": "Jiji Press",
-     "url": "https://www.jiji.com/jc/article?k=2026112700977&g=pol&m=rss"
-    },
-    {
-     "label": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-firms-with-poor-safeguards-face-inspections-under-japan-draft-law"
-    },
-    {
-     "label": "Nikkei (Japanese)",
-     "url": "https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000/"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "top": true,
-   "date": "27–29 Nov",
-   "headline": "US Black Friday online sales reach a record 13.1 billion dollars as AI-referred shopping grows",
-   "why": "Shoppers increasingly start in AI tools, so product pages and checkout flows now have to work for assistants and agents as well as people.",
-   "source": "Reuters · Adobe · Salesforce",
-   "body": [
-    "Adobe's data, reported by Reuters, put US online spending on Black Friday at 13.1 billion dollars, up about 11% from a year earlier and above Adobe's forecast of 12.9 billion. Electronics, gaming, clothing and appliances sold well. Reuters says traffic arriving from chatbots and AI-enabled browsers converted 68% better than a year earlier. Adobe expects Cyber Monday to reach 15.1 billion dollars, and the five days from Thanksgiving to Cyber Monday about 47.5 billion.",
-    "Salesforce, which measures differently, saw US online orders up about 5% and AI-driven shopping traffic up 67%. Its shopper research suggests one in five shoppers now starts searching in an AI tool, but only about 8% have let an AI agent buy something for them. About a third said AI tools often introduce them to new brands.",
-    "For product and commerce teams, the message is that AI is mainly a discovery and comparison channel today, with delegated buying still small. Clear, machine-readable product data and fast handover to checkout matter more than full agent checkout for now."
-   ],
-   "links": [
-    {
-     "label": "NTD (Reuters) – Black Friday online spend",
-     "url": "https://www.ntd.com/black-friday-online-spend-rises-11-percent-to-a-new-high-of-13-1-billion_1188008.html"
-    },
-    {
-     "label": "Investing.com (Reuters) – Adobe interim figures",
-     "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031"
-    },
-    {
-     "label": "Bytes Europe – Salesforce data",
-     "url": "https://www.byteseu.com/2555856/"
-    }
-   ]
-  },
-  {
-   "cat": "bear",
-   "top": true,
-   "date": "27 Nov",
-   "headline": "SKF Vertevo lists in Stockholm on Tuesday, and analysts expect early selling by index funds",
-   "why": "How the market values a pure automotive bearings and seals supplier will signal investor appetite for Europe's car supply chain.",
-   "source": "Placera · AD HOC NEWS",
-   "body": [
-    "SKF's automotive business, SKF Vertevo, starts trading on Nasdaq Stockholm on Tuesday 1 December as SKFVER A and SKFVER B. SKF shareholders on the 27 November record date receive one Vertevo share for every five SKF shares. SKF began trading without the right to Vertevo shares on 26 November, and its share price barely moved.",
-    "Placera found that index funds own about 19% of SKF's share capital, led by BlackRock, Vanguard and Handelsbanken Fonder. The ten largest passive managers will receive about 17 million Vertevo shares, and some may sell once index providers drop the stock. Analysts expect a market value of 7–10 billion kronor, which would make Vertevo a mid-cap company. Handelsbanken's fair value is 97.50 kronor a share, though its analyst guesses trading nearer 70 kronor. Vertevo stays in the OMXS30 index on its first day.",
-    "Vertevo has targeted an adjusted operating margin above 6% in the medium term and at least 8% in the long term, with net debt close to zero at listing. For OEM buyers and rival suppliers, its first weeks of trading will show how investors price an independent European bearings specialist focused on cars."
-   ],
-   "links": [
-    {
-     "label": "Placera",
-     "url": "https://www.placera.se/nyheter/saljtryck-vantar-i-skf-vertevo-baddar-for-koplage-2026-11-27"
-    },
-    {
-     "label": "AD HOC NEWS",
-     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/skf-stock-vertevo-listing-expected-on-december-1/70567537"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "27 Nov",
-   "headline": "SAIC's MG will stop building petrol-only cars for mainland China from 1 January 2027",
-   "why": "Combustion-engine part volumes in the world's largest car market are falling faster than many suppliers planned for.",
-   "source": "CnEVPost",
-   "body": [
-    "At the Guangzhou motor show, SAIC's MG brand said it will end production of its current petrol-only models for the Chinese mainland from 1 January 2027. Existing owners will keep servicing and parts supply for the full life of their cars. Combustion models sold outside China are not affected for now, which includes many MG cars sold in Europe.",
-    "MG sold more than 85,000 electrified vehicles worldwide in October, over 31,000 of them in China, and it is the first Chinese brand to pass one million deliveries in Europe. The move follows BYD, which stopped building combustion-only cars in March 2022. China's retail share of new-energy passenger cars hit a record 67.5% in October, and the CPCA industry group expects it to pass 70% for the first time in November.",
-    "For suppliers of engines, exhaust systems and conventional transmissions, this is another sign that China volumes will keep shrinking. Engineering effort and capacity are moving to electric drive, hybrid systems and power electronics."
-   ],
-   "links": [
-    {
-     "label": "CnEVPost",
-     "url": "https://cnevpost.com/2026/11/27/saic-mg-to-halt-ice-vehicle-production-chinese-mainland-2027/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "28 Nov",
-   "headline": "Bolt, Pony.ai and Stellantis start a Level 4 robotaxi service in Luxembourg",
-   "why": "It shows one route for testing Level 4 driving on EU public roads under a national permit before EU-wide rules are in place.",
-   "source": "electrive",
-   "body": [
-    "Ride-hailing company Bolt has started its first self-driving service in Luxembourg, working with Pony.ai and Stellantis. The service begins with five battery-electric Arcfox Alpha T5 SUVs from China's BAIC, fitted with Pony.ai's seventh-generation driving system and designed for SAE Level 4. Stellantis supplies Level 4-ready platforms and vehicle technology.",
-    "The cars run on public roads in Bissen and Niederanven under a national scientific permit that took effect on 1 November. A trained safety operator is always on board. The fleet and area will grow in phases, and the partners aim to reach fully driverless operation, with no one on board, by the end of the programme. The project is run as a 'Living Lab' covering vehicles, app integration and work with regulators.",
-    "For engineers working on ADAS and autonomy, the case is worth following. It combines a Chinese driving stack, a European OEM platform and national-level approval, which is how much Level 4 testing in Europe is likely to happen until EU type-approval rules catch up."
-   ],
-   "links": [
-    {
-     "label": "electrive",
-     "url": "https://www.electrive.com/2026/11/28/bolt-launches-autonomous-ride-hailing-service-in-luxembourg/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "27 Nov",
-   "headline": "UK car production rises for a third month, but SMMT warns of a 1.8 billion euro tariff risk",
-   "why": "UK-built cars and parts depend on rules of origin that decide whether they stay tariff-free in the EU.",
-   "source": "SMMT · Just Auto",
-   "body": [
-    "UK vehicle output rose 4.8% in October to 64,141 units, according to the SMMT industry body. Car production was up 6.2% to 61,746, its third monthly rise in a row, though the comparison is flattered by the cyberattack that stopped Jaguar Land Rover's plants in late 2025. Commercial vehicle output fell 22.9% to 2,395. Over the first ten months, output is still down 2.3% at 628,678 vehicles.",
-    "Exports took 82.6% of cars built, the highest share since December 2024. The EU took 53.7% of exports, although volumes there fell 7.1%. Shipments to the US rose 70.9% to a 17.3% share, while those to China dropped 43.4%.",
-    "SMMT called the recovery fragile. It warns that tighter EU rules of origin for electric cars could cost UK makers about 1.8 billion euros in tariffs in 2027, and it wants the UK's zero-emission vehicle mandate reformed quickly. For suppliers with UK sites, battery and component sourcing is now a direct factor in whether customers' cars cross the Channel tariff-free."
-   ],
-   "links": [
-    {
-     "label": "SMMT",
-     "url": "https://www.smmt.co.uk/car-production-up-again-but-road-to-recovery-fragile/"
-    },
-    {
-     "label": "Just Auto",
-     "url": "https://www.just-auto.com/news/uk-vehicle-output-up-4-8-in-october/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "26–27 Nov",
-   "headline": "CATL adds a 100 kWh swappable battery block rated for about 700 km",
-   "why": "A supplier-defined, swappable pack format moves key battery and chassis interfaces out of the carmaker's hands.",
-   "source": "electrive",
-   "body": [
-    "CATL has added a larger block, called 30#, to its Choco-swap range of standard swappable batteries for passenger cars. It was shown at Huawei's Qiankun conference on 26 November and reported the next day. The 100 kWh pack is rated for about 700 km on China's CLTC test cycle, can add about 400 km in ten minutes of charging and supports up to 600 kW discharge. A swap is reported to take about a minute and a half.",
-    "The new block sits above the existing 20# and 25# packs, which range from 42 to 70 kWh. CATL says the format is ready for future sodium-ion or solid-state cells and plans both larger and smaller versions in 2027. It runs more than 2,500 swap stations today and targets 6,000 by 2027, and Hyundai will offer CATL swappable packs on a 2027 SUV for China.",
-    "For vehicle engineers, a standard swap pack fixes the mechanical, thermal and electrical interfaces at supplier level. That affects underbody design, crash structure and validation plans for any model that adopts it."
-   ],
-   "links": [
-    {
-     "label": "electrive",
-     "url": "https://www.electrive.com/2026/11/27/catl-introduces-100kwh-30-swappable-battery-for-passenger-cars/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "27 Nov",
-   "headline": "Audi's China-only brand files its first range-extender model, the E7X",
-   "why": "A German premium brand is adopting range extenders in China while Europe debates how to treat them in CO2 rules.",
-   "source": "electrive",
-   "body": [
-    "A filing with China's industry ministry shows a range-extender version of the E7X, the SUV from Audi's China-only sub-brand built by SAIC Volkswagen. It is the brand's first model with a combustion engine on board. The engine does not drive the wheels: a 1.5-litre petrol unit rated at 105 kW works as a generator, and a single rear motor gives 165 kW continuous and 244 kW peak. Top speed is listed at 205 km/h and kerb weight at 2,560–2,590 kg.",
-    "Cells come from SAIC-CATL, but battery size is not disclosed. electrive estimates about 40–65 kWh. The battery-electric E7X, launched in April, uses a 900-volt platform with 100 or 109 kWh packs and up to about 750 km on the CLTC cycle.",
-    "Range extenders now make up a large part of China's market, and European brands are following local demand. For drivetrain and thermal engineers, the setup means a generator-mode engine, a large traction battery and different durability loads from a classic plug-in hybrid."
-   ],
-   "links": [
-    {
-     "label": "electrive",
-     "url": "https://www.electrive.com/2026/11/27/audi-e7x-becomes-first-model-of-china-sub-brand-with-range-extender/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "28 Nov",
-   "headline": "Musk says Google wants to rent more computing capacity from SpaceX",
-   "why": "Even the biggest AI companies are short of training compute, which keeps capacity and prices tight for everyone buying AI services.",
-   "source": "CNBC · Reuters",
-   "body": [
-    "Elon Musk said in a post on X that Google is interested in renting more computing capacity from SpaceX. He gave no figures, and Google and SpaceX did not answer requests for comment, so this is a claim rather than a confirmed deal.",
-    "Google already pays SpaceX 920 million dollars a month from October 2026 to June 2029, about 30 billion dollars in total, for capacity that includes about 110,000 Nvidia GPUs in data centres built by xAI. A June filing put SpaceX's compute agreements with Google and Anthropic at more than 70 billion dollars combined. Earlier this month, SpaceX said it will spend more than 74 billion dollars on new supercomputer sites in Texas and Arizona.",
-    "If Google needs even more outside capacity, frontier-scale compute is still the main limit on AI supply. For companies building on cloud AI, that points to continued pressure on capacity, rate limits and prices for the largest models."
-   ],
-   "links": [
-    {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "29 Nov",
-   "headline": "Three amateurs use code written by Claude to find a possible dwarf planet in Rubin data",
-   "why": "It is a clear case of AI coding agents doing real analysis on huge sensor datasets, much like mining vehicle test-fleet data.",
-   "source": "Scientific American",
-   "body": [
-    "Scientific American reports that software engineers Joshua Wolk and Luke Farritor and AI researcher Will DePue used code written by Anthropic's Claude to find a candidate dwarf planet. The object is about 590 km across, judged from its brightness, and follows an eccentric orbit between 32 and 79 times the Earth–Sun distance.",
-    "The team searched early test images from the Vera C. Rubin Observatory, taken in April and May 2025, for slow-moving objects in a crowded area near the plane of the galaxy. They checked about 50 billion candidate orbits against older survey images. Rubin scientist Mario Jurić reviewed the work and thinks the object is probably real, but the International Astronomical Union has not confirmed it. Harvard's Matthew Holman said Claude probably reused open-source tools he wrote and that the method is not fully clear.",
-    "Jurić says about six amateurs contacted him in a week with AI-assisted claims from Rubin data. For engineering teams, the story shows both sides: agents can build working pipelines quickly, and experts still need to check provenance and results."
-   ],
-   "links": [
-    {
-     "label": "Scientific American",
-     "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": false,
-   "date": "29 Nov",
-   "headline": "Rocket, an Indian rival to Lovable and Replit, will shut down on 31 December",
-   "why": "Teams building on AI app builders need an exit plan, because their code and data may have to move at short notice.",
-   "source": "TechCrunch",
-   "body": [
-    "TechCrunch reports that Rocket, an AI app-building platform from Gujarat, India, is closing. The company started in 2021 as DhiWise and launched Rocket in beta in June 2025. It raised a 15 million dollar seed round in September 2025, led by Salesforce Ventures with Accel, and was trying to raise 40–50 million dollars at a valuation of about 500 million.",
-    "Investors pulled out of that round after the chief executive had a serious medical event in late September. Moneycontrol reported that Rocket had pitched about 60 million dollars in annual recurring revenue while due diligence found only single-digit millions, which Rocket disputes. The company claims more than 1.5 million users. With only a couple of months of cash left, it will close on 31 December, and users must export their code and data before then.",
-    "It is the first notable failure in the crowded market for AI app builders. For design and product teams, it is a reminder to keep generated code in your own repositories and to check how easily you can leave any such platform."
-   ],
-   "links": [
-    {
-     "label": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": false,
-   "date": "27 Nov",
-   "headline": "Replit adds a review-queue dashboard for agent work and an agent that can use websites",
-   "why": "Replit's Overview screen is a working example of an inbox pattern for supervising many agent tasks at once.",
-   "source": "Replit",
-   "body": [
-    "Replit's 27 November update adds Overview, a single view that sorts a user's chats and projects into four states: needs input, in progress, ready for review and done. It also adds Agent Browser, which lets Replit's agent open and use websites during a task, for example to research competitors or pull data. Google's Gemini 4 Carbon model is now in the model picker.",
-    "Support is changing too. Core plan users now get AI troubleshooting, while direct access to engineers stays on Pro and Enterprise plans. Enterprise users can start Replit apps from Microsoft 365 Copilot through a plugin, and a Replit agent is listed in Microsoft's agent store. A week earlier, Replit added goal-based Missions with success criteria, budgets and approval limits.",
-    "For designers, the Overview screen is a useful reference. As agents run longer tasks in parallel, the main interface becomes a queue of items waiting for human input or review rather than a chat window. Moving lower-tier support to AI is also a pricing signal worth noting."
-   ],
-   "links": [
-    {
-     "label": "Replit changelog",
-     "url": "https://docs.replit.com/updates"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "top": false,
-   "date": "28 Nov",
-   "headline": "Siemens' Americas automation chief calls the AI-replaces-workers story 'toxic and self-serving'",
-   "why": "A major European industrial supplier says factory work is growing, which matters for plant and engineering workforce planning.",
-   "source": "Fortune",
-   "body": [
-    "In an interview with Fortune, Ujjwal Kumar, who leads Siemens' automation business in the Americas, pushed back on Silicon Valley claims that AI will remove large numbers of jobs. He said he meets five or six chief executives a week about new factory projects and counts about 30,000 industrial projects announced across the Americas, about a third in the US. Only about 3,000 of them are data centres or chip plants.",
-    "Siemens' 190 million dollar switchgear plant in Fort Worth employs about 800 people, about a quarter of whom had no previous factory experience. Siemens USA has pledged to train 200,000 electricians and manufacturing workers by 2030. Fortune notes the tension in the message: Siemens is cutting about 5,600 factory-automation jobs by 2027, and US spending on new factory construction fell 22.4% in January to May.",
-    "For automotive plants and suppliers, the view from one of the main automation vendors is that AI and robotics change factory roles more than they remove them. Skills and training are the near-term limit."
-   ],
-   "links": [
-    {
-     "label": "Fortune",
-     "url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "top": false,
-   "date": "30 Nov",
-   "headline": "Angel Robotics launches a modular robot platform with a safety layer between the AI and the motors",
-   "why": "Separating AI decisions from a checked low-level control layer is a useful pattern for safety-critical physical AI.",
-   "source": "Seoul Economic Daily",
-   "body": [
-    "South Korean robot maker Angel Robotics has launched Force, a platform for building robots from its own actuator modules. Force-406 uses six actuators and Force-412 uses twelve, and the kits target research, education and developers working on wearable robots, humanoids and cobots.",
-    "The design copies the layers of human motor control. A slot for a neural processing unit acts as the 'brain' and accepts third-party AI or foundation models through a standard interface. Below it, Angel's own control module handles fast reflexes, checks commands from the AI and triggers an emergency stop if communication fails. Companion software called Studio records motion either from on-screen settings or by moving the robot by hand, then cleans the data and tunes the controller. AI-assisted tuning is planned.",
-    "For engineers in automotive and industrial automation, the main idea is the split itself: any AI model can propose actions, but a separate, verified layer close to the hardware decides what is safe to carry out. That fits how functional-safety cases are usually built."
-   ],
-   "links": [
-    {
-     "label": "Seoul Economic Daily",
-     "url": "https://en.sedaily.com/business/2026/11/30/angel-robotics-launches-physical-intelligence-platform-for"
-    }
-   ]
-  }
+  {"cat": "auto", "top": true, "date": "29 Nov", "headline": "Euro 7 starts applying to new car and van types, with the first limits on brake dust and battery wear", "why": "Every new light-vehicle type approved in the EU from now on must meet non-exhaust and battery-durability limits, which puts brake, tyre and battery validation on the homologation path.", "source": "UK Vehicle Certification Agency · electrive · To Vima", "body": ["Euro 7, the EU's new vehicle emissions regulation, began applying on 29 November 2026 to new types of light-duty vehicles, meaning cars and vans seeking a fresh type approval. All newly registered cars and light commercial vehicles must comply from November 2027. For trucks and buses, new types follow in May 2028 and all new registrations in May 2029, while makers building fewer than 2,500 vehicles a year have until July 2030.", "The rules go beyond the tailpipe. Brake particle emissions are capped for the first time, starting at 7 mg/km for most new cars, and tyre abrasion limits will be phased in later. Electric car batteries must keep at least 80% of their capacity after five years or 100,000 km, and at least 72% after eight years or 160,000 km, with standardised state-of-health monitoring. Diesel NOx limits are aligned with petrol at 60 mg/km, and the limits must hold in real driving for longer lifetimes. Great Britain has said it will adopt the same standard.", "For engineering teams, this is a validation question as much as a compliance one. Brake wear testing, battery ageing models and on-board monitoring all now feed type approval, and suppliers of brakes, tyres and battery management systems need data that can stand up in a homologation file."],
+   "links": [{"label": "VCA – Euro 7 FAQ", "url": "https://www.vehicle-certification-agency.gov.uk/vehicle-type-approval/euro-7-faq/"}, {"label": "electrive – UK adopts Euro 7", "url": "https://www.electrive.com/2026/10/28/rules-for-battery-lifespan-uk-adopts-eus-euro-7-standard/"}, {"label": "To Vima – Euro 7 limits", "url": "https://www.tovima.com/world/eu-euro-7-emissions-rules-set-new-limits-for-vehicles/"}]},
+  {"cat": "auto", "top": true, "date": "29 Nov", "headline": "Renault's chief executive says EU rules could add 6,000 euros to each car by 2030 and asks for a ten-year freeze", "why": "Renault says one in four engineers at its development centre now works on regulatory adaptation, which is engineering time not spent on new products.", "source": "Latest EV News", "body": ["Renault chief executive François Provost said regulation introduced since 2020 has added roughly 3,000 euros to the cost of each car, and that the figure could reach 6,000 euros by 2030. These are the company's own estimates. He named Euro 7, new safety requirements and software-related obligations as the main drivers. He proposed keeping the existing standards but largely freezing new requirements for ten years.", "Provost said about one in four engineers at Renault's development centre now works on adapting cars to new rules. He warned that if import growth continues, European car production could fall below 10 million vehicles a year by 2030. He also questioned how the 2035 CO2 target is designed and asked for more room for full hybrids and plug-in hybrids, arguing that higher prices slow fleet renewal and help cheaper Chinese cars.", "For OEM and supplier engineers, the comments put a number on something many teams already feel: compliance work competes with product development. They also add to pressure on Brussels as the CO2 and company-car files move through Parliament and Council."],
+   "links": [{"label": "Latest EV News – Renault on EU rules", "url": "https://www.latestevnews.com/articles/renault-eu-rules-could-make-cars-euro6000-more-expensive"}]},
+  {"cat": "pm", "top": true, "date": "28 Nov", "headline": "Google's new rules for AI agents in Gmail and Drive draw developer pushback", "why": "Any product that lets an AI agent read or act on Workspace data will have to move to Google's MCP servers or CLI, and heavy use will cost money.", "source": "Google for Developers · The Information", "body": ["Google has set out a new model for how AI agents reach Google Workspace data. Its Standard and Scaled usage tiers launched on 24 November. The Standard tier is free, needs no billing account and allows up to 5,000 requests per day, per project, per product. The Scaled tier is billed by pricing bucket, from Light to Premium. From 1 February 2027, an AI tools addendum takes effect and agents must reach Workspace data through Google's MCP servers or the Workspace command-line tool. Billing and quota enforcement start on 1 April 2027, when Scaled-tier MCP use for Gmail, Calendar and Drive is billed from the first request.", "The Information reported on 28 November that business customers and developers are unhappy, saying the change makes it harder to build agents that work with company email, calendars and files.", "For product teams, this follows a wider pattern: platforms are building separate, metered channels for agent traffic. Teams that build assistants, CRM add-ons or workflow tools on Workspace should check their integration path and cost model well before February."],
+   "links": [{"label": "Google – usage tiers for Workspace APIs and MCP servers", "url": "https://developers.google.com/workspace/tools-safety"}, {"label": "The Information – Google agent access backlash", "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"}]},
+  {"cat": "auto", "top": false, "date": "28 Nov", "headline": "EU governments lean towards voluntary, not binding, targets for electric company cars", "why": "Corporate fleets are a big share of new-car sales in Europe, so weaker targets would slow the EV ramp-up that OEMs are planning around.", "source": "Latest EV News", "body": ["The European Commission's draft rules for corporate fleets set binding national targets from 2030. For Germany, at least 83% of relevant new company-car registrations would have to be zero- or low-emission, and at least 54% fully zero-emission. A compromise text from the Irish Council presidency, and the current majority position in the European Parliament, would replace these with voluntary benchmarks and no penalties.", "The compromise would also let member states keep tax breaks for combustion company cars, as long as zero- and low-emission cars are treated better. The Commission had wanted to limit tax incentives to clean vehicles from 2028. Separately, Parliament backs cutting the 2035 CO2 target for new cars from 100% to 95% against 2021, which could fall to an effective 87.5% with credits for European low-carbon steel. Nothing is final: the Council still has to vote and Parliament must confirm its position before talks begin.", "For product planners at OEMs and suppliers, fleet demand is one of the strongest EV levers in Europe. Voluntary targets would leave that lever to national tax policy."],
+   "links": [{"label": "Latest EV News – EU company car targets", "url": "https://www.latestevnews.com/articles/electric-company-cars-eu-leaning-toward-voluntary-targets"}]},
+  {"cat": "auto", "top": false, "date": "29 Nov", "headline": "Germany votes to extend EV privileges to 2035 and raises the bar for plug-in hybrids", "why": "Plug-in hybrids will need at least 80 km of electric range to qualify, a requirement that affects powertrain and battery sizing for the German market.", "source": "Latest EV News", "body": ["The Bundestag has voted to extend Germany's Electromobility Act, in force since 2015, until 31 December 2035. The Bundesrat still has to consider it before it can be signed into law. Towns will be allowed to cut or waive resident parking fees for eligible electric vehicles, and cars that are visibly charging at public chargers will generally no longer need the optional E licence plate.", "The law will also cover electric buses, medium and heavy electric trucks and L6e light quadricycles. Plug-in hybrids must offer at least 80 km of electric range or emit no more than 50 g CO2/km to qualify. The old 40 km threshold will no longer be enough for new registrations, which brings the act in line with company-car tax rules. Plates already issued to plug-in hybrids are expected to be kept, and a review is planned for mid-2030.", "For vehicle engineers, the 80 km threshold is now a firm design target for plug-in hybrids aimed at Germany, Europe's largest car market."],
+   "links": [{"label": "Latest EV News – EV privileges through 2035", "url": "https://www.latestevnews.com/articles/ev-privileges-through-2035-what-is-changing"}]},
+  {"cat": "auto", "top": false, "date": "27 Nov", "headline": "Volkswagen fights a 1.2 billion dollar Indian tax demand and says BMW and Mercedes import parts the same way", "why": "The case tests how India taxes imported part sets, which matters for every OEM and supplier that ships components there for local assembly.", "source": "Reuters via Euronext", "body": ["Volkswagen is contesting a tax demand of about 1.2 billion dollars in India. Authorities say it imported car components at a 10% tariff and assembled them into complete cars, avoiding the roughly 30% rate for car kits. In an October filing, they described VW's conduct as fraud and subterfuge.", "According to Reuters, a 10 November court filing by VW's local unit, Skoda Auto Volkswagen India, says rivals use the same parts-and-components model and pay the same 10% duty. An attached table lists imports by Mercedes-Benz, BMW, Kia, Isuzu and JSW MG Motor, including 390,360 major component shipments for BMW in 2024 and 80,972 for Mercedes. Kia said it follows the law; the other companies did not respond. A Mumbai court was due to rule on Monday on whether the authorities can look back 12 years.", "For OEMs and suppliers, the case shows how far customs classification of part sets can reach. A ruling against VW could raise costs across India's import-and-assemble model."],
+   "links": [{"label": "Reuters via Euronext – VW India tax fight", "url": "https://live.euronext.com/en/financial-news/exclusive-volkswagen-drags-rivals-mercedes-bmw-12-billion-india-tax-fight"}]},
+  {"cat": "auto", "top": false, "date": "28 Nov", "headline": "Fitch keeps Stellantis at BBB but warns of a downgrade if cash keeps flowing out into 2027", "why": "Stellantis is a major customer for European suppliers, and its credit strength affects payment terms and programme spending across its supply chain.", "source": "Wisevoter", "body": ["Fitch Ratings affirmed Stellantis at BBB with a negative outlook. It said a downgrade is possible if cash outflows continue into 2027. Fitch expects about 3 billion euros of negative cash flow at the end of 2026, followed by a return to modest positive cash generation in 2027.", "The rating sits against chief executive Antonio Filosa's FaSTLAne 2030 plan, which targets a 5% adjusted operating margin and 3 billion euros of industrial cash flow in 2028, rising to 7% and 6 billion euros in 2030. Stellantis already builds Leapmotor's B10 near Zaragoza in Spain and plans to share European production capacity with Dongfeng, starting at Rennes in France.", "For suppliers, a negative outlook at one of Europe's largest carmakers is a signal to watch payment terms, volume plans and programme timing closely through 2027."],
+   "links": [{"label": "Wisevoter – Fitch rates Stellantis BBB", "url": "https://wisevoter.com/world/2026/11/28/fitch-rates-stellantis-bbb-negative-outlook"}]},
+  {"cat": "auto", "top": false, "date": "29 Nov", "headline": "Volkswagen's new small EVs face waits of up to 21 months as orders outrun Spanish plants", "why": "Demand for affordable EVs is now ahead of capacity, which puts pressure on suppliers to the Spanish plants to raise output.", "source": "Latest EV News", "body": ["Volkswagen says orders for its new small electric cars, the ID. Polo, ID. Cross, Cupra Raval and Skoda Epiq, are higher than its Spanish plants can build. Delivery times of 12 to 21 months are being discussed, depending on model, specification and market. In some countries, the EV share of incoming orders has reportedly risen from about 20% to more than 60% since the start of the year.", "VW is pointing buyers to the ID.3 Neo as a quicker option. It has not given separate delivery times for Germany, Austria or Switzerland.", "For suppliers to these programmes, the backlog points to calls for higher volumes. For planners, it suggests that price, more than range, is now holding back EV demand in Europe's small-car segment."],
+   "links": [{"label": "Latest EV News – VW small EV wait times", "url": "https://www.latestevnews.com/articles/vws-small-evs-face-wait-times-of-up-to-21-months"}]},
+  {"cat": "eng", "top": false, "date": "29 Nov", "headline": "Siemens launches a 1,500-volt hybrid DC contactor for megawatt truck charging", "why": "Megawatt charging for heavy trucks needs switchgear that can break high DC currents safely, and this is a building block for those chargers.", "source": "Latest EV News", "body": ["Siemens has introduced the SIRIUS 3QC1, a hybrid DC contactor rated up to 1,500 V and 600 A. It combines semiconductor switching, which is designed to prevent arcing, with mechanical contacts that provide galvanic isolation. Siemens states at least 150,000 switching cycles.", "It comes in 300, 400, 500 and 600 A ratings, runs on 24 V DC control voltage, works from minus 25 to plus 60 degrees Celsius and is bidirectional. A version with an integrated fuse is also offered. Target uses include megawatt chargers for electric trucks and buses up to 1,000 kW, battery storage racks, solar plants, ships and DC microgrids. Siemens says complete DC systems could save up to 8% of energy and use up to half the material, though these are system-level estimates, not figures for the contactor alone.", "For truck makers and charging suppliers, safe high-current DC switching is one of the less visible parts needed to roll out megawatt charging along European freight routes."],
+   "links": [{"label": "Latest EV News – Siemens 1,500 V contactor", "url": "https://www.latestevnews.com/articles/megawatt-charging-siemens-switches-at-up-to-1500-volts"}]}
  ],
  "watch": [
-  {
-   "title": "SKF Vertevo's first day",
-   "text": "Vertevo starts trading on Nasdaq Stockholm on Tuesday. Watch the opening price against analysts' 7–10 billion kronor valuation and any early index-fund selling.",
-   "link": {
-    "label": "Placera",
-    "url": "https://www.placera.se/nyheter/saljtryck-vantar-i-skf-vertevo-baddar-for-koplage-2026-11-27"
-   }
-  },
-  {
-   "title": "Cyber Monday and AI traffic",
-   "text": "Adobe forecasts a record 15.1 billion dollars in US online sales today. Its results will show whether AI-referred traffic keeps outgrowing other channels.",
-   "link": {
-    "label": "Investing.com (Reuters)",
-    "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031"
-   }
-  },
-  {
-   "title": "Anthropic's reply to MPs",
-   "text": "The UK Business and Trade Committee wants the unredacted METR report by 4 December, an early test of parliamentary oversight of AI labs.",
-   "link": {
-    "label": "The Decoder",
-    "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
-   }
-  }
+  {"title": "VW's Indian tax ruling", "text": "A Mumbai court was due to rule on Monday on whether Indian authorities can look back 12 years in the Volkswagen customs case.", "link": {"label": "Reuters via Euronext", "url": "https://live.euronext.com/en/financial-news/exclusive-volkswagen-drags-rivals-mercedes-bmw-12-billion-india-tax-fight"}},
+  {"title": "EU company cars and the 2035 CO2 target", "text": "The Council still has to vote on the voluntary fleet compromise, and Parliament's plenary must confirm its line before trilogue talks start.", "link": {"label": "Latest EV News", "url": "https://www.latestevnews.com/articles/electric-company-cars-eu-leaning-toward-voluntary-targets"}},
+  {"title": "Google Workspace agent rules", "text": "Watch for changes before the 1 February 2027 deadline for agents to move to Google's MCP servers or CLI, and before billing starts on 1 April.", "link": {"label": "Google for Developers", "url": "https://developers.google.com/workspace/tools-safety"}}
  ],
  "sources": [
-  {
-   "label": "Jiji Press – Japan outlines AI law amendment with penalties (27 Nov)",
-   "url": "https://www.jiji.com/jc/article?k=2026112700977&g=pol&m=rss"
-  },
-  {
-   "label": "Nikkei Asia – AI firms with poor safeguards face inspections under Japan draft law (27 Nov)",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-firms-with-poor-safeguards-face-inspections-under-japan-draft-law"
-  },
-  {
-   "label": "Nikkei – AI law amendment outline (26–27 Nov)",
-   "url": "https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000/"
-  },
-  {
-   "label": "NTD (Reuters) – Black Friday online spend rises 11% to 13.1 billion dollars (28 Nov)",
-   "url": "https://www.ntd.com/black-friday-online-spend-rises-11-percent-to-a-new-high-of-13-1-billion_1188008.html"
-  },
-  {
-   "label": "Investing.com (Reuters) – US Black Friday online sales to cross 13 billion dollars, Adobe says (27 Nov)",
-   "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031"
-  },
-  {
-   "label": "Bytes Europe – Salesforce on AI-driven Black Friday traffic (29 Nov)",
-   "url": "https://www.byteseu.com/2555856/"
-  },
-  {
-   "label": "Placera – Selling pressure awaits SKF Vertevo (27 Nov)",
-   "url": "https://www.placera.se/nyheter/saljtryck-vantar-i-skf-vertevo-baddar-for-koplage-2026-11-27"
-  },
-  {
-   "label": "AD HOC NEWS – SKF Vertevo listing expected on 1 December (29 Nov)",
-   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/skf-stock-vertevo-listing-expected-on-december-1/70567537"
-  },
-  {
-   "label": "CnEVPost – SAIC MG to halt ICE production for Chinese mainland from 2027 (27 Nov)",
-   "url": "https://cnevpost.com/2026/11/27/saic-mg-to-halt-ice-vehicle-production-chinese-mainland-2027/"
-  },
-  {
-   "label": "electrive – Bolt launches autonomous ride-hailing in Luxembourg (28 Nov)",
-   "url": "https://www.electrive.com/2026/11/28/bolt-launches-autonomous-ride-hailing-service-in-luxembourg/"
-  },
-  {
-   "label": "SMMT – Car production up again but road to recovery fragile (27 Nov)",
-   "url": "https://www.smmt.co.uk/car-production-up-again-but-road-to-recovery-fragile/"
-  },
-  {
-   "label": "Just Auto – UK vehicle output up 4.8% in October (27 Nov)",
-   "url": "https://www.just-auto.com/news/uk-vehicle-output-up-4-8-in-october/"
-  },
-  {
-   "label": "electrive – CATL introduces 100 kWh 30# swappable battery (27 Nov)",
-   "url": "https://www.electrive.com/2026/11/27/catl-introduces-100kwh-30-swappable-battery-for-passenger-cars/"
-  },
-  {
-   "label": "electrive – Audi E7X becomes first range-extender model of China sub-brand (27 Nov)",
-   "url": "https://www.electrive.com/2026/11/27/audi-e7x-becomes-first-model-of-china-sub-brand-with-range-extender/"
-  },
-  {
-   "label": "CNBC – Musk says Google wants to rent more computing capacity from SpaceX (28 Nov)",
-   "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
-  },
-  {
-   "label": "Scientific American – Amateur astronomers and AI spot a potential dwarf planet (29 Nov)",
-   "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/"
-  },
-  {
-   "label": "TechCrunch – Rocket, an Indian rival to Lovable and Replit, is shutting down (29 Nov)",
-   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-  },
-  {
-   "label": "Replit – Product updates (27 Nov)",
-   "url": "https://docs.replit.com/updates"
-  },
-  {
-   "label": "Fortune – Siemens' Ujjwal Kumar on Silicon Valley's AI jobs narrative (28 Nov)",
-   "url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/"
-  },
-  {
-   "label": "Seoul Economic Daily – Angel Robotics launches physical intelligence platform (30 Nov)",
-   "url": "https://en.sedaily.com/business/2026/11/30/angel-robotics-launches-physical-intelligence-platform-for"
-  }
+  {"label": "UK Vehicle Certification Agency – Euro 7 FAQ (updated 17 Sep 2026)", "url": "https://www.vehicle-certification-agency.gov.uk/vehicle-type-approval/euro-7-faq/"},
+  {"label": "electrive – Rules for battery lifespan: UK adopts EU's Euro 7 standard (28 Oct 2026)", "url": "https://www.electrive.com/2026/10/28/rules-for-battery-lifespan-uk-adopts-eus-euro-7-standard/"},
+  {"label": "To Vima – EU Euro 7 emissions rules set new limits for vehicles (7 May 2026)", "url": "https://www.tovima.com/world/eu-euro-7-emissions-rules-set-new-limits-for-vehicles/"},
+  {"label": "Latest EV News – Renault: EU rules could make cars 6,000 euros more expensive (29 Nov)", "url": "https://www.latestevnews.com/articles/renault-eu-rules-could-make-cars-euro6000-more-expensive"},
+  {"label": "Google for Developers – Usage tiers and quotas for Workspace APIs and MCP servers", "url": "https://developers.google.com/workspace/tools-safety"},
+  {"label": "The Information – Google triggers backlash with changes to agent access to Gmail and apps (28 Nov)", "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps"},
+  {"label": "Latest EV News – Electric company cars: EU leaning toward voluntary targets (28 Nov)", "url": "https://www.latestevnews.com/articles/electric-company-cars-eu-leaning-toward-voluntary-targets"},
+  {"label": "Latest EV News – EV privileges through 2035: what is changing (29 Nov)", "url": "https://www.latestevnews.com/articles/ev-privileges-through-2035-what-is-changing"},
+  {"label": "Reuters via Euronext – Volkswagen drags rivals Mercedes, BMW into 1.2 billion dollar India tax fight (27 Nov)", "url": "https://live.euronext.com/en/financial-news/exclusive-volkswagen-drags-rivals-mercedes-bmw-12-billion-india-tax-fight"},
+  {"label": "Wisevoter – Fitch rates Stellantis BBB with negative outlook (28 Nov)", "url": "https://wisevoter.com/world/2026/11/28/fitch-rates-stellantis-bbb-negative-outlook"},
+  {"label": "Latest EV News – VW's small EVs face wait times of up to 21 months (29 Nov)", "url": "https://www.latestevnews.com/articles/vws-small-evs-face-wait-times-of-up-to-21-months"},
+  {"label": "Latest EV News – Megawatt charging: Siemens switches at up to 1,500 volts (29 Nov)", "url": "https://www.latestevnews.com/articles/megawatt-charging-siemens-switches-at-up-to-1500-volts"}
  ],
- "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
+ "note": "All summaries are paraphrased. Cost estimates are company-reported."
 }
