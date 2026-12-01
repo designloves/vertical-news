@@ -3,7 +3,7 @@
   "weekday": "Tuesday",
   "covers": "Mon 30 Nov",
   "glance": "Anthropic has delayed pre-training of its next frontier model to January and published lattice-cryptography results found by Claude, which Cloudflare says leave post-quantum encryption safe; OpenAI and Google DeepMind also spoke out on limits and AI that builds AI. On the engineering side, Accenture is taking 70% of Volkswagen's engineering arm IAV, SKF Vertevo lists in Stockholm today, and Volkswagen will ship major software updates to its China-built cars every three months.",
-  "brief": "Good morning. Here is Vertical News for Tuesday the first of December. Anthropic has moved the start of pre-training for its next frontier model from November to January, a delay of at least six weeks, to strengthen security and alignment work. Dario Amodei also asked lawmakers for binding rules, including mandatory testing before release and a waiting period before a much stronger model can help build its successor. Anthropic also published lattice research found by an internal Claude model. Cloudflare reviewed it and says post-quantum encryption is still safe, because the attacks would need billions of logical qubits. In engineering, Accenture will take seventy percent of Volkswagen's engineering company IAV and turn it into an AI-driven engineering services venture, with Volkswagen keeping thirty percent. OpenAI's Sam Altman and Greg Brockman called for shared industry limits on how capable superintelligence can become. Google DeepMind's new chief, Koray Kavukcuoglu, said AI now helps build better Gemini models. OpenAI has shut down Agent Builder, its Evals platform and the Prompts API. Figma now lets enterprise teams publish templates and AI skills to a single workspace. SKF Vertevo, the automotive bearing business spun out of SKF, is due to start trading in Stockholm today. Volkswagen will ship major software updates to its China-built electric cars every three months, helped by an AI tool that cuts some tests from days to hours. And in research, a Madrid team shows that choosing planet gear phasing can cut transmission error more than tenfold, while a Chinese team pairs a physics model with machine learning to predict spindle heat growth. That's the brief.",
+  "brief": "Here is Vertical News for Tuesday the first of December. Anthropic has moved the start of pre-training for its next frontier model from November to January, a delay of at least six weeks, to strengthen security and alignment work. Dario Amodei also asked lawmakers for binding rules, including mandatory testing before release and a waiting period before a much stronger model can help build its successor. Anthropic also published lattice research found by an internal Claude model. Cloudflare reviewed it and says post-quantum encryption is still safe, because the attacks would need billions of logical qubits. In engineering, Accenture will take seventy percent of Volkswagen's engineering company IAV and turn it into an AI-driven engineering services venture, with Volkswagen keeping thirty percent. OpenAI's Sam Altman and Greg Brockman called for shared industry limits on how capable superintelligence can become. Google DeepMind's new chief, Koray Kavukcuoglu, said AI now helps build better Gemini models. OpenAI has shut down Agent Builder, its Evals platform and the Prompts API. Figma now lets enterprise teams publish templates and AI skills to a single workspace. SKF Vertevo, the automotive bearing business spun out of SKF, is due to start trading in Stockholm today. Volkswagen will ship major software updates to its China-built electric cars every three months, helped by an AI tool that cuts some tests from days to hours. And in research, a Madrid team shows that choosing planet gear phasing can cut transmission error more than tenfold, while a Chinese team pairs a physics model with machine learning to predict spindle heat growth.",
   "stories": [
     {
       "cat": "gen",
@@ -18,9 +18,18 @@
         "For teams that plan around model releases, the practical effect is a later next-generation Claude. For European readers, the proposal sits close to the EU AI Act's approach of testing before deployment, and it raises pressure on US lawmakers to act."
       ],
       "links": [
-        {"label": "Dario Amodei", "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"},
-        {"label": "The Decoder", "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"},
-        {"label": "Digital Today", "url": "https://www.digitaltoday.co.kr/en/view/132998/anthropic-imposes-14-day-wait-for-follow-on-ai-development-delays-next-model-training-by-six-weeks"}
+        {
+          "label": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+        },
+        {
+          "label": "Digital Today",
+          "url": "https://www.digitaltoday.co.kr/en/view/132998/anthropic-imposes-14-day-wait-for-follow-on-ai-development-delays-next-model-training-by-six-weeks"
+        }
       ]
     },
     {
@@ -36,8 +45,14 @@
         "The advice for product and vehicle software teams does not change: keep migrating to post-quantum cryptography, including for long-lived connected-car systems. The bigger signal is that frontier labs now publish original results in security mathematics, which raises new questions about disclosure."
       ],
       "links": [
-        {"label": "Cloudflare", "url": "https://blog.cloudflare.com/pq-is-still-safe/"},
-        {"label": "Anthropic on GitHub", "url": "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices"}
+        {
+          "label": "Cloudflare",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+        },
+        {
+          "label": "Anthropic on GitHub",
+          "url": "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices"
+        }
       ]
     },
     {
@@ -53,8 +68,14 @@
         "For OEMs and suppliers, this is another sign that calibration, testing and embedded-software work is being repackaged as AI-assisted engineering services, and that carmakers are moving non-core engineering capacity off their own books. Test and validation engineers should expect more of this work to be bought as a service."
       ],
       "links": [
-        {"label": "Accenture", "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"},
-        {"label": "HDmotori (August report)", "url": "https://www.hdmotori.it/volkswagen-iav-accenture/"}
+        {
+          "label": "Accenture",
+          "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"
+        },
+        {
+          "label": "HDmotori (August report)",
+          "url": "https://www.hdmotori.it/volkswagen-iav-accenture/"
+        }
       ]
     },
     {
@@ -70,9 +91,18 @@
         "Coverage points out what is missing: the post does not say where the first limit sits, who would check compliance, or what happens to a lab that ignores it. For European policy watchers, the contrast between voluntary industry limits and Anthropic's call for testing with legal force is the main takeaway."
       ],
       "links": [
-        {"label": "OpenAI", "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"},
-        {"label": "Startup Fortune", "url": "https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/"},
-        {"label": "Madrobot", "url": "https://madrobot.blog/2026/11/30/altman-brockman-cap-superintelligence-labs/"}
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        },
+        {
+          "label": "Startup Fortune",
+          "url": "https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/"
+        },
+        {
+          "label": "Madrobot",
+          "url": "https://madrobot.blog/2026/11/30/altman-brockman-cap-superintelligence-labs/"
+        }
       ]
     },
     {
@@ -88,8 +118,14 @@
         "For product teams, the message is that release cycles at the big labs are likely to stay fast and uneven. For policy, it adds weight to the question both Anthropic and OpenAI raised the same day: how to set limits on AI that helps build AI."
       ],
       "links": [
-        {"label": "Business Standard", "url": "https://www.business-standard.com/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html"},
-        {"label": "WinBuzzer", "url": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn"}
+        {
+          "label": "Business Standard",
+          "url": "https://www.business-standard.com/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html"
+        },
+        {
+          "label": "WinBuzzer",
+          "url": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn"
+        }
       ]
     },
     {
@@ -105,7 +141,10 @@
         "The wider lesson for product strategy: AI vendors are consolidating around code-first SDKs and their own workspace agents. Keep prompts, evaluation sets and agent logic in your own repositories, so a vendor shutdown costs days rather than months."
       ],
       "links": [
-        {"label": "OpenAI deprecations", "url": "https://developers.openai.com/api/docs/deprecations"}
+        {
+          "label": "OpenAI deprecations",
+          "url": "https://developers.openai.com/api/docs/deprecations"
+        }
       ]
     },
     {
@@ -121,8 +160,14 @@
         "For large companies with several products or brands, this closes a practical gap: a skill tuned for one design system no longer has to be shared with everyone or kept inside one team. Design-system owners can treat skills like components, with an owner, a version and a defined audience."
       ],
       "links": [
-        {"label": "Figma release notes", "url": "https://www.figma.com/release-notes/"},
-        {"label": "Figma help: custom skills", "url": "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma"}
+        {
+          "label": "Figma release notes",
+          "url": "https://www.figma.com/release-notes/"
+        },
+        {
+          "label": "Figma help: custom skills",
+          "url": "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma"
+        }
       ]
     },
     {
@@ -138,8 +183,14 @@
         "For automotive buyers, little changes day to day, but pricing, engineering priorities and investment in areas such as EV motor bearings will now be set by a pure automotive company. The first trading price will show how investors value it next to SKF's industrial business."
       ],
       "links": [
-        {"label": "SKF (record date release)", "url": "https://www.inderes.se/en/releases/record-date-for-distribution-of-skf-vertevo-and-publication-of-listing-prospectus"},
-        {"label": "Automotive World", "url": "https://www.automotiveworld.com/news/skf-vertevo-aims-for-8-margin-as-standalone-supplier/"}
+        {
+          "label": "SKF (record date release)",
+          "url": "https://www.inderes.se/en/releases/record-date-for-distribution-of-skf-vertevo-and-publication-of-listing-prospectus"
+        },
+        {
+          "label": "Automotive World",
+          "url": "https://www.automotiveworld.com/news/skf-vertevo-aims-for-8-margin-as-standalone-supplier/"
+        }
       ]
     },
     {
@@ -155,7 +206,10 @@
         "For validation teams in Europe, the numbers show what short release cycles demand: automated, largely virtual regression testing that runs in hours. The open question is how such cadence fits with European type-approval and software-update rules."
       ],
       "links": [
-        {"label": "Latest EV News", "url": "https://www.latestevnews.com/articles/vw-speeds-up-updates-with-xpeng-technology"}
+        {
+          "label": "Latest EV News",
+          "url": "https://www.latestevnews.com/articles/vw-speeds-up-updates-with-xpeng-technology"
+        }
       ]
     },
     {
@@ -171,7 +225,10 @@
         "For drivetrain engineers, the result supports choosing tooth counts for out-of-step meshing early in design, as a cheap way to cut excitation and NVH in e-axle and transmission planetary stages."
       ],
       "links": [
-        {"label": "Machines 14(12), 1405", "url": "https://www.mdpi.com/2075-1702/14/12/1405"}
+        {
+          "label": "Machines 14(12), 1405",
+          "url": "https://www.mdpi.com/2075-1702/14/12/1405"
+        }
       ]
     },
     {
@@ -187,39 +244,132 @@
         "For virtual validation work, the method keeps the physics model as the interpretable baseline and uses data only to fix systematic error. The same approach could carry over to thermal models of bearing-supported shafts in e-drives and to digital twins of test rigs."
       ],
       "links": [
-        {"label": "Machines 14(12), 1411", "url": "https://www.mdpi.com/2075-1702/14/12/1411"}
+        {
+          "label": "Machines 14(12), 1411",
+          "url": "https://www.mdpi.com/2075-1702/14/12/1411"
+        }
       ]
     }
   ],
   "watch": [
-    {"title": "EU hybrid import quotas start", "text": "The EU's provisional caps on hybrid and plug-in hybrid imports from China and other non-EU countries take effect from 1 December, with China's share set at an annualised 350,000 cars.", "link": {"label": "GoAuto", "url": "https://www.goauto.com.au/news/general-news/2026-11-30/101197.html"}},
-    {"title": "Anthropic's January decision", "text": "Anthropic says it will extend its pre-training delay if it is not satisfied with safety and security progress by January.", "link": {"label": "The Decoder", "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"}},
-    {"title": "Route-wide driving assistance in Germany", "text": "Mercedes' KBA-approved MB.DRIVE ASSIST PRO opens to early users in Stuttgart and Munich this month, ahead of UN R171 rules taking wider effect in January.", "link": {"label": "Latest EV News", "url": "https://www.latestevnews.com/articles/mercedes-kba-approves-driver-assistance-from-a-to-b"}}
+    {
+      "title": "EU hybrid import quotas start",
+      "text": "The EU's provisional caps on hybrid and plug-in hybrid imports from China and other non-EU countries take effect from 1 December, with China's share set at an annualised 350,000 cars.",
+      "link": {
+        "label": "GoAuto",
+        "url": "https://www.goauto.com.au/news/general-news/2026-11-30/101197.html"
+      }
+    },
+    {
+      "title": "Anthropic's January decision",
+      "text": "Anthropic says it will extend its pre-training delay if it is not satisfied with safety and security progress by January.",
+      "link": {
+        "label": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+      }
+    },
+    {
+      "title": "Route-wide driving assistance in Germany",
+      "text": "Mercedes' KBA-approved MB.DRIVE ASSIST PRO opens to early users in Stuttgart and Munich this month, ahead of UN R171 rules taking wider effect in January.",
+      "link": {
+        "label": "Latest EV News",
+        "url": "https://www.latestevnews.com/articles/mercedes-kba-approves-driver-assistance-from-a-to-b"
+      }
+    }
   ],
   "sources": [
-    {"label": "Dario Amodei – We Must Pace the Frontier, Part 2 (30 Nov)", "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"},
-    {"label": "The Decoder – Anthropic pauses frontier model releases and shifts over 100 staff to safety (30 Nov)", "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"},
-    {"label": "Digital Today – Anthropic imposes 14-day wait, delays next model training (30 Nov)", "url": "https://www.digitaltoday.co.kr/en/view/132998/anthropic-imposes-14-day-wait-for-follow-on-ai-development-delays-next-model-training-by-six-weeks"},
-    {"label": "Cloudflare – Post-quantum cryptography is still safe (1 Dec)", "url": "https://blog.cloudflare.com/pq-is-still-safe/"},
-    {"label": "Anthropic – formal-math lattice papers (30 Nov)", "url": "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices"},
-    {"label": "Accenture – Volkswagen Group and Accenture to form AI-driven engineering joint venture (30 Nov)", "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"},
-    {"label": "HDmotori – Volkswagen, IAV and Accenture (13 Aug)", "url": "https://www.hdmotori.it/volkswagen-iav-accenture/"},
-    {"label": "OpenAI – People must remain in control of the future (30 Nov)", "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"},
-    {"label": "Startup Fortune – OpenAI wants superintelligence limits but hasn't said where they fall (30 Nov)", "url": "https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/"},
-    {"label": "Madrobot – OpenAI wants AI labs to limit how smart superintelligence gets (30 Nov)", "url": "https://madrobot.blog/2026/11/30/altman-brockman-cap-superintelligence-labs/"},
-    {"label": "Business Standard – Google DeepMind chief says AI models are now helping build better AI (30 Nov)", "url": "https://www.business-standard.com/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html"},
-    {"label": "WinBuzzer – DeepMind chief says AI helped build better Gemini models (30 Nov)", "url": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn"},
-    {"label": "OpenAI – API deprecations (30 Nov shutdowns)", "url": "https://developers.openai.com/api/docs/deprecations"},
-    {"label": "Figma – Release notes (30 Nov)", "url": "https://www.figma.com/release-notes/"},
-    {"label": "Figma Help – Create and manage custom skills", "url": "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma"},
-    {"label": "SKF – Record date for distribution of SKF Vertevo (Nov)", "url": "https://www.inderes.se/en/releases/record-date-for-distribution-of-skf-vertevo-and-publication-of-listing-prospectus"},
-    {"label": "Automotive World – SKF Vertevo aims for 8% margin as standalone supplier (17 Nov)", "url": "https://www.automotiveworld.com/news/skf-vertevo-aims-for-8-margin-as-standalone-supplier/"},
-    {"label": "EFN – Analyst on SKF Vertevo listing (7 Sep)", "url": "https://efn.se/analytikern-om-skf-vertevos-notering-trovardighetsfraga"},
-    {"label": "Latest EV News – VW speeds up updates with Xpeng technology (30 Nov)", "url": "https://www.latestevnews.com/articles/vw-speeds-up-updates-with-xpeng-technology"},
-    {"label": "Machines – Friction power losses and dynamic load in planetary spur gears (25 Nov)", "url": "https://www.mdpi.com/2075-1702/14/12/1405"},
-    {"label": "Machines – Thermal network–LSTM residual fusion for spindle thermal deformation (27 Nov)", "url": "https://www.mdpi.com/2075-1702/14/12/1411"},
-    {"label": "GoAuto – Europe's automotive industry in transition (30 Nov)", "url": "https://www.goauto.com.au/news/general-news/2026-11-30/101197.html"},
-    {"label": "Latest EV News – KBA approves Mercedes driver assistance from A to B (30 Nov)", "url": "https://www.latestevnews.com/articles/mercedes-kba-approves-driver-assistance-from-a-to-b"}
+    {
+      "label": "Dario Amodei – We Must Pace the Frontier, Part 2 (30 Nov)",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "label": "The Decoder – Anthropic pauses frontier model releases and shifts over 100 staff to safety (30 Nov)",
+      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+    },
+    {
+      "label": "Digital Today – Anthropic imposes 14-day wait, delays next model training (30 Nov)",
+      "url": "https://www.digitaltoday.co.kr/en/view/132998/anthropic-imposes-14-day-wait-for-follow-on-ai-development-delays-next-model-training-by-six-weeks"
+    },
+    {
+      "label": "Cloudflare – Post-quantum cryptography is still safe (1 Dec)",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+    },
+    {
+      "label": "Anthropic – formal-math lattice papers (30 Nov)",
+      "url": "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices"
+    },
+    {
+      "label": "Accenture – Volkswagen Group and Accenture to form AI-driven engineering joint venture (30 Nov)",
+      "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"
+    },
+    {
+      "label": "HDmotori – Volkswagen, IAV and Accenture (13 Aug)",
+      "url": "https://www.hdmotori.it/volkswagen-iav-accenture/"
+    },
+    {
+      "label": "OpenAI – People must remain in control of the future (30 Nov)",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    {
+      "label": "Startup Fortune – OpenAI wants superintelligence limits but hasn't said where they fall (30 Nov)",
+      "url": "https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/"
+    },
+    {
+      "label": "Madrobot – OpenAI wants AI labs to limit how smart superintelligence gets (30 Nov)",
+      "url": "https://madrobot.blog/2026/11/30/altman-brockman-cap-superintelligence-labs/"
+    },
+    {
+      "label": "Business Standard – Google DeepMind chief says AI models are now helping build better AI (30 Nov)",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html"
+    },
+    {
+      "label": "WinBuzzer – DeepMind chief says AI helped build better Gemini models (30 Nov)",
+      "url": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn"
+    },
+    {
+      "label": "OpenAI – API deprecations (30 Nov shutdowns)",
+      "url": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
+      "label": "Figma – Release notes (30 Nov)",
+      "url": "https://www.figma.com/release-notes/"
+    },
+    {
+      "label": "Figma Help – Create and manage custom skills",
+      "url": "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma"
+    },
+    {
+      "label": "SKF – Record date for distribution of SKF Vertevo (Nov)",
+      "url": "https://www.inderes.se/en/releases/record-date-for-distribution-of-skf-vertevo-and-publication-of-listing-prospectus"
+    },
+    {
+      "label": "Automotive World – SKF Vertevo aims for 8% margin as standalone supplier (17 Nov)",
+      "url": "https://www.automotiveworld.com/news/skf-vertevo-aims-for-8-margin-as-standalone-supplier/"
+    },
+    {
+      "label": "EFN – Analyst on SKF Vertevo listing (7 Sep)",
+      "url": "https://efn.se/analytikern-om-skf-vertevos-notering-trovardighetsfraga"
+    },
+    {
+      "label": "Latest EV News – VW speeds up updates with Xpeng technology (30 Nov)",
+      "url": "https://www.latestevnews.com/articles/vw-speeds-up-updates-with-xpeng-technology"
+    },
+    {
+      "label": "Machines – Friction power losses and dynamic load in planetary spur gears (25 Nov)",
+      "url": "https://www.mdpi.com/2075-1702/14/12/1405"
+    },
+    {
+      "label": "Machines – Thermal network–LSTM residual fusion for spindle thermal deformation (27 Nov)",
+      "url": "https://www.mdpi.com/2075-1702/14/12/1411"
+    },
+    {
+      "label": "GoAuto – Europe's automotive industry in transition (30 Nov)",
+      "url": "https://www.goauto.com.au/news/general-news/2026-11-30/101197.html"
+    },
+    {
+      "label": "Latest EV News – KBA approves Mercedes driver assistance from A to B (30 Nov)",
+      "url": "https://www.latestevnews.com/articles/mercedes-kba-approves-driver-assistance-from-a-to-b"
+    }
   ],
   "note": "All summaries are paraphrased. Research results are as reported by the authors. Volkswagen's test-time figures are company-reported."
 }
