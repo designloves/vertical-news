@@ -1,356 +1,225 @@
 {
- "date": "2026-12-01",
- "weekday": "Tuesday",
- "covers": "Mon 30 Nov – Tue 1 Dec",
- "glance": "Anthropic has pushed back pre-training of its next frontier model by at least six weeks and asked lawmakers for a legal speed limit on AI that improves AI, while OpenAI answered the same day with a call for industry-agreed limits on superintelligence. Anthropic also released Claude-discovered lattice algorithms that Cloudflare says do not threaten today's post-quantum encryption. For engineering readers, Accenture is buying 70% of Volkswagen's engineering arm IAV to build an AI-driven engineering services business, and SKF Vertevo starts trading in Stockholm today.",
- "brief": "Here is Vertical News for Tuesday the first of December. The biggest story: Anthropic has delayed pre-training of its next frontier model by at least six weeks, to January, to strengthen security and alignment. Chief executive Dario Amodei also asked Congress for five rules, including mandatory testing and a sixty to ninety day wait before a much stronger model can help build its successor. OpenAI answered the same day with a call for industry-agreed, evolving limits on how capable superintelligence can become, but without saying who would enforce them. Anthropic also released four papers in which a Claude model found new quantum algorithms for lattice problems. Cloudflare checked them and says post-quantum encryption remains safe in practice. For automotive engineering, Accenture is buying seventy percent of Volkswagen's engineering company IAV to build an AI-driven engineering services business, with Volkswagen keeping thirty percent. In other news, Nvidia created new compliance and national security roles as Jensen Huang faces Congress this week. Cursor is now called Grok Build, with new price tiers. AWS opened re:Invent with shared memory for teams of coding agents. OpenAI shut down Agent Builder and its Evals platform. Figma lets enterprise teams publish AI skills to a workspace. And SKF Vertevo, SKF's automotive bearings business, starts trading in Stockholm today.",
- "stories": [
-  {
-   "cat": "gen",
-   "top": true,
-   "date": "30 Nov",
-   "headline": "Anthropic delays its next frontier model by at least six weeks and asks Congress for a speed limit on AI building AI",
-   "why": "The lab behind Claude is slowing its own release pace and proposing binding rules, which could shape when the next generation of models reaches product teams and how they are regulated.",
-   "source": "Dario Amodei · TechCrunch",
-   "body": [
-    "In an essay titled \"We Must Pace the Frontier, Part 2\", Anthropic chief executive Dario Amodei said the company has moved the start of pre-training for its next frontier model from November to January, a delay of at least six weeks. The time is going to stronger security for model weights and better alignment work. Amodei said the move was not triggered by any incident, and that the delay will be extended if Anthropic is not satisfied with progress by January. TechCrunch reports that more than 100 technical staff have been moved from areas such as pre-training and inference to alignment, security and safeguards work, while smaller internal research continues.",
-    "Anthropic will also try a 14-day waiting period after training each frontier-advancing model, during which the model cannot be used for research to improve future models. For legislation, the essay sets out five principles: risk assessments before training, mandatory government or licensed third-party testing with power to block releases, embedded evaluators with near-employee access, a 60 to 90 day waiting period before a much stronger model can help build its successor, and blocks on models that pass capability thresholds without matching safeguards.",
-    "Critics quoted by TechCrunch say Anthropic's past lobbying points the other way. For teams planning around model releases, the practical effect is a later next-generation Claude and a firmer push for pre-release testing rules."
-   ],
-   "links": [
+  "date": "2026-12-01",
+  "weekday": "Tuesday",
+  "covers": "Mon 30 Nov",
+  "glance": "Anthropic has delayed pre-training of its next frontier model to January and published lattice-cryptography results found by Claude, which Cloudflare says leave post-quantum encryption safe; OpenAI and Google DeepMind also spoke out on limits and AI that builds AI. On the engineering side, Accenture is taking 70% of Volkswagen's engineering arm IAV, SKF Vertevo lists in Stockholm today, and Volkswagen will ship major software updates to its China-built cars every three months.",
+  "brief": "Good morning. Here is Vertical News for Tuesday the first of December. Anthropic has moved the start of pre-training for its next frontier model from November to January, a delay of at least six weeks, to strengthen security and alignment work. Dario Amodei also asked lawmakers for binding rules, including mandatory testing before release and a waiting period before a much stronger model can help build its successor. Anthropic also published lattice research found by an internal Claude model. Cloudflare reviewed it and says post-quantum encryption is still safe, because the attacks would need billions of logical qubits. In engineering, Accenture will take seventy percent of Volkswagen's engineering company IAV and turn it into an AI-driven engineering services venture, with Volkswagen keeping thirty percent. OpenAI's Sam Altman and Greg Brockman called for shared industry limits on how capable superintelligence can become. Google DeepMind's new chief, Koray Kavukcuoglu, said AI now helps build better Gemini models. OpenAI has shut down Agent Builder, its Evals platform and the Prompts API. Figma now lets enterprise teams publish templates and AI skills to a single workspace. SKF Vertevo, the automotive bearing business spun out of SKF, is due to start trading in Stockholm today. Volkswagen will ship major software updates to its China-built electric cars every three months, helped by an AI tool that cuts some tests from days to hours. And in research, a Madrid team shows that choosing planet gear phasing can cut transmission error more than tenfold, while a Chinese team pairs a physics model with machine learning to predict spindle heat growth. That's the brief.",
+  "stories": [
     {
-     "label": "Dario Amodei – We Must Pace the Frontier, Part 2",
-     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      "cat": "gen",
+      "top": true,
+      "date": "30 Nov",
+      "headline": "Anthropic delays its next frontier model to January and asks lawmakers for a speed limit on AI building AI",
+      "why": "The maker of Claude is slowing its own release pace and asking for binding rules, which affects when the next model generation reaches product teams and how it will be regulated.",
+      "source": "Dario Amodei · The Decoder · Digital Today",
+      "body": [
+        "In a new essay, \"We Must Pace the Frontier, Part 2\", Anthropic chief executive Dario Amodei said the company has moved the start of pre-training for its next frontier model from November to January, a delay of at least six weeks. The time will go to stronger protection of model weights and more alignment work, and Anthropic says it will extend the delay if it is not satisfied with progress by January. Reports say more than 100 technical staff have been moved into safety, security and alignment roles.",
+        "Anthropic will also try a 14-day waiting period after training each frontier-advancing model, during which the model cannot be used to help develop its successors. For legislation, the essay proposes risk assessments before training, mandatory testing by government or licensed third parties with the power to block releases, embedded evaluators, and a 60 to 90 day wait before a much stronger model can help build the next one.",
+        "For teams that plan around model releases, the practical effect is a later next-generation Claude. For European readers, the proposal sits close to the EU AI Act's approach of testing before deployment, and it raises pressure on US lawmakers to act."
+      ],
+      "links": [
+        {"label": "Dario Amodei", "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"},
+        {"label": "The Decoder", "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"},
+        {"label": "Digital Today", "url": "https://www.digitaltoday.co.kr/en/view/132998/anthropic-imposes-14-day-wait-for-follow-on-ai-development-delays-next-model-training-by-six-weeks"}
+      ]
     },
     {
-     "label": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      "cat": "gen",
+      "top": true,
+      "date": "30 Nov – 1 Dec",
+      "headline": "Claude finds new quantum attacks on lattice problems, and Cloudflare says post-quantum encryption is still safe",
+      "why": "An AI system has produced new research in core security maths, and the answer for engineering teams is clear: the post-quantum encryption now being deployed is not broken.",
+      "source": "Anthropic · Cloudflare",
+      "body": [
+        "Anthropic published a set of mathematics papers on Module-LWE and Module-SIS, the lattice problems behind the post-quantum standards ML-KEM and ML-DSA, together with a machine-checked formalisation in the Lean proof language. The results were found by an internal research version of Claude. The papers describe new quantum algorithms for these problems but call them \"galactic\": faster in theory, impractical at real sizes.",
+        "Cloudflare's cryptography team reviewed the work early on 1 December. It says a straightforward implementation would need at least billions of logical qubits, while today's machines have thousands. For the smaller ML-DSA parameter set, the estimated attack cost is above 2 to the power of 1,000 operations, against a security target of 2 to the power of 128. Cloudflare adds that 73% of human traffic to its network is already post-quantum encrypted.",
+        "The advice for product and vehicle software teams does not change: keep migrating to post-quantum cryptography, including for long-lived connected-car systems. The bigger signal is that frontier labs now publish original results in security mathematics, which raises new questions about disclosure."
+      ],
+      "links": [
+        {"label": "Cloudflare", "url": "https://blog.cloudflare.com/pq-is-still-safe/"},
+        {"label": "Anthropic on GitHub", "url": "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices"}
+      ]
+    },
+    {
+      "cat": "eng",
+      "top": true,
+      "date": "30 Nov",
+      "headline": "Accenture takes 70% of Volkswagen's engineering arm IAV to build an AI-driven engineering services venture",
+      "why": "One of Germany's largest vehicle engineering, calibration and testing firms moves under a consultancy that wants to sell AI-assisted development of software-defined vehicles across industries.",
+      "source": "Accenture · Volkswagen Group · Automotive World",
+      "body": [
+        "Accenture and Volkswagen Group announced that Accenture will take a 70% stake in IAV, the Berlin-founded engineering company, and lead it as a joint venture. Volkswagen keeps 30% and stays on as an anchor customer. The venture will offer AI-driven engineering for software-defined products, starting with vehicles and expanding into aerospace, industrial equipment, energy and defence. No price was disclosed, and the deal still needs regulatory approval.",
+        "Reports of the deal first surfaced in August. IAV, which works on powertrain, electronics, calibration and vehicle validation, has been under pressure: it has been cutting a large part of its German workforce under an agreement with the IG Metall union. Accenture has been building an automotive engineering business through deals such as its purchase of AOX and its work with Coretura, the Volvo Group and Daimler Truck software venture.",
+        "For OEMs and suppliers, this is another sign that calibration, testing and embedded-software work is being repackaged as AI-assisted engineering services, and that carmakers are moving non-core engineering capacity off their own books. Test and validation engineers should expect more of this work to be bought as a service."
+      ],
+      "links": [
+        {"label": "Accenture", "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"},
+        {"label": "HDmotori (August report)", "url": "https://www.hdmotori.it/volkswagen-iav-accenture/"}
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
+      "date": "30 Nov",
+      "headline": "OpenAI's Altman and Brockman call for shared industry limits on how capable superintelligence can become",
+      "why": "The two largest labs now both talk about capability limits, but OpenAI prefers industry standards to the legal rules Anthropic wants.",
+      "source": "OpenAI · Startup Fortune · Madrobot",
+      "body": [
+        "Hours after Anthropic's essay, OpenAI published a post signed by Sam Altman and Greg Brockman titled \"People must remain in control of the future\". It proposes two principles for shared standards across frontier labs: superintelligence should be kept within limits relative to human intelligence, loosened only as safety and alignment methods improve, and each new capability threshold should be crossed only after showing that enough safeguards are in place.",
+        "As a common yardstick, OpenAI suggests perplexity, a measure of how well a model predicts text, used alongside other evaluations. It says it will publish its own progress on that measure over time, and says it would rather never build superintelligence than lose human control of it.",
+        "Coverage points out what is missing: the post does not say where the first limit sits, who would check compliance, or what happens to a lab that ignores it. For European policy watchers, the contrast between voluntary industry limits and Anthropic's call for testing with legal force is the main takeaway."
+      ],
+      "links": [
+        {"label": "OpenAI", "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"},
+        {"label": "Startup Fortune", "url": "https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/"},
+        {"label": "Madrobot", "url": "https://madrobot.blog/2026/11/30/altman-brockman-cap-superintelligence-labs/"}
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
+      "date": "30 Nov",
+      "headline": "Google DeepMind's new chief says AI is now helping build better Gemini models",
+      "why": "AI that speeds up its own development is the issue behind this week's calls for limits, and Google now says openly that it is happening inside its lab.",
+      "source": "Financial Times via Business Standard · WinBuzzer",
+      "body": [
+        "Koray Kavukcuoglu, who took over as head of Google DeepMind from Demis Hassabis in August, told the Financial Times that AI models increasingly help develop their successors and that this is driving recent capability gains. WinBuzzer reports that DeepMind gives AI agents compute to run some experiments on their own for the next model generation. Kavukcuoglu said the lab is still far from AI planning and building its own successor, and that Google will keep human oversight of the process.",
+        "Google has released four new Gemini models in recent months, named Argon, Carbon, Hydrogen and Neon, and Kavukcuoglu singled out Neon for its balance of performance and cost. Alphabet is expected to spend about 205 billion dollars on AI infrastructure this year.",
+        "For product teams, the message is that release cycles at the big labs are likely to stay fast and uneven. For policy, it adds weight to the question both Anthropic and OpenAI raised the same day: how to set limits on AI that helps build AI."
+      ],
+      "links": [
+        {"label": "Business Standard", "url": "https://www.business-standard.com/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html"},
+        {"label": "WinBuzzer", "url": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn"}
+      ]
+    },
+    {
+      "cat": "pm",
+      "top": false,
+      "date": "30 Nov",
+      "headline": "OpenAI shuts down Agent Builder, its Evals platform and the reusable Prompts API",
+      "why": "Teams that prototyped AI features or ran evaluations on these tools must now run them elsewhere, a reminder of platform risk in AI tooling.",
+      "source": "OpenAI developer docs",
+      "body": [
+        "Three OpenAI developer products reached their scheduled end on 30 November, six months after the deprecation notice in June. Agent Builder, the visual tool for building agent workflows, is replaced by the Agents SDK or ChatGPT workspace agents. The Evals API and dashboard, including datasets, graders and the prompt optimiser, point users to the open-source tool Promptfoo. Reusable prompt objects stored through the Prompts API are retired, and OpenAI says prompts should live in application code. ChatKit, the embeddable chat interface, stays.",
+        "Evals had already been read-only since the end of October, so most active users should have moved. The change still matters for product teams that used Agent Builder as a low-code way to test AI features without engineering time.",
+        "The wider lesson for product strategy: AI vendors are consolidating around code-first SDKs and their own workspace agents. Keep prompts, evaluation sets and agent logic in your own repositories, so a vendor shutdown costs days rather than months."
+      ],
+      "links": [
+        {"label": "OpenAI deprecations", "url": "https://developers.openai.com/api/docs/deprecations"}
+      ]
+    },
+    {
+      "cat": "ux",
+      "top": false,
+      "date": "30 Nov",
+      "headline": "Figma lets enterprise teams publish templates and AI skills to a single workspace",
+      "why": "Design-system teams can now give AI skills to one business unit instead of the whole company, making it easier to tailor AI output to each product.",
+      "source": "Figma release notes",
+      "body": [
+        "Figma began rolling out workspace publishing on its Enterprise plan. Admins and designers can now publish templates for FigJam, Figma Slides and Figma Make, as well as custom AI skills, to a workspace, meaning a department or business unit. This sits between the existing options of publishing to the whole organisation or to a single team. Skills are reusable instructions that shape what Figma's AI agent produces, such as a product area's tone, layouts or component rules.",
+        "The update follows the arrival of Figma's agent in FigJam and Slides last week and earlier admin controls over which outside AI tools can read design files.",
+        "For large companies with several products or brands, this closes a practical gap: a skill tuned for one design system no longer has to be shared with everyone or kept inside one team. Design-system owners can treat skills like components, with an owner, a version and a defined audience."
+      ],
+      "links": [
+        {"label": "Figma release notes", "url": "https://www.figma.com/release-notes/"},
+        {"label": "Figma help: custom skills", "url": "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma"}
+      ]
+    },
+    {
+      "cat": "bear",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "SKF Vertevo, SKF's automotive bearing business, is due to start trading in Stockholm today",
+      "why": "The world's largest bearing maker is now two companies, and car and truck makers will deal with a stand-alone automotive bearing supplier.",
+      "source": "SKF · Automotive World · EFN",
+      "body": [
+        "SKF Vertevo, the automotive business spun out of SKF, is due to have its first day of trading on Nasdaq Stockholm on 1 December. SKF shareholders on the record date of 27 November receive one Vertevo share of the same class for every five SKF shares they held. The company is led by chief executive Kerstin Enochsson, with Håkan Buskhe as board chair. Analysts quoted by EFN put the cost of the separation at 2.5 to 3 billion Swedish kronor.",
+        "At its capital markets day on 17 November, Vertevo set targets of an adjusted operating margin above 6% in the medium term and at least 8% in the long term. It competes with Schaeffler, Timken and the merging NSK and NTN in wheel-end, driveline and e-motor bearings.",
+        "For automotive buyers, little changes day to day, but pricing, engineering priorities and investment in areas such as EV motor bearings will now be set by a pure automotive company. The first trading price will show how investors value it next to SKF's industrial business."
+      ],
+      "links": [
+        {"label": "SKF (record date release)", "url": "https://www.inderes.se/en/releases/record-date-for-distribution-of-skf-vertevo-and-publication-of-listing-prospectus"},
+        {"label": "Automotive World", "url": "https://www.automotiveworld.com/news/skf-vertevo-aims-for-8-margin-as-standalone-supplier/"}
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "30 Nov",
+      "headline": "Volkswagen will ship major software updates to its China-built EVs every three months, helped by AI-assisted testing",
+      "why": "A European carmaker is matching Chinese software speed by cutting test cycles from days to hours, a benchmark for anyone running vehicle software validation.",
+      "source": "Latest EV News",
+      "body": [
+        "Volkswagen plans one major software update every three months for cars built on CEA, the China Electronic Architecture it developed with Xpeng, according to Latest EV News. CEA uses about 30% fewer control units than earlier architectures, with more central computing. The first model is the ID. UNYX 07, followed by models including the ID. UNYX 06, ID. Era 5X and ID. Aura T6.",
+        "The architecture was developed in 18 months. Volkswagen says an in-house AI tool called C-Brain has cut some tests from two to three days to two to three hours, and one bug fix was shipped in 20 minutes. From 2027, cockpit and driver assistance functions move onto a shared central computer, and CEA will extend to plug-in hybrids and petrol cars. Using CEA in Europe is being discussed but not decided.",
+        "For validation teams in Europe, the numbers show what short release cycles demand: automated, largely virtual regression testing that runs in hours. The open question is how such cadence fits with European type-approval and software-update rules."
+      ],
+      "links": [
+        {"label": "Latest EV News", "url": "https://www.latestevnews.com/articles/vw-speeds-up-updates-with-xpeng-technology"}
+      ]
+    },
+    {
+      "cat": "res",
+      "top": false,
+      "date": "25 Nov",
+      "headline": "Planet phasing cuts transmission error in planetary gears more than tenfold, a Madrid study finds",
+      "why": "Choosing tooth counts well is a free way to reduce noise and losses in planetary stages such as EV reduction gears, before any micro-geometry work.",
+      "source": "Machines (MDPI), UNED",
+      "body": [
+        "Researchers at UNED's Department of Mechanics in Madrid used their own analytical gear model, based on minimum elastic potential energy, to study planetary spur gear sets. The model computes how mesh stiffness and load sharing change through the mesh cycle, and from this the transmission error and the friction losses at the sun-planet and planet-ring contacts. The paper is peer-reviewed and was published in Machines on 25 November.",
+        "Planet phasing had the largest effect. With four planets and standard tooth profiles, peak-to-peak transmission error was 0.27 micrometres when the planets mesh out of step, against 4.29 micrometres when they mesh in step. Shifting the planet tooth profile reduced both transmission error and friction losses, while tip relief gave a smaller extra gain, best at slightly above 7 micrometres depth. The study does not add new test data and leaves out assembly and manufacturing errors.",
+        "For drivetrain engineers, the result supports choosing tooth counts for out-of-step meshing early in design, as a cheap way to cut excitation and NVH in e-axle and transmission planetary stages."
+      ],
+      "links": [
+        {"label": "Machines 14(12), 1405", "url": "https://www.mdpi.com/2075-1702/14/12/1405"}
+      ]
+    },
+    {
+      "cat": "res",
+      "top": false,
+      "date": "27 Nov",
+      "headline": "Physics model plus machine learning predicts bearing-driven spindle heat growth within a third of a micrometre",
+      "why": "Letting machine learning correct only what the physics model gets wrong is a practical template for test–simulation correlation in thermal models of shafts and bearings.",
+      "source": "Machines (MDPI), Zhejiang University of Technology",
+      "body": [
+        "A team from Zhejiang University of Technology and the machine maker Zhejiang Jinhuo Technology built a hybrid model of how a machine-tool spindle grows axially as it heats up. A physics chain models bearing friction heat, heat flow through the spindle and the resulting thermal expansion. An LSTM neural network is then trained only on the gap between this physics prediction and measurements. Sensor positions were chosen by clustering temperature signals. The peer-reviewed paper was published in Machines on 27 November.",
+        "On a test spindle run at stepwise rising speeds, the hybrid model reached a mean error of 0.287 micrometres, about 81% lower than the physics model alone and 47% lower than a neural network alone. Under falling speeds the mean error was 0.301 micrometres.",
+        "For virtual validation work, the method keeps the physics model as the interpretable baseline and uses data only to fix systematic error. The same approach could carry over to thermal models of bearing-supported shafts in e-drives and to digital twins of test rigs."
+      ],
+      "links": [
+        {"label": "Machines 14(12), 1411", "url": "https://www.mdpi.com/2075-1702/14/12/1411"}
+      ]
     }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": true,
-   "date": "30 Nov – 1 Dec",
-   "headline": "Claude finds new quantum lattice algorithms, and Cloudflare says post-quantum encryption is still safe",
-   "why": "This is a real case of an AI system producing new cryptography research, and it answers the question many security and product teams were asking: deployed post-quantum encryption is not broken.",
-   "source": "Anthropic (GitHub) · Cloudflare · Unite.AI",
-   "body": [
-    "Anthropic published four research papers on lattice problems, the maths behind the post-quantum standards ML-KEM and ML-DSA, together with a machine-checked Lean 4 formalisation. According to Unite.AI, the results were found by an internal research Claude model and the formal proofs were written by AI. The formalisation lists 132 main theorems. The main paper describes new quantum algorithms for the Module-LWE and Module-SIS problems, but calls them 'galactic': fast in theory, impractical at real sizes.",
-    "Cloudflare reviewed the work the next day. It says a straightforward implementation would need billions of logical qubits, against the thousands available today, and that at deployed parameter sizes the attacks are far slower than the best known classical ones. Its estimate for attacking ML-DSA is above 2 to the power of 1,000 operations, against a target security level of 2 to the power of 128. Cloudflare says 73% of human traffic to its network is already post-quantum encrypted.",
-    "For engineering teams, the advice does not change: keep migrating to post-quantum cryptography. The bigger signal is that frontier labs now produce publishable research in core security mathematics, which makes responsible disclosure a growing issue."
-   ],
-   "links": [
-    {
-     "label": "Cloudflare – PQ is still safe",
-     "url": "https://blog.cloudflare.com/pq-is-still-safe/"
-    },
-    {
-     "label": "Anthropic – lattice papers on GitHub",
-     "url": "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices"
-    },
-    {
-     "label": "Unite.AI",
-     "url": "https://www.unite.ai/anthropics-claude-discovers-lattice-algorithms-with-practical-limits/"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "top": true,
-   "date": "30 Nov",
-   "headline": "Accenture buys 70% of Volkswagen's engineering arm IAV to build an AI-driven engineering services business",
-   "why": "One of Germany's largest vehicle engineering and testing firms moves under a consultancy that wants to sell AI-assisted development of software-defined vehicles to the whole industry.",
-   "source": "Accenture · Volkswagen Group · Handelsblatt",
-   "body": [
-    "Accenture and Volkswagen Group announced that Accenture will take a 70% stake in IAV GmbH, the Berlin-founded engineering company, and lead it as a joint venture. Volkswagen, until now IAV's largest shareholder, keeps 30% and stays on as an anchor customer. The venture will offer AI-driven engineering services for software-defined products, including software-defined vehicles, and expand from automotive into aerospace, industrial equipment, energy and defence. No price was disclosed; Handelsblatt cites a reported valuation of about 200 million euros. The deal needs regulatory approval and has no stated closing date.",
-    "Accenture says the market for software-defined product development and engineering transformation is worth 69.8 billion dollars in 2026 and will grow about 11% a year to 105.8 billion dollars in 2030, based on figures it commissioned. IAV has struggled recently: it reported an operating loss of 86.8 million euros in 2024 on revenue of 942 million euros and has been cutting jobs in Germany.",
-    "For OEMs and suppliers, this is another sign that calibration, validation and embedded software work is being repackaged as AI-assisted engineering services, and that carmakers are moving non-core engineering capacity off their own books."
-   ],
-   "links": [
-    {
-     "label": "Accenture newsroom",
-     "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"
-    },
-    {
-     "label": "Volkswagen Group",
-     "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905"
-    },
-    {
-     "label": "Handelsblatt",
-     "url": "https://www.handelsblatt.com/unternehmen/industrie/us-uebernahme-accenture-uebernimmt-mehrheit-an-vw-tochter-iav/100273770.html"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "30 Nov",
-   "headline": "OpenAI's Altman and Brockman call for industry-wide, evolving limits on how capable superintelligence can become",
-   "why": "The two largest labs now both talk about capability limits, but OpenAI wants shared industry standards rather than the legal rules Anthropic is asking for.",
-   "source": "OpenAI · Madrobot",
-   "body": [
-    "Hours after Anthropic's essay, OpenAI published a post signed by Sam Altman, Greg Brockman and the company, titled \"People must remain in control of the future\". It proposes two principles for shared standards across frontier labs. First, superintelligence should have limits relative to human intelligence, which can be loosened as safety, security and alignment methods improve. Second, crossing each capability threshold should first require showing that enough safeguards are in place.",
-    "As a common yardstick, OpenAI suggests perplexity, a measure of how well a model predicts text, which it calls its closest approximation of model IQ, used alongside other evaluations. It commits to publish its own perplexity progress over time and points to its September pause in training its most capable models as a precedent. The post says OpenAI would rather never build superintelligence than lose human control over it.",
-    "Coverage notes what is missing: the post does not say where the first threshold sits, who would verify compliance, or what happens to a lab that ignores the limits. For policy watchers in Europe, the contrast with Anthropic's call for testing with legal teeth is the main takeaway."
-   ],
-   "links": [
-    {
-     "label": "OpenAI – People must remain in control of the future",
-     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-    },
-    {
-     "label": "Madrobot",
-     "url": "https://madrobot.blog/2026/11/30/altman-brockman-cap-superintelligence-labs/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "30 Nov – 1 Dec",
-   "headline": "Nvidia creates new compliance and national-security roles as Jensen Huang faces Congress this week",
-   "why": "Export-control enforcement on AI chips affects GPU supply and pricing for everyone building on AI infrastructure, including European cloud and simulation users.",
-   "source": "Nvidia · CNBC",
-   "body": [
-    "Nvidia announced an expanded export-control compliance programme on Monday. It is creating a chief compliance officer and a chief security officer, both reporting to the CEO, plus a vice president for global intelligence and national security who will assess risks in products and customers. The changes build on a new board committee for national security and export controls. Nvidia will also require its Fleet Intelligence tool, which lets customers verify chip identity and location, for non-US 'neocloud' providers. The tool already covers more than 100,000 data-centre GPUs.",
-    "The company also said it wants Congress to set legal limits on which chips can go to which countries and in what volumes. CNBC reports that Huang and Nvidia's general counsel face closed-door interviews with House committees on Tuesday and public testimony before the Senate Banking Committee on Thursday, over allegations linking a person close to Huang to Chinese intelligence and chip smuggling. No wrongdoing has been established.",
-    "For buyers of GPU capacity outside the US, expect more location checks and paperwork from smaller cloud providers."
-   ],
-   "links": [
-    {
-     "label": "Nvidia newsroom",
-     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
-    },
-    {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "top": false,
-   "date": "30 Nov – 1 Dec",
-   "headline": "Cursor is renamed Grok Build, with new price tiers and outside models moved to pay-as-you-go credit",
-   "why": "Many product and frontend teams use Cursor daily; the rename changes pricing, how Claude and Gemini are billed, and how teams mention the agent in their tools.",
-   "source": "Grok · Startup Fortune",
-   "body": [
-    "SpaceX's AI unit has renamed Cursor, the AI coding editor it bought in August, as Grok Build. The desktop editor keeps its cube logo and existing agent sessions, while the older Grok Build terminal tool stays as a companion that now runs Cursor's agent software. Grok's product page says Grok Build routes work across Grok, Anthropic, OpenAI and open-weight models. A rewritten Agents Window is in open beta.",
-    "New monthly tiers are Free, Plus at 8 dollars, Premium at 30, Super at 100 and Ultra at 200. According to Startup Fortune, Grok and Cursor's own Composer models draw on the subscription, while Claude and Gemini are billed at API list price from prepaid credit on Premium and above. Existing plans continue unchanged, but switching to a new plan cannot be undone. From 7 December, teams must tag @Build instead of @Cursor in Slack, GitHub, Linear and Jira. A new command imports settings, permissions and MCP servers from Claude Code.",
-    "For engineering managers, this is a good moment to check privacy-mode settings, update automations that use the old mention, and compare costs if your team relies heavily on Claude inside the editor."
-   ],
-   "links": [
-    {
-     "label": "Grok Build product page",
-     "url": "https://grok.com/product/build"
-    },
-    {
-     "label": "Startup Fortune",
-     "url": "https://startupfortune.com/cursor-is-now-grok-build-as-spacex-folds-its-coding-app-into-grok/"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "top": false,
-   "date": "30 Nov",
-   "headline": "AWS opens re:Invent with shared team memory for coding agents and AI that checks code with formal proofs",
-   "why": "AWS is pitching agents that learn as a team and code checked by maths, both of which change how product organisations staff and review software work.",
-   "source": "Amazon · SiliconANGLE",
-   "body": [
-    "AWS's re:Invent conference opened in Las Vegas on Monday, running until 4 December with more than 60,000 attendees. On day one, AWS introduced Kiro Crews, where a team's coding agents share memory, skills and schedules, so a correction made by one developer becomes a skill for everyone. It also announced Project C2, which combines AI agents with automated reasoning tools such as the Lean theorem prover. AWS says it found more than 800 bugs across 22 open-source projects and is opening access to a limited number of customers.",
-    "AWS Quick, its AI productivity suite, gained documents, sheets and slides that people and agents edit together, plus industry-specific agents; AWS names 3M, Allianz and BMW Group as customers. SiliconANGLE reports a preview where each Amazon WorkSpaces cloud desktop gets a role-based agent, running Claude Code with GitHub and Asana connectors and governed by IT policy. Its usage logs record tokens and cost, not prompts or responses.",
-    "For product leaders, the theme is governance: agents get their own identities, permissions and desktops. Check what is logged before rolling these out in regulated teams."
-   ],
-   "links": [
-    {
-     "label": "Amazon – re:Invent 2026 news",
-     "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
-    },
-    {
-     "label": "SiliconANGLE",
-     "url": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "top": false,
-   "date": "30 Nov",
-   "headline": "OpenAI shuts down Agent Builder, its Evals platform and the reusable Prompts API",
-   "why": "Teams that built prototypes or eval pipelines on these OpenAI tools now need to run them elsewhere, a reminder of platform risk in fast-moving AI tooling.",
-   "source": "OpenAI developer docs",
-   "body": [
-    "Three OpenAI developer products reached their scheduled end on 30 November, six months after the deprecation notice of 3 June. Agent Builder, the visual tool for building agent workflows launched with AgentKit, is replaced by the Agents SDK or ChatGPT Workspace Agents. The Evals API and dashboard, including datasets, the prompt optimiser and graders, point users to the open-source tool Promptfoo. Reusable prompt objects at the /v1/prompts endpoint are retired, and OpenAI says prompts should move into application code. ChatKit, the embeddable chat interface, remains available.",
-    "Evals became read-only on 31 October, so most active users should already have moved. The change still matters for product teams that used Agent Builder as a low-code way to prototype AI features without engineering time.",
-    "The broader lesson for product strategy: AI vendors are consolidating around code-first SDKs and their own workspace agents. Keep prompts, evaluation sets and agent logic in your own repositories so a vendor shutdown costs days, not months."
-   ],
-   "links": [
-    {
-     "label": "OpenAI – deprecations",
-     "url": "https://developers.openai.com/api/docs/deprecations"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": false,
-   "date": "30 Nov",
-   "headline": "Figma lets enterprise teams publish templates and AI skills to a workspace",
-   "why": "Design-system and DesignOps teams can now share AI skills and templates with one business unit instead of the whole company, which makes it easier to tailor AI output to each product area.",
-   "source": "Figma release notes",
-   "body": [
-    "Figma started rolling out workspace publishing on its Enterprise plan on Monday. Admins and designers can now publish templates for FigJam, Figma Slides and Figma Make, and custom AI skills, to a workspace, meaning a department or business unit. This sits alongside the existing options of publishing to a whole organisation or a single team. Skills are reusable instructions that shape what Figma's AI agent produces, for example following a product area's tone, layouts or component rules.",
-    "The update follows Figma's agent arriving in FigJam and Slides on 23 November, and earlier admin controls over which outside AI tools can read design files.",
-    "For large organisations with several products or brands, this closes a practical gap. Until now, a skill tuned for one product's design system had to be shared with everyone or kept within one team. Teams that own design systems should consider treating skills like components: versioned, owned and published to the people who need them."
-   ],
-   "links": [
-    {
-     "label": "Figma release notes",
-     "url": "https://www.figma.com/release-notes/"
-    },
-    {
-     "label": "Figma help – custom skills",
-     "url": "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma"
-    }
-   ]
-  },
-  {
-   "cat": "bear",
-   "top": false,
-   "date": "1 Dec",
-   "headline": "SKF Vertevo, SKF's automotive bearings business, starts trading on Nasdaq Stockholm today",
-   "why": "From today the world's largest bearing maker is split into an industrial company and a separately listed automotive supplier, which changes who OEM buyers and investors deal with.",
-   "source": "SKF · Spin-Off Weekly",
-   "body": [
-    "SKF Vertevo, the automotive business spun out of SKF, is expected to have its first day of trading on Nasdaq Stockholm on Tuesday 1 December. Shareholders on the record date of 27 November receive one Vertevo share of the same class for every five SKF A or B shares they held. SKF shares have traded without the right to Vertevo shares since 26 November, and the spin-off is expected to qualify for tax-neutral treatment under Sweden's Lex ASEA rules.",
-    "At its capital markets day in November, Vertevo set targets of an operating margin above 6% in the medium term and at least 8% in the long term. It will compete directly with Schaeffler, Timken and the merging NSK and NTN in wheel-end, driveline and e-motor bearings for car and truck makers.",
-    "For automotive buyers, little changes day to day, but contracts, engineering contacts and investment priorities will now be set by a pure automotive company. The first trading price will show how investors value it against SKF's industrial business."
-   ],
-   "links": [
-    {
-     "label": "SKF – record date and listing prospectus",
-     "url": "https://www.prnewswire.com/news-releases/record-date-for-distribution-of-skf-vertevo-and-publication-of-listing-prospectus-302934920.html"
-    },
-    {
-     "label": "Spin-Off Weekly",
-     "url": "https://spinoffanalysis.substack.com/p/spin-off-weekly-week-of-november"
-    }
-   ]
-  }
- ],
- "watch": [
-  {
-   "title": "EU hybrid import quotas start",
-   "text": "Quotas on full, mild and plug-in hybrid imports from all non-EU countries apply from today for about 200 days, with China and Japan given the largest allocations.",
-   "link": {
-    "label": "EUROMETAL",
-    "url": "https://eurometal.net/eu-to-impose-quotas-on-hybrid-car-imports-from-1-december/"
-   }
-  },
-  {
-   "title": "Huang before Congress",
-   "text": "Closed-door House interviews today and Senate Banking testimony on Thursday could shape US chip-export rules, with the Commerce Secretary due on 10 December.",
-   "link": {
-    "label": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
-   }
-  },
-  {
-   "title": "Anthropic's January decision",
-   "text": "Anthropic says it will extend the pre-training delay if it is not satisfied with its safety and security progress by January.",
-   "link": {
-    "label": "Dario Amodei",
-    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-   }
-  }
- ],
- "sources": [
-  {
-   "label": "Dario Amodei – We Must Pace the Frontier, Part 2 (30 Nov)",
-   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-  },
-  {
-   "label": "TechCrunch – Anthropic delays its next AI model as Amodei calls for laws to slow the frontier (30 Nov)",
-   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-  },
-  {
-   "label": "OpenAI – People must remain in control of the future (30 Nov)",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-  },
-  {
-   "label": "Madrobot – Altman and Brockman want labs to cap superintelligence (30 Nov)",
-   "url": "https://madrobot.blog/2026/11/30/altman-brockman-cap-superintelligence-labs/"
-  },
-  {
-   "label": "Cloudflare – Post-quantum is still safe (1 Dec)",
-   "url": "https://blog.cloudflare.com/pq-is-still-safe/"
-  },
-  {
-   "label": "Anthropic – formal-math lattice papers on GitHub (30 Nov)",
-   "url": "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices"
-  },
-  {
-   "label": "Unite.AI – Anthropic's Claude discovers lattice algorithms with practical limits (30 Nov)",
-   "url": "https://www.unite.ai/anthropics-claude-discovers-lattice-algorithms-with-practical-limits/"
-  },
-  {
-   "label": "Accenture – Volkswagen Group and Accenture to form AI-driven engineering joint venture (30 Nov)",
-   "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"
-  },
-  {
-   "label": "Volkswagen Group – same announcement (30 Nov)",
-   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905"
-  },
-  {
-   "label": "Handelsblatt – Accenture übernimmt Mehrheit an VW-Tochter IAV (30 Nov)",
-   "url": "https://www.handelsblatt.com/unternehmen/industrie/us-uebernahme-accenture-uebernimmt-mehrheit-an-vw-tochter-iav/100273770.html"
-  },
-  {
-   "label": "Nvidia – Expanded national security and export controls compliance programmes (30 Nov)",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
-  },
-  {
-   "label": "CNBC – Jensen Huang faces Congress hearings this week (30 Nov)",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
-  },
-  {
-   "label": "Grok – Grok Build product page (accessed 1 Dec)",
-   "url": "https://grok.com/product/build"
-  },
-  {
-   "label": "Startup Fortune – Cursor is now Grok Build (1 Dec)",
-   "url": "https://startupfortune.com/cursor-is-now-grok-build-as-spacex-folds-its-coding-app-into-grok/"
-  },
-  {
-   "label": "Amazon – AWS re:Invent 2026 news briefing (30 Nov)",
-   "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
-  },
-  {
-   "label": "SiliconANGLE – The cloud desktop becomes the control point for AI agents (30 Nov)",
-   "url": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/"
-  },
-  {
-   "label": "OpenAI – API deprecations (shutdowns dated 30 Nov)",
-   "url": "https://developers.openai.com/api/docs/deprecations"
-  },
-  {
-   "label": "Figma – Release notes: publish templates and skills to a workspace (30 Nov)",
-   "url": "https://www.figma.com/release-notes/"
-  },
-  {
-   "label": "SKF – Record date for distribution of SKF Vertevo (10 Nov)",
-   "url": "https://www.prnewswire.com/news-releases/record-date-for-distribution-of-skf-vertevo-and-publication-of-listing-prospectus-302934920.html"
-  },
-  {
-   "label": "Spin-Off Weekly – Week of November 30, 2026 (30 Nov)",
-   "url": "https://spinoffanalysis.substack.com/p/spin-off-weekly-week-of-november"
-  },
-  {
-   "label": "EUROMETAL – EU to impose quotas on hybrid car imports from 1 December",
-   "url": "https://eurometal.net/eu-to-impose-quotas-on-hybrid-car-imports-from-1-december/"
-  }
- ],
- "note": "All summaries are paraphrased. Market estimates and benchmark figures are company-reported."
+  ],
+  "watch": [
+    {"title": "EU hybrid import quotas start", "text": "The EU's provisional caps on hybrid and plug-in hybrid imports from China and other non-EU countries take effect from 1 December, with China's share set at an annualised 350,000 cars.", "link": {"label": "GoAuto", "url": "https://www.goauto.com.au/news/general-news/2026-11-30/101197.html"}},
+    {"title": "Anthropic's January decision", "text": "Anthropic says it will extend its pre-training delay if it is not satisfied with safety and security progress by January.", "link": {"label": "The Decoder", "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"}},
+    {"title": "Route-wide driving assistance in Germany", "text": "Mercedes' KBA-approved MB.DRIVE ASSIST PRO opens to early users in Stuttgart and Munich this month, ahead of UN R171 rules taking wider effect in January.", "link": {"label": "Latest EV News", "url": "https://www.latestevnews.com/articles/mercedes-kba-approves-driver-assistance-from-a-to-b"}}
+  ],
+  "sources": [
+    {"label": "Dario Amodei – We Must Pace the Frontier, Part 2 (30 Nov)", "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"},
+    {"label": "The Decoder – Anthropic pauses frontier model releases and shifts over 100 staff to safety (30 Nov)", "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"},
+    {"label": "Digital Today – Anthropic imposes 14-day wait, delays next model training (30 Nov)", "url": "https://www.digitaltoday.co.kr/en/view/132998/anthropic-imposes-14-day-wait-for-follow-on-ai-development-delays-next-model-training-by-six-weeks"},
+    {"label": "Cloudflare – Post-quantum cryptography is still safe (1 Dec)", "url": "https://blog.cloudflare.com/pq-is-still-safe/"},
+    {"label": "Anthropic – formal-math lattice papers (30 Nov)", "url": "https://github.com/anthropics/formal-math/tree/lattice-papers/lattices"},
+    {"label": "Accenture – Volkswagen Group and Accenture to form AI-driven engineering joint venture (30 Nov)", "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"},
+    {"label": "HDmotori – Volkswagen, IAV and Accenture (13 Aug)", "url": "https://www.hdmotori.it/volkswagen-iav-accenture/"},
+    {"label": "OpenAI – People must remain in control of the future (30 Nov)", "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"},
+    {"label": "Startup Fortune – OpenAI wants superintelligence limits but hasn't said where they fall (30 Nov)", "url": "https://startupfortune.com/openai-wants-superintelligence-limits-but-hasnt-said-where-they-fall/"},
+    {"label": "Madrobot – OpenAI wants AI labs to limit how smart superintelligence gets (30 Nov)", "url": "https://madrobot.blog/2026/11/30/altman-brockman-cap-superintelligence-labs/"},
+    {"label": "Business Standard – Google DeepMind chief says AI models are now helping build better AI (30 Nov)", "url": "https://www.business-standard.com/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html"},
+    {"label": "WinBuzzer – DeepMind chief says AI helped build better Gemini models (30 Nov)", "url": "https://winbuzzer.com/2026/11/30/deepmind-chief-says-ai-helped-build-better-gemini-models-xcxwbn"},
+    {"label": "OpenAI – API deprecations (30 Nov shutdowns)", "url": "https://developers.openai.com/api/docs/deprecations"},
+    {"label": "Figma – Release notes (30 Nov)", "url": "https://www.figma.com/release-notes/"},
+    {"label": "Figma Help – Create and manage custom skills", "url": "https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma"},
+    {"label": "SKF – Record date for distribution of SKF Vertevo (Nov)", "url": "https://www.inderes.se/en/releases/record-date-for-distribution-of-skf-vertevo-and-publication-of-listing-prospectus"},
+    {"label": "Automotive World – SKF Vertevo aims for 8% margin as standalone supplier (17 Nov)", "url": "https://www.automotiveworld.com/news/skf-vertevo-aims-for-8-margin-as-standalone-supplier/"},
+    {"label": "EFN – Analyst on SKF Vertevo listing (7 Sep)", "url": "https://efn.se/analytikern-om-skf-vertevos-notering-trovardighetsfraga"},
+    {"label": "Latest EV News – VW speeds up updates with Xpeng technology (30 Nov)", "url": "https://www.latestevnews.com/articles/vw-speeds-up-updates-with-xpeng-technology"},
+    {"label": "Machines – Friction power losses and dynamic load in planetary spur gears (25 Nov)", "url": "https://www.mdpi.com/2075-1702/14/12/1405"},
+    {"label": "Machines – Thermal network–LSTM residual fusion for spindle thermal deformation (27 Nov)", "url": "https://www.mdpi.com/2075-1702/14/12/1411"},
+    {"label": "GoAuto – Europe's automotive industry in transition (30 Nov)", "url": "https://www.goauto.com.au/news/general-news/2026-11-30/101197.html"},
+    {"label": "Latest EV News – KBA approves Mercedes driver assistance from A to B (30 Nov)", "url": "https://www.latestevnews.com/articles/mercedes-kba-approves-driver-assistance-from-a-to-b"}
+  ],
+  "note": "All summaries are paraphrased. Research results are as reported by the authors. Volkswagen's test-time figures are company-reported."
 }
