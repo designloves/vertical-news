@@ -1,362 +1,467 @@
 {
- "date": "2026-12-02",
- "weekday": "Wednesday",
- "covers": "Tue 1 Dec",
- "glance": "Ford will end car production in Cologne in 2028, blaming costs, Chinese rivals and EU CO2 rules, while Sweden posted a record 53.5% EV share in November. Amazon and Nvidia both moved into open-weight models, and SKF Vertevo made a quiet start as a listed bearing company in Stockholm. In the EU, the AI Act's nudifier ban and AI-content marking rules apply from today.",
- "stories": [
-  {
-   "cat": "auto",
-   "top": true,
-   "date": "1 Dec",
-   "headline": "Ford will stop building cars in Cologne in June 2028, cutting about 2,300 jobs",
-   "why": "One of Germany's oldest car plants, rebuilt for EVs only three years ago, is closing car assembly, a clear sign of how hard European EV production is to make pay.",
-   "source": "Ford · Reuters · SEC filing",
-   "body": [
-    "Ford said on Tuesday that vehicle assembly at its Cologne-Niehl plant will end in June 2028. About 2,300 jobs, mostly in assembly and linked administration, will go, with severance paid under a social plan agreed in 2025. Ford had spent about 2 billion dollars turning the site, which has built cars since 1931, into an EV factory with room for 250,000 cars a year. It now builds the electric Explorer and Capri, and GlobalData expects it to run at only about 22% of capacity this year.",
-    "Ford Europe chief Jim Baumbick blamed high German labour and energy costs, Chinese rivals that build and ship cars for about 10,000 euros less, and EU CO2 targets he says need EVs at about 28% of sales while real demand is nearer 17%. Ford's European sales are down almost 16% so far this year.",
-    "Parts production stays at Niehl after 2028, and the Merkenich campus remains Ford's German base for development and vehicle testing, with a 45 million dollar upgrade. New passenger cars will come from partnerships with Renault and Geely, with five new models promised by 2029. Suppliers to the Cologne line should plan for the end date now."
-   ],
-   "links": [
+  "date": "2026-12-02",
+  "weekday": "Wednesday",
+  "covers": "Tue 1 Dec",
+  "glance": "Ford will end car production in Cologne in 2028, and SKF's automotive bearing spin-off Vertevo made its Stockholm debut at about 5.5 billion kronor. At AWS re:Invent, Amazon released Ergo, a large open-weight model, while OpenAI and Nvidia added security and open-model launches of their own. Sweden and Norway posted record electric car shares, and simulation and PLM vendors leaned further into GPUs and AI agents.",
+  "brief": "Here is Vertical News for Wednesday the second of December. Ford will stop building cars in Cologne in June 2028, its last German car plant, cutting about two thousand three hundred jobs. It blames German costs and Chinese competition. At AWS re:Invent, Amazon released Ergo, an open-weight model with one point one trillion parameters, priced at one dollar per million input tokens on Bedrock. SKF Vertevo, SKF's automotive bearing business, started trading in Stockholm and closed its first day valued at about five and a half billion kronor. OpenAI brought its GPT-6 Cyber security model to Bedrock and will place engineers with AWS in customer teams. AWS also launched Quick Docs, where AI agents edit beside people with their own cursors. Nvidia announced its Nemotron 4 open models and a small driving model for autonomous machines. Under the EU AI Act, older generative AI systems must mark their output as AI-made from today. Google now lets users opt out of AI training while keeping their search history. Candera released a Figma plugin that checks automotive HMI designs before handoff. Electric cars took a record fifty-three and a half percent of new registrations in Sweden in November, and almost ninety-eight percent in Norway. Factorial signed a solid-state battery deal with an unnamed top-ten carmaker. PTC launched Orion, an AI layer across its CAD and PLM tools. Synopsys reported GPU speedups of up to a hundred and thirty times for Ansys solvers. And a new study matched a ball bearing model to rig tests within eight and a half percent.",
+  "stories": [
     {
-     "label": "Ford (German)",
-     "url": "https://www.fromtheroad.ford.com/de/de/articles/2026/Ford-beendet-im-Juni-2028-die-Fahrzeugproduktion-in-Koeln"
+      "cat": "auto",
+      "top": true,
+      "date": "1 Dec",
+      "headline": "Ford will stop building cars in Cologne in June 2028, cutting about 2,300 jobs",
+      "why": "Germany loses another OEM assembly line, and suppliers feeding Ford's Cologne EVs lose that volume.",
+      "source": "AP via Michigan Public · CBT News",
+      "body": [
+        "Ford will end vehicle assembly at its Cologne-Niehl plant in June 2028. It is the company's last car plant in Germany. About 2,300 jobs will go, mostly in assembly and related administration for the electric Explorer and Capri. Ford's Europe president, Jim Baumbick, blamed German labour and energy costs and Chinese competition, and said Ford's European business has lost money for more than ten years.",
+        "Ford spent about 2 billion dollars turning Cologne into an EV plant that can build 250,000 vehicles a year. Production started in 2023, but the plant was cut to a single shift in 2025 after 1,000 job cuts. Component production at Niehl and the Merkenich engineering, parts and sales campus will continue, with 45 million dollars going into modernising Merkenich. Saarlouis has already stopped building cars.",
+        "Ford's future European models will come from partnerships with Renault and with Geely in Valencia, with five new models due by 2029. For drivetrain, bearing and test suppliers, that moves sourcing decisions towards partner platforms and away from Ford's own German plants."
+      ],
+      "links": [
+        {
+          "label": "Michigan Public (AP)",
+          "url": "https://www.michiganpublic.org/economy/2026-12-01/ford-germany-production"
+        },
+        {
+          "label": "CBT News",
+          "url": "https://www.cbtnews.com/ford-end-production-cutting-2300-jobs/"
+        }
+      ]
     },
     {
-     "label": "Reuters via Business Day",
-     "url": "https://www.businessday.co.za/motoring/2026-12-01-ford-to-stop-building-cars-in-germany-due-to-ev-rules-chinese-rivalry/"
+      "cat": "gen",
+      "top": true,
+      "date": "1 Dec",
+      "headline": "Amazon releases Ergo, a 1.1-trillion-parameter open-weight model for coding and agents",
+      "why": "European teams that must host models themselves now have a near-frontier, non-Chinese open option.",
+      "source": "The Decoder · ITPro",
+      "body": [
+        "Amazon used the first keynote of AWS re:Invent in Las Vegas to release Ergo, its first open-weight model. It is a mixture-of-experts model with 1.1 trillion parameters, 55 billion of them active per token, and a context window of one million tokens. ITPro reports it was trained on Amazon's own Trainium chips. The weights are on Hugging Face and run with vLLM and SGLang, and the model works with coding agents including Claude Code, Codex and Kiro.",
+        "On Bedrock, Ergo costs 1 dollar per million input tokens and 3 dollars per million output tokens. Amazon reports 74.2% on DeepSWE and says Ergo trails Claude Opus 5.5 and GPT-6 Astra in its own real-world tests. These figures have not been checked independently. The licence allows free commercial use, except for companies reselling it as a hosted service with more than 20 million dollars in annual revenue.",
+        "For product and engineering teams, this is a cheap model they can run in their own environment, which matters where data must stay in Europe or on premises."
+      ],
+      "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+        },
+        {
+          "label": "ITPro",
+          "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+        }
+      ]
     },
     {
-     "label": "Ford 8-K filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000037996/000003799626000197/exhibit99todecember12026.htm"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": true,
-   "date": "1 Dec",
-   "headline": "Amazon releases Ergo, its first open-weight model, and new guardrails for AI agents",
-   "why": "A large US cloud provider now offers a free-to-modify coding and agent model, giving teams wary of Chinese open models a new option to run on their own infrastructure.",
-   "source": "CNBC · Amazon",
-   "body": [
-    "At its re:Invent conference in Las Vegas, AWS released Ergo, an open-weight model aimed at software engineering and agent workflows. The weights are on Hugging Face under a licence that allows changes and commercial use. On Amazon Bedrock it costs 1 dollar per million input tokens and 3 dollars per million output tokens, and AWS says it runs at more than 400 tokens per second on its Trainium3 chips. Amazon did not publish a parameter count or independent benchmark results.",
-    "AWS executive Peter DeSantis said customers feel uneasy about relying on non-US open models, as Washington weighs limits on Chinese AI labs. Ergo is pitched as a US-made alternative.",
-    "AWS also previewed Greenlight, which turns plain-language rules into hard checks that stop an agent from taking actions outside policy, and made AWS Context generally available to give agents a shared map of company data. For product teams building agents, the message is that control and auditability are becoming platform features, not something each team writes itself."
-   ],
-   "links": [
-    {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+      "cat": "bear",
+      "top": true,
+      "date": "1 Dec",
+      "headline": "SKF Vertevo starts trading in Stockholm, valued at about 5.5 billion kronor",
+      "why": "A pure-play automotive bearing maker is now listed in Sweden and will make its own pricing and footprint calls.",
+      "source": "SKF Vertevo · MarketScreener · Marketmate",
+      "body": [
+        "SKF Vertevo, the automotive bearing business spun out of SKF, began trading on Nasdaq Stockholm's Large Cap list on Tuesday. SKF shareholders received one Vertevo share for every five SKF shares they held. The company has about 91 million shares in total, most of them B shares.",
+        "The B share opened at 60 kronor, swung between 57 and 71.47 kronor during the day, and closed at about 61 kronor. That gives a market value of roughly 5.5 billion kronor. SKF's own B share slipped 0.6%. Vertevo is led by Kerstin Enochsson and has about 7,500 employees. It makes customised bearings for passenger cars, commercial vehicles, two- and three-wheelers, performance cars and the aftermarket. Enochsson says the focus will be speed, profitable growth and a leaner organisation.",
+        "For OEMs and competing suppliers, Vertevo is now a standalone negotiating partner. Its first decisions on pricing, plants and EV bearing programmes are worth watching."
+      ],
+      "links": [
+        {
+          "label": "SKF Vertevo press release (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trading-skf-vertevos-shares-commences-084900694.html"
+        },
+        {
+          "label": "MarketScreener",
+          "url": "https://www.marketscreener.com/news/skf-s-spin-off-skf-vertevo-has-been-a-good-deal-for-shareholders-so-far-ce7851dfda81f522"
+        },
+        {
+          "label": "Marketmate (Swedish)",
+          "url": "https://www.marketmate.se/stockholmsborsen-stangde-hogre-skf-vertevo-och-ai-rally-pa-wall-street/"
+        }
+      ]
     },
     {
-     "label": "Amazon",
-     "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
-    }
-   ]
-  },
-  {
-   "cat": "bear",
-   "top": true,
-   "date": "1 Dec",
-   "headline": "SKF Vertevo starts trading in Stockholm and ends its first day valued at about 5.6 billion kronor",
-   "why": "The world's largest bearing maker's automotive arm is now a stand-alone listed company, which will change how it competes for OEM and e-mobility business.",
-   "source": "SKF Vertevo · EFN",
-   "body": [
-    "Shares in SKF Vertevo, the automotive bearing business spun out of SKF, began trading on Nasdaq Stockholm on Tuesday under the tickers SKFVER A and SKFVER B. SKF shareholders received one Vertevo share for every five SKF shares. The company has about 91 million shares and reported net sales of about 23.7 billion kronor over the twelve months to September.",
-    "The B share opened just under 60 kronor, briefly rose above 71 kronor and closed around 61 kronor, Swedish media reported. That puts the company's value at roughly 5.5 to 5.6 billion kronor, well below one year's sales. Chief executive Kerstin Enochsson said the split lets the company make structural changes it could not make inside SKF. Analysts warned that index funds and large-cap managers are likely to sell, with no big anchor buyer stepping in.",
-    "Vertevo supplies hub, driveline and e-motor bearings to car and truck makers and the aftermarket. As a smaller, focused company, it will be watched for how fast it acts on costs and on competition from Chinese bearing makers."
-   ],
-   "links": [
-    {
-     "label": "SKF Vertevo",
-     "url": "https://www.prnewswire.com/news-releases/trading-in-skf-vertevos-shares-commences-today-on-nasdaq-stockholm-302953698.html"
+      "cat": "pm",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "OpenAI brings GPT-6 Cyber to Amazon Bedrock and embeds engineers with AWS in customer teams",
+      "why": "AI security testing is becoming a product you buy through your existing cloud contract.",
+      "source": "The Next Web · The Neuron",
+      "body": [
+        "Sam Altman appeared on the re:Invent stage to announce that eligible AWS customers can now use GPT-6 Cyber, OpenAI's model for finding software vulnerabilities, on Bedrock through a programme called Daybreak Red. Other GPT-6 models are offered through Daybreak Blue. Daybreak links to AWS's new agentic security service, Continuum, and fixes can be passed to Codex. JPMorgan already uses GPT-6 Cyber on Bedrock for penetration testing.",
+        "The two companies will also place AWS and OpenAI engineers together inside customer teams, which OpenAI describes as a first between a cloud provider and an AI lab. OpenAI is offering up to 25 million dollars in AWS credits, 50,000 dollars per firm, to operators of essential services such as health, banking, energy and water. The credits expire on 31 March 2027.",
+        "For product leaders, the message is that OpenAI is now fully multi-cloud, and that vulnerability hunting with AI is being packaged as an enterprise service."
+      ],
+      "links": [
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-aws-gpt-6-cyber-bedrock-daybreak-credits"
+        },
+        {
+          "label": "The Neuron",
+          "url": "https://www.theneuron.ai/news/aws-and-openai-bring-gpt-6-cyber-to-bedrock-and-engineers-to-customer-teams/"
+        }
+      ]
     },
     {
-     "label": "EFN (Swedish)",
-     "url": "https://efn.se/skf-vertevo-debuterar-borsvarde-pa-53-miljarder"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "1 Dec",
-   "headline": "Electric cars take a record 53.5% of new car registrations in Sweden in November",
-   "why": "Sweden's EV market is speeding up again, with private buyers returning, which matters for Volvo, Polestar and every supplier planning European volumes.",
-   "source": "Mobility Sweden",
-   "body": [
-    "Sweden registered 24,343 new cars in November, 16% more than a year earlier, according to industry body Mobility Sweden. Battery-electric cars made up 53.5% of them, up from 40% a year ago and the highest share for any month so far. Electric registrations rose 53%, while plug-in hybrids fell to about 21% of the market.",
-    "For the first eleven months, the EV share is close to 45%, up from 36%. Companies still buy about six in ten new cars, but the group says private demand is clearly recovering, and it credits a lower taxable benefit for company EVs as a key policy tool. Electric vans reached just over 28% of light truck registrations, and 10% of new heavy trucks were electric.",
-    "Volvo's XC40/EX40 was the most registered EV in November, ahead of the Tesla Model Y, according to Swedish motoring site Carup. The figures show that the Nordic market is moving well ahead of the EU average."
-   ],
-   "links": [
-    {
-     "label": "Mobility Sweden (Swedish)",
-     "url": "https://via.tt.se/pressmeddelande/4664062/elbilsrekord-i-november?lang=sv"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "1 Dec",
-   "headline": "Factorial signs a sixth major carmaker to develop its solid-state battery",
-   "why": "More large OEMs are testing solid-state cells, a technology that could change pack design, thermal management and vehicle weight later this decade.",
-   "source": "Factorial Energy (GlobeNewswire)",
-   "body": [
-    "US battery developer Factorial Energy has signed a joint development agreement with an unnamed top-10 global carmaker for its Solstice all-solid-state battery. Factorial will deliver cells for the carmaker to test against its automotive requirements, and the two will then study how the cells could fit into vehicle battery packs.",
-    "Solstice uses a sulfide-based solid electrolyte, and Factorial says it could reach up to 450 Wh/kg, well above today's lithium-ion cells. Factorial's partners now include Mercedes-Benz, Stellantis, Hyundai, Kia and Volkswagen's battery company PowerCo. Together with the new partner, they made about 49% of EV sales in Europe and the US last year, the company says. No timeline for production was given.",
-    "For vehicle engineers, solid-state cells promise lighter packs and better thermal stability, but they bring new test needs, including pressure handling and long-term ageing. Development agreements like this are the step where OEM validation work starts."
-   ],
-   "links": [
-    {
-     "label": "Factorial Energy",
-     "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology/2481031"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "top": false,
-   "date": "1 Dec",
-   "headline": "PTC launches Orion, an AI layer that lets agents work across its CAD, PLM and requirements tools",
-   "why": "Engineering teams using Creo, Windchill or Codebeamer get agents that can read product data, but only within existing permissions and with human sign-off.",
-   "source": "Unite.AI · PTC",
-   "body": [
-    "At its PTC NEXT event in Barcelona, PTC introduced Orion, its first AI platform built to read and interpret product data. It gives agents across PTC's tools a common base, and ties what each agent may do to existing product-data permissions and human approval. The release adds more than 10 new agents and Model Context Protocol (MCP) tools.",
-    "Creo 2027 lets engineers attach requirements and design standards for the assistant to consider alongside the 3D model, and can suggest sketch constraints and place common fasteners. Windchill 2027 opens parts, documents and change data to approved AI agents through MCP and can find duplicate parts. A Codebeamer MCP server, in preview, gives agents read-only access to requirements and traceability links. A new tool, PTC Ignition, maps requirements to product functions so the effect of changes can be judged early.",
-    "For automotive and supplier teams, the focus on traceability and permissions is what makes agents usable in regulated development, where every change must be documented."
-   ],
-   "links": [
-    {
-     "label": "Unite.AI",
-     "url": "https://www.unite.ai/ptc-introduces-orion-as-common-ai-layer-for-product-data/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "1 Dec",
-   "headline": "Nvidia announces Nemotron 4 open models and a 'decision model' that routes tasks",
-   "why": "Another large US company is committing to open-weight models, widening choice for teams that want to host and adapt models themselves.",
-   "source": "CNBC",
-   "body": [
-    "Nvidia announced Nemotron 4, a family of open-weight models in three sizes: Ultra for advanced planning, Super for agents and coding, and Lightning for cheap, high-volume work. Super will be released first, in early 2027, with the other two after it. Nvidia did not give parameter counts.",
-    "It also introduced Nemotron Decision, which Nvidia calls its first decision model. It sends each task to the most suitable model, so simple requests do not use an expensive reasoning model. Nvidia also plans open models for biotech, autonomous vehicles, robots and structured data. Nvidia vice president Kari Briski said open models are a long-term commitment for the company.",
-    "Together with Amazon's Ergo, the launch shows US companies moving to fill the open-model space now led by Chinese labs such as DeepSeek and Moonshot. For product teams, routing models like Decision point to a cost pattern worth copying: use small models by default and escalate only when needed."
-   ],
-   "links": [
-    {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "30 Nov – 1 Dec",
-   "headline": "Nvidia adds chip tracking for overseas clouds as lawmakers question Jensen Huang over smuggling",
-   "why": "Tighter controls on where AI chips go could affect GPU supply and cloud options for companies outside the US, including in Europe.",
-   "source": "CNBC · CBS News · Axios",
-   "body": [
-    "Nvidia said on Monday it is expanding its export-control programme to limit smuggling and diversion of AI chips. Some non-US cloud providers that specialise in AI will have to use its Fleet Intelligence software, which checks each chip's identity and location, and Nvidia will also check customer sites after delivery. The company is adding a chief compliance officer, a chief security officer and a vice president for national security risk.",
-    "The changes came just before chief executive Jensen Huang faced US lawmakers. After a closed-door briefing with House committees that lasted about 12 hours, Republican committee chairs said Nvidia does not take national security seriously enough, Axios reported. Huang's prepared statement said Nvidia follows export law and does not knowingly sell to likely diverters. A public Senate Banking Committee appearance is set for later this week.",
-    "For European buyers of GPU capacity, more checks on chip location may mean more paperwork from cloud providers, and possibly slower access for smaller ones."
-   ],
-   "links": [
-    {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+      "cat": "ux",
+      "top": false,
+      "date": "30 Nov – 1 Dec",
+      "headline": "AWS launches Quick Docs, where AI agents edit beside people with their own cursors",
+      "why": "'Agent as co-editor' is turning into a standard pattern for productivity software.",
+      "source": "TechCrunch · About Amazon · ITPro",
+      "body": [
+        "Amazon has announced AI-native Docs, Sheets and Slides under its AWS Quick brand, aimed at Microsoft 365 and Google Workspace. In Quick Docs, each AI agent gets its own cursor, makes tracked changes and replies to comments, like a human collaborator. Docs enters preview in December, with Sheets and Slides following in January 2027. Amazon says more than 150,000 of its own employees use the Docs technology each month. AWS Quick starts at 20 dollars per user per month.",
+        "In the re:Invent keynote on 1 December, AWS also announced IAM for Agents, which gives each agent its own verifiable identity, plus Greenlight for guardrails and Assurance for auditing what agents did.",
+        "For UX designers, visible agent cursors, tracked changes and comment threads are a concrete answer to how people supervise AI edits. For product managers, identity and audit for each agent are becoming basic platform features rather than add-ons."
+      ],
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "label": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        }
+      ]
     },
     {
-     "label": "CBS News",
-     "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/"
+      "cat": "gen",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "Nvidia announces Nemotron 4 open models and Alpamayo 2 Edge for autonomous machines",
+      "why": "Open models are getting more competitive, and Alpamayo targets autonomy work directly.",
+      "source": "Nvidia · Android Headlines",
+      "body": [
+        "At its GTC event in Washington, Nvidia announced Nemotron 4, a family of open models in three tiers: Super, Ultra and Lightning. Super comes first, in early 2027. Nvidia claims up to five times higher throughput but gave no parameter counts. Partners including Microsoft, Salesforce, CrowdStrike and Rockwell report accuracy gains of up to 60% in their own tests.",
+        "Nvidia also released Nemotron 3.5 Decision, an 8-billion-parameter model that routes tasks to other models, due later in December. It also announced Model Risk Bench, a set of more than 65 checks for model risk, and GR00T 2 for robots. Alpamayo 2 Edge, a 2-billion-parameter model for autonomous industrial vehicles and robots, is available now, with Caterpillar among the testers.",
+        "Coming on the same day as Amazon's Ergo, the launch shows open models becoming a main battleground. For automotive and machinery teams, a small on-device driving model from Nvidia is worth evaluating against in-house stacks."
+      ],
+      "links": [
+        {
+          "label": "Nvidia press release",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx"
+        },
+        {
+          "label": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/nvidia-nemotron-4-open-ai-models.html"
+        }
+      ]
     },
     {
-     "label": "Axios",
-     "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "2 Dec",
-   "headline": "EU AI Act: the ban on AI nudifiers and the duty to mark AI-generated content apply from today",
-   "why": "Any product that generates images, video, audio or text for EU users now needs machine-readable marking and safeguards against abusive imagery.",
-   "source": "William Fry · Regulation (EU) 2026/1744",
-   "body": [
-    "Two parts of the EU AI Act, as changed by the Digital Omnibus on AI (Regulation 2026/1744), apply from 2 December 2026. First, a new ban covers AI systems used to create non-consensual intimate images and child sexual abuse material. It is not limited to dedicated 'nudify' apps: law firms note it reaches systems where such misuse is reasonably foreseeable, so providers should be able to show content filters, prompt safeguards and incident handling.",
-    "Second, providers of generative AI systems must mark synthetic audio, images, video and text in a machine-readable way so they can be detected as AI-generated. Commentators note that no approved EU technical standard for this marking exists yet, so the transparency Code of Practice is the main guide. Fines for banned practices can reach 7% of global turnover.",
-    "For design and product teams, this means checking that image and text features add watermarks or metadata, and that labelling for users is in place. The larger high-risk obligations were pushed to December 2027 and August 2028."
-   ],
-   "links": [
-    {
-     "label": "William Fry",
-     "url": "https://www.williamfry.com/knowledge/eu-ai-act-omnibus-deal-reached-postponed-deadlines-watermarking-compromise-and-the-nudificiation-prohibition/"
+      "cat": "gen",
+      "top": false,
+      "date": "2 Dec",
+      "headline": "EU AI Act: older generative AI systems must mark their output as AI-made from today",
+      "why": "Any team shipping AI image, text or audio generation in the EU faces a compliance deadline today.",
+      "source": "White & Case",
+      "body": [
+        "The AI Omnibus, which amended the EU AI Act, entered into force on 27 July 2026. Most of the Act's Article 50 transparency duties have applied since 2 August. Generative AI systems already on the market before that date were given until today, 2 December 2026, to add machine-readable, detectable marking to the audio, images, video and text they produce.",
+        "Other deadlines did not change. Obligations for stand-alone high-risk systems apply from 2 December 2027. High-risk AI built into regulated products, which covers much of automotive and machinery, applies from 2 August 2028.",
+        "For product teams, the practical step is to check that every generative feature placed on the EU market before August now watermarks its output. Engineering organisations get more time, but the 2028 date for embedded AI in vehicles and machines is now fixed."
+      ],
+      "links": [
+        {
+          "label": "White & Case",
+          "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+        }
+      ]
     },
     {
-     "label": "Regulation-ai.eu",
-     "url": "https://www.regulation-ai.eu/en/omnibus/"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "top": false,
-   "date": "1 Dec",
-   "headline": "OpenAI sells ChatGPT Enterprise through AWS and brings its cyber models to Bedrock",
-   "why": "Buying ChatGPT through an existing AWS contract removes a procurement hurdle for many companies and blurs the old OpenAI-Microsoft split.",
-   "source": "OpenAI",
-   "body": [
-    "OpenAI expanded its partnership with AWS at re:Invent. ChatGPT Enterprise can now be bought through AWS Marketplace, which lets companies use existing AWS spending commitments. Amazon Bedrock Managed Agents for OpenAI is in public preview, and Codex is available on Bedrock.",
-    "The deal centres on security. OpenAI's cyber models, including GPT-6 Cyber and the GPT-6 Sol and Luna models for finding exploitable flaws, are offered to eligible AWS customers, with GPT-6.2 Cyber coming soon. OpenAI is funding up to 25 million dollars in AWS credits, up to 50,000 dollars per eligible customer in essential-service industries, valid until 31 March 2027. JPMorgan Chase, Robinhood and Notion are named as users. The two companies are also starting a joint programme that places engineers inside customers' own AWS setups.",
-    "For product leaders, the main point is choice: the leading model makers are now available in more than one cloud, which strengthens buyers' hand in price talks."
-   ],
-   "links": [
-    {
-     "label": "OpenAI",
-     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "top": false,
-   "date": "30 Nov",
-   "headline": "Apple signs more than 20 news publishers to ground Siri's AI answers, with links back to sources",
-   "why": "Paying publishers and linking to them is becoming a model for how AI assistants show sources, a pattern product teams can learn from.",
-   "source": "Gadget Review · MacRumors",
-   "body": [
-    "Apple has signed licensing deals with more than 20 news organisations so Siri can use their current and archived reporting when answering news and general questions. Named partners include the Associated Press, BBC, CNN, The Washington Post, The Guardian, The Atlantic, Axios, Condé Nast, Hearst and The Telegraph, along with several regional outlets. Siri's answers include links to the original articles.",
-    "Apple did not disclose terms. The Information reported that Apple set aside a shared pool and pays each outlet based on how much of its work Siri uses, unlike the flat fees common in other AI licensing deals. Apple says more publishers will join as Siri reaches more countries.",
-    "The deals contrast with the lawsuits other AI firms face over news content. For UX teams, the design choice to show and link sources inside AI answers is becoming standard, and usage-based payment may set a template for how content partners are paid."
-   ],
-   "links": [
-    {
-     "label": "Gadget Review",
-     "url": "https://www.gadgetreview.com/apple-signs-news-publisher-deals-to-sharpen-siris-real-time-answers"
+      "cat": "ux",
+      "top": false,
+      "date": "30 Nov – 1 Dec",
+      "headline": "Google lets users opt out of AI training without losing their search history",
+      "why": "Consent controls for AI training are becoming a design and trust issue, not just a legal one.",
+      "source": "The Hacker News",
+      "body": [
+        "Google has added a control that keeps a user's Search history on while excluding their future Search, Maps and Shopping activity from training generative AI. Until now, the only way to opt out was to switch history off completely, which also removed personalisation. The new setting covers queries, AI Mode responses, Lens uploads, voice recordings and Translate audio. It will roll out globally over the coming months.",
+        "The change follows criticism of the opt-out policy Google introduced in mid-2026, and an investigation by a consumer-law firm that began in late August.",
+        "For designers and product managers, it is a clear example of splitting one all-or-nothing privacy switch into separate choices, so users no longer have to give up a useful feature to protect their data. Teams building AI features that learn from user data are likely to face the same demand."
+      ],
+      "links": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+        }
+      ]
     },
     {
-     "label": "MacRumors (background)",
-     "url": "https://macrumors.com/2026/08/12/apple-siri-ai-publisher-talks"
+      "cat": "ux",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "Candera releases a Figma plugin that checks automotive HMI designs before handoff",
+      "why": "It narrows the gap between Figma screens and the embedded HMI software in cars.",
+      "source": "Candera via EIN Presswire",
+      "body": [
+        "Candera, which makes the CGI Studio tool for embedded and automotive user interfaces, has released a preview of a 'Figma to Candera CGI Studio' plugin on Figma Community. The plugin runs 60 rule-based checks across 10 types of HMI controls. It reports errors, warnings and suggestions linked to the affected layers, so designers can fix problems before the files reach embedded engineers. Teams can add their own rule sets in JSON, and the plugin comes with seven ready-made components.",
+        "It works with CGI Studio's existing Smart Importer. Direct export and live preview are planned. Pricing was not given.",
+        "For automotive HMI teams, the step from Figma to the target hardware is often where designs break: unsupported controls, wrong naming or layer structures the runtime cannot use. Automated checks inside the design tool move that feedback earlier, when changes are cheaper."
+      ],
+      "links": [
+        {
+          "label": "EIN Presswire",
+          "url": "https://www.einpresswire.com/article/959830070/"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "Electric cars take a record 53.5% of new car registrations in Sweden in November",
+      "why": "Plug-in hybrids are losing share fast, and Volvo's EX60 is ramping up in its home market.",
+      "source": "Mobility Sweden via Börsvärlden · Bilnytt",
+      "body": [
+        "Sweden registered 24,343 new cars in November, up 15.8% on a year earlier, according to Mobility Sweden. Battery-electric registrations rose 53.4%, taking a 53.5% share, the highest monthly share in the organisation's records and up from 40.4% a year ago. Plug-in hybrids fell 3.5%, and their share dropped from 25% to 20.8%.",
+        "From January to November, total registrations are up 4.7%. The battery-electric share is about 45%, against 36% a year earlier. The Volvo EX40/XC40 was the best seller with 1,023 cars, ahead of the Tesla Model Y, the Volvo EX30 and the new Volvo EX60 with 566. Just over 28% of new light trucks were electric, against about 10% of heavy trucks.",
+        "For drivetrain and bearing engineers, falling plug-in hybrid volumes in a key Nordic market point to a faster move to pure electric drivetrains than many supplier plans assumed."
+      ],
+      "links": [
+        {
+          "label": "Börsvärlden (Swedish)",
+          "url": "https://borsvarlden.com/artiklar/svenska-nybilsregistreringarna-steg-158-procent-i-november-mobility-sweden"
+        },
+        {
+          "label": "Bilnytt (Swedish)",
+          "url": "https://www.bilnytt.se/nyregistreringar-november-2026-elbilsrekord/"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "Norway has its best November on record, with 97.7% of new cars fully electric",
+      "why": "Sales may be getting pulled forward ahead of a proposed cut to Norway's EV tax break.",
+      "source": "OFV via TeslAnt · Reuters via Euronext",
+      "body": [
+        "Norway registered 20,669 new cars in November, up 3.9% and the highest November in the statistics of the road traffic information council OFV. Battery-electric cars took 97.7% of the market. Tesla led with 4,375 cars, although that was down almost 30% on a year earlier, ahead of Toyota and Volkswagen. The Model Y was the best-selling model, followed by the Toyota bZ4X.",
+        "Norway's 2027 budget proposal would halve the part of an EV's price that is exempt from VAT, from 300,000 to 150,000 kroner, from 1 January. That may be pulling some purchases forward. Elsewhere, Reuters reported that Tesla registrations jumped in France and Spain in November and rose 25% in Sweden.",
+        "For OEMs and suppliers, the Nordic numbers show again how quickly EV demand reacts to changes in incentives, which makes volume planning for e-drive parts harder."
+      ],
+      "links": [
+        {
+          "label": "TeslAnt (OFV data)",
+          "url": "https://teslant.com/en/news/norway-november-2026-tesla-4375-model-y-first-down-30-percent"
+        },
+        {
+          "label": "Euronext (Reuters)",
+          "url": "https://live.euronext.com/en/financial-news/tesla-registrations-rise-across-europe-november-norway-bucks-trend"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "Factorial signs a solid-state battery development deal with an unnamed top-10 carmaker",
+      "why": "Another major OEM is testing solid-state cells at pack level, not just in the lab.",
+      "source": "Seeking Alpha · GuruFocus",
+      "body": [
+        "US battery developer Factorial has signed a joint development agreement with what it calls a top-10 global automaker. It did not name the carmaker. Factorial will supply its Solstice all-solid-state cells, which the carmaker will test against automotive requirements. The two will jointly assess how the cells fit into battery packs, and the results will feed back into cell design. No financial terms, timeline or specifications were given.",
+        "Factorial already works with Mercedes-Benz on Solstice. Its shares rose about 20% on Tuesday after falling 21% over the previous four weeks.",
+        "For vehicle engineers, pack-level integration work is where solid-state cells meet real constraints: stack pressure, thermal management, crash loads and validation. An agreement at this stage suggests the carmaker is planning packaging and test programmes, not just screening chemistry."
+      ],
+      "links": [
+        {
+          "label": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4678206-factorial-energy-surges-20-percent-on-automaker-joint-development-deal"
+        },
+        {
+          "label": "GuruFocus",
+          "url": "https://www.gurufocus.com/news/9232232/factorial-energy-fac-advances-solstice-solidstate-battery-in-automaker-joint-program"
+        }
+      ]
+    },
+    {
+      "cat": "eng",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "PTC launches Orion, a shared AI layer for agents across Creo, Windchill and Codebeamer",
+      "why": "How AI agents reach CAD, PLM and requirements data shapes traceability from design to test.",
+      "source": "PTC via StockTitan",
+      "body": [
+        "At its PTC NEXT event in Barcelona, PTC introduced Orion, which it calls its first AI platform built to reason over product data. Orion is the common layer under the AI agents and MCP tools now built into PTC products, including Creo for CAD, Windchill for PLM and Codebeamer for requirements and application lifecycle management.",
+        "The release covers more than 20 new product versions, more than 10 AI agents and MCP tools and over 150 enhancements. Creo 2027 adds an AI assistant, and Windchill 2027 adds specialised agents and MCP server support. A new product, Ignition, links product architecture to engineering work across mechanical, electrical, electronic and software domains. Jetstream, for sharing and reviewing product data with traceable feedback, is now generally available. Onshape gains agents, and a read-only Codebeamer MCP server is in preview.",
+        "For validation teams, CAD and PLM data is where simulation and test start. Standard agent access to requirements, BOMs and change records could make it easier to trace a test result back to the requirement it proves."
+      ],
+      "links": [
+        {
+          "label": "PTC press release (StockTitan)",
+          "url": "https://www.stocktitan.net/news/PTC/ptc-delivers-new-wave-of-products-and-ai-capabilities-to-transform-osazw85j343a.html"
+        }
+      ]
+    },
+    {
+      "cat": "vv",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "Synopsys reports GPU speedups of up to 130x for Ansys solvers, including 94x for foggy night-driving sensor simulation",
+      "why": "Faster optical and particle simulation lets more test cases fit into a virtual validation run.",
+      "source": "Synopsys",
+      "body": [
+        "Synopsys, which now owns Ansys, published GPU benchmark results to mark a year of its partnership with Nvidia. Its internal tests show Ansys Rocky, a discrete element solver, running up to 130 times faster on a rotating-drum case. Ansys Speos, used to simulate cameras and lidar, ran a low-light, foggy driving scene 94 times faster. HFSS antenna simulation was 18 times faster. Owens Corning cut an Ansys Fluent run from about 12 hours on 132 CPU cores to one hour on two Nvidia RTX 6000 Blackwell GPUs.",
+        "Synopsys now has 20 GPU-accelerated products and links them to Nvidia's Omniverse and Isaac Sim tools for synthetic data and digital twins. All speedups are vendor-reported.",
+        "For ADAS validation, Speos speedups mean more weather and lighting cases per sensor sign-off. For drivetrain and bearing work, faster DEM in Rocky makes particle and lubricant-flow studies more practical within project timelines."
+      ],
+      "links": [
+        {
+          "label": "Synopsys newsroom",
+          "url": "https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA"
+        }
+      ]
+    },
+    {
+      "cat": "res",
+      "top": false,
+      "date": "30 Nov",
+      "headline": "Angular contact ball bearing model matches test-rig cage speed within 8.5% under combined loads",
+      "why": "It is a test-correlated way to predict ball sliding and skidding risk in high-speed bearings.",
+      "source": "Lubricants (MDPI), peer-reviewed",
+      "body": [
+        "Researchers from Jiangsu University of Technology and Zhejiang Wanli University published a peer-reviewed study in Lubricants on how angular contact ball bearings behave under combined radial and axial loads. They built a dynamic model with a dissipative contact-force law, which accounts for energy lost in each ball contact, and checked it against a test rig they built for the purpose.",
+        "From 0 to 8,000 rpm at 200 newtons, the predicted cage speed differed from the measured value by at most 8.5%, at 4,000 rpm, and by less than 2% above 5,000 rpm. Simulations then showed that the contact angle changes sharply at radial loads below about 1,500 newtons, that axial load strongly controls ball sliding, and that the bearing is most sensitive at high speed.",
+        "For EV motor and e-axle bearings running at high speed and light load, the results support using axial preload to keep sliding, and the smearing risk that comes with it, under control. The rig comparison also gives a practical example of test–simulation correlation."
+      ],
+      "links": [
+        {
+          "label": "Lubricants 14(12):458",
+          "url": "https://www.mdpi.com/2075-4442/14/12/458"
+        }
+      ]
     }
-   ]
-  }
- ],
- "watch": [
-  {
-   "title": "Huang before the Senate",
-   "text": "Nvidia's chief executive is due before the Senate Banking Committee later this week, after a tense House briefing on chip smuggling.",
-   "link": {
-    "label": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
-   }
-  },
-  {
-   "title": "EU truck weight rules",
-   "text": "Truck makers including Scania's owner Traton want higher axle limits for electric trucks before a final compromise; more talks are planned for 7 December.",
-   "link": {
-    "label": "Oskarshamns-Nytt (Swedish)",
-    "url": "https://www.oskarshamns-nytt.se/ny-strid-om-framtidens-lastbilar-scanias-bransch-slar-larm/"
-   }
-  },
-  {
-   "title": "EU vote on Tesla Assisted Driving",
-   "text": "EU type-approval experts may vote on 15 December on Tesla's supervised driving system.",
-   "link": {
-    "label": "Not a Tesla App",
-    "url": "https://notateslaapp.com/news/5098/eu-shares-agenda-for-tesla-fsd-meeting-with-possible-vote"
-   }
-  }
- ],
- "sources": [
-  {
-   "label": "Ford – Ford ends vehicle production in Cologne in June 2028 (1 Dec)",
-   "url": "https://www.fromtheroad.ford.com/de/de/articles/2026/Ford-beendet-im-Juni-2028-die-Fahrzeugproduktion-in-Koeln"
-  },
-  {
-   "label": "Reuters via Business Day – Ford to stop building cars in Germany (1 Dec)",
-   "url": "https://www.businessday.co.za/motoring/2026-12-01-ford-to-stop-building-cars-in-germany-due-to-ev-rules-chinese-rivalry/"
-  },
-  {
-   "label": "Ford – Form 8-K exhibit (1 Dec)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0000037996/000003799626000197/exhibit99todecember12026.htm"
-  },
-  {
-   "label": "CNBC – Amazon releases open-weight AI model Ergo (1 Dec)",
-   "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
-  },
-  {
-   "label": "Amazon – AWS re:Invent 2026 news briefing (1 Dec)",
-   "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
-  },
-  {
-   "label": "SKF Vertevo – Trading in SKF Vertevo's shares commences today (1 Dec)",
-   "url": "https://www.prnewswire.com/news-releases/trading-in-skf-vertevos-shares-commences-today-on-nasdaq-stockholm-302953698.html"
-  },
-  {
-   "label": "EFN – SKF Vertevo debuterar (1 Dec)",
-   "url": "https://efn.se/skf-vertevo-debuterar-borsvarde-pa-53-miljarder"
-  },
-  {
-   "label": "Mobility Sweden – Elbilsrekord i november (1 Dec)",
-   "url": "https://via.tt.se/pressmeddelande/4664062/elbilsrekord-i-november?lang=sv"
-  },
-  {
-   "label": "Factorial Energy – Joint development agreement with top-10 automaker (1 Dec)",
-   "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology/2481031"
-  },
-  {
-   "label": "Unite.AI – PTC introduces Orion as common AI layer for product data (1 Dec)",
-   "url": "https://www.unite.ai/ptc-introduces-orion-as-common-ai-layer-for-product-data/"
-  },
-  {
-   "label": "CNBC – Nvidia Nemotron 4 open models (1 Dec)",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
-  },
-  {
-   "label": "CNBC – Nvidia strengthens AI chip export controls (30 Nov)",
-   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
-  },
-  {
-   "label": "CBS News – Nvidia expands chip export controls and tracking (30 Nov)",
-   "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/"
-  },
-  {
-   "label": "Axios – GOP chair rips Nvidia CEO after House grilling (2 Dec)",
-   "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
-  },
-  {
-   "label": "William Fry – EU AI Act omnibus deal: watermarking and nudification ban (12 May)",
-   "url": "https://www.williamfry.com/knowledge/eu-ai-act-omnibus-deal-reached-postponed-deadlines-watermarking-compromise-and-the-nudificiation-prohibition/"
-  },
-  {
-   "label": "Regulation-ai.eu – Digital Omnibus on AI, Regulation (EU) 2026/1744",
-   "url": "https://www.regulation-ai.eu/en/omnibus/"
-  },
-  {
-   "label": "OpenAI – OpenAI and AWS expand partnership at re:Invent (1 Dec)",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026/"
-  },
-  {
-   "label": "Gadget Review – Apple signs news publisher deals for Siri (30 Nov)",
-   "url": "https://www.gadgetreview.com/apple-signs-news-publisher-deals-to-sharpen-siris-real-time-answers"
-  },
-  {
-   "label": "MacRumors – Apple in talks to pay publishers for Siri AI (12 Aug)",
-   "url": "https://macrumors.com/2026/08/12/apple-siri-ai-publisher-talks"
-  },
-  {
-   "label": "Oskarshamns-Nytt – Ny strid om framtidens lastbilar (1 Dec)",
-   "url": "https://www.oskarshamns-nytt.se/ny-strid-om-framtidens-lastbilar-scanias-bransch-slar-larm/"
-  },
-  {
-   "label": "Not a Tesla App – EU agenda for Tesla FSD meeting (27 Nov)",
-   "url": "https://notateslaapp.com/news/5098/eu-shares-agenda-for-tesla-fsd-meeting-with-possible-vote"
-  }
- ],
- "note": "All summaries are paraphrased. Model performance and battery figures are vendor-reported. Share prices are as reported by Swedish media."
+  ],
+  "watch": [
+    {
+      "title": "Quick Docs preview",
+      "text": "AWS's agent-first Quick Docs enters preview this month, with Sheets and Slides due in January. Early hands-on reports will show how well agent co-editing works in practice.",
+      "link": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+      }
+    },
+    {
+      "title": "Plug-in hybrid CO2 rule freeze",
+      "text": "The Commission wants to keep the plug-in hybrid utility factor at 2025 levels until 2030. Parliament and member states still have to approve, and critics are pushing back.",
+      "link": {
+        "label": "EUobserver",
+        "url": "https://euobserver.com/252674/eu-commission-delays-tougher-co2-estimates-for-hybrid-cars-in-christmas-present-to-automakers/"
+      }
+    },
+    {
+      "title": "Norway EV tax break",
+      "text": "A proposed halving of the VAT exemption for EVs from 1 January could produce a strong December and a weaker start to 2027.",
+      "link": {
+        "label": "TeslAnt",
+        "url": "https://teslant.com/en/news/norway-november-2026-tesla-4375-model-y-first-down-30-percent"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Michigan Public (AP) – Ford will stop building cars in Cologne in June 2028, cutting about 2,300 jobs (1 Dec)",
+      "url": "https://www.michiganpublic.org/economy/2026-12-01/ford-germany-production"
+    },
+    {
+      "label": "CBT News – Ford will stop building cars in Cologne in June 2028, cutting about 2,300 jobs (1 Dec)",
+      "url": "https://www.cbtnews.com/ford-end-production-cutting-2300-jobs/"
+    },
+    {
+      "label": "The Decoder – Amazon releases Ergo, a 1.1-trillion-parameter open-weight model for coding and agents (1 Dec)",
+      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+    },
+    {
+      "label": "ITPro – Amazon releases Ergo, a 1.1-trillion-parameter open-weight model for coding and agents (1 Dec)",
+      "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+    },
+    {
+      "label": "SKF Vertevo press release (Yahoo Finance) – SKF Vertevo starts trading in Stockholm, valued at about 5.5 billion kronor (1 Dec)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trading-skf-vertevos-shares-commences-084900694.html"
+    },
+    {
+      "label": "MarketScreener – SKF Vertevo starts trading in Stockholm, valued at about 5.5 billion kronor (1 Dec)",
+      "url": "https://www.marketscreener.com/news/skf-s-spin-off-skf-vertevo-has-been-a-good-deal-for-shareholders-so-far-ce7851dfda81f522"
+    },
+    {
+      "label": "Marketmate (Swedish) – SKF Vertevo starts trading in Stockholm, valued at about 5.5 billion kronor (1 Dec)",
+      "url": "https://www.marketmate.se/stockholmsborsen-stangde-hogre-skf-vertevo-och-ai-rally-pa-wall-street/"
+    },
+    {
+      "label": "The Next Web – OpenAI brings GPT-6 Cyber to Amazon Bedrock and embeds engineers with AWS in customer teams (1 Dec)",
+      "url": "https://thenextweb.com/news/openai-aws-gpt-6-cyber-bedrock-daybreak-credits"
+    },
+    {
+      "label": "The Neuron – OpenAI brings GPT-6 Cyber to Amazon Bedrock and embeds engineers with AWS in customer teams (1 Dec)",
+      "url": "https://www.theneuron.ai/news/aws-and-openai-bring-gpt-6-cyber-to-bedrock-and-engineers-to-customer-teams/"
+    },
+    {
+      "label": "TechCrunch – AWS launches Quick Docs, where AI agents edit beside people with their own cursors (30 Nov – 1 Dec)",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    },
+    {
+      "label": "About Amazon – AWS launches Quick Docs, where AI agents edit beside people with their own cursors (30 Nov – 1 Dec)",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+      "label": "Nvidia press release – Nvidia announces Nemotron 4 open models and Alpamayo 2 Edge for autonomous machines (1 Dec)",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx"
+    },
+    {
+      "label": "Android Headlines – Nvidia announces Nemotron 4 open models and Alpamayo 2 Edge for autonomous machines (1 Dec)",
+      "url": "https://www.androidheadlines.com/2026/12/nvidia-nemotron-4-open-ai-models.html"
+    },
+    {
+      "label": "White & Case – EU AI Act: older generative AI systems must mark their output as AI-made from today (2 Dec)",
+      "url": "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+    },
+    {
+      "label": "The Hacker News – Google lets users opt out of AI training without losing their search history (30 Nov – 1 Dec)",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    },
+    {
+      "label": "EIN Presswire – Candera releases a Figma plugin that checks automotive HMI designs before handoff (1 Dec)",
+      "url": "https://www.einpresswire.com/article/959830070/"
+    },
+    {
+      "label": "Börsvärlden (Swedish) – Electric cars take a record 53.5% of new car registrations in Sweden in November (1 Dec)",
+      "url": "https://borsvarlden.com/artiklar/svenska-nybilsregistreringarna-steg-158-procent-i-november-mobility-sweden"
+    },
+    {
+      "label": "Bilnytt (Swedish) – Electric cars take a record 53.5% of new car registrations in Sweden in November (1 Dec)",
+      "url": "https://www.bilnytt.se/nyregistreringar-november-2026-elbilsrekord/"
+    },
+    {
+      "label": "TeslAnt (OFV data) – Norway has its best November on record, with 97.7% of new cars fully electric (1 Dec)",
+      "url": "https://teslant.com/en/news/norway-november-2026-tesla-4375-model-y-first-down-30-percent"
+    },
+    {
+      "label": "Euronext (Reuters) – Norway has its best November on record, with 97.7% of new cars fully electric (1 Dec)",
+      "url": "https://live.euronext.com/en/financial-news/tesla-registrations-rise-across-europe-november-norway-bucks-trend"
+    },
+    {
+      "label": "Seeking Alpha – Factorial signs a solid-state battery development deal with an unnamed top-10 carmaker (1 Dec)",
+      "url": "https://seekingalpha.com/news/4678206-factorial-energy-surges-20-percent-on-automaker-joint-development-deal"
+    },
+    {
+      "label": "GuruFocus – Factorial signs a solid-state battery development deal with an unnamed top-10 carmaker (1 Dec)",
+      "url": "https://www.gurufocus.com/news/9232232/factorial-energy-fac-advances-solstice-solidstate-battery-in-automaker-joint-program"
+    },
+    {
+      "label": "PTC press release (StockTitan) – PTC launches Orion, a shared AI layer for agents across Creo, Windchill and Codebeamer (1 Dec)",
+      "url": "https://www.stocktitan.net/news/PTC/ptc-delivers-new-wave-of-products-and-ai-capabilities-to-transform-osazw85j343a.html"
+    },
+    {
+      "label": "Synopsys newsroom – Synopsys reports GPU speedups of up to 130x for Ansys solvers, including 94x for foggy night-driving sensor simulation (1 Dec)",
+      "url": "https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA"
+    },
+    {
+      "label": "Lubricants 14(12):458 – Angular contact ball bearing model matches test-rig cage speed within 8.5% under combined loads (30 Nov)",
+      "url": "https://www.mdpi.com/2075-4442/14/12/458"
+    },
+    {
+      "label": "EUobserver – EU Commission delays tougher CO2 estimates for hybrid cars (28 Nov)",
+      "url": "https://euobserver.com/252674/eu-commission-delays-tougher-co2-estimates-for-hybrid-cars-in-christmas-present-to-automakers/"
+    }
+  ],
+  "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
 }
