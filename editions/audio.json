@@ -247,8 +247,14 @@
   },
   "2026-12-01": {
     "file": "2026-12-01.mp3",
-    "sha": "61fab5b9a9b5",
-    "duration": 122.5,
+    "sha": "298b20f390bf",
+    "duration": 118.7,
+    "voice": "bf_emma"
+  },
+  "2026-12-02": {
+    "file": "2026-12-02.mp3",
+    "sha": "8822b0888d19",
+    "duration": 226.7,
     "voice": "bf_emma"
   }
 }
