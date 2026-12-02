@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-02",
+ "weekday": "Wednesday",
+ "covers": "Tue 1 Dec",
+ "glance": "Ford will end car production in Cologne in 2028, blaming costs, Chinese rivals and EU CO2 rules, while Sweden posted a record 53.5% EV share in November. Amazon and Nvidia both moved into open-weight models, and SKF Vertevo made a quiet start as a listed bearing company in Stockholm. In the EU, the AI Act's nudifier ban and AI-content marking rules apply from today.",
+ "stories": [
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "1 Dec",
+   "headline": "Ford will stop building cars in Cologne in June 2028, cutting about 2,300 jobs",
+   "why": "One of Germany's oldest car plants, rebuilt for EVs only three years ago, is closing car assembly, a clear sign of how hard European EV production is to make pay.",
+   "source": "Ford · Reuters · SEC filing",
+   "body": [
+    "Ford said on Tuesday that vehicle assembly at its Cologne-Niehl plant will end in June 2028. About 2,300 jobs, mostly in assembly and linked administration, will go, with severance paid under a social plan agreed in 2025. Ford had spent about 2 billion dollars turning the site, which has built cars since 1931, into an EV factory with room for 250,000 cars a year. It now builds the electric Explorer and Capri, and GlobalData expects it to run at only about 22% of capacity this year.",
+    "Ford Europe chief Jim Baumbick blamed high German labour and energy costs, Chinese rivals that build and ship cars for about 10,000 euros less, and EU CO2 targets he says need EVs at about 28% of sales while real demand is nearer 17%. Ford's European sales are down almost 16% so far this year.",
+    "Parts production stays at Niehl after 2028, and the Merkenich campus remains Ford's German base for development and vehicle testing, with a 45 million dollar upgrade. New passenger cars will come from partnerships with Renault and Geely, with five new models promised by 2029. Suppliers to the Cologne line should plan for the end date now."
+   ],
+   "links": [
+    {
+     "label": "Ford (German)",
+     "url": "https://www.fromtheroad.ford.com/de/de/articles/2026/Ford-beendet-im-Juni-2028-die-Fahrzeugproduktion-in-Koeln"
+    },
+    {
+     "label": "Reuters via Business Day",
+     "url": "https://www.businessday.co.za/motoring/2026-12-01-ford-to-stop-building-cars-in-germany-due-to-ev-rules-chinese-rivalry/"
+    },
+    {
+     "label": "Ford 8-K filing",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000037996/000003799626000197/exhibit99todecember12026.htm"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "1 Dec",
+   "headline": "Amazon releases Ergo, its first open-weight model, and new guardrails for AI agents",
+   "why": "A large US cloud provider now offers a free-to-modify coding and agent model, giving teams wary of Chinese open models a new option to run on their own infrastructure.",
+   "source": "CNBC · Amazon",
+   "body": [
+    "At its re:Invent conference in Las Vegas, AWS released Ergo, an open-weight model aimed at software engineering and agent workflows. The weights are on Hugging Face under a licence that allows changes and commercial use. On Amazon Bedrock it costs 1 dollar per million input tokens and 3 dollars per million output tokens, and AWS says it runs at more than 400 tokens per second on its Trainium3 chips. Amazon did not publish a parameter count or independent benchmark results.",
+    "AWS executive Peter DeSantis said customers feel uneasy about relying on non-US open models, as Washington weighs limits on Chinese AI labs. Ergo is pitched as a US-made alternative.",
+    "AWS also previewed Greenlight, which turns plain-language rules into hard checks that stop an agent from taking actions outside policy, and made AWS Context generally available to give agents a shared map of company data. For product teams building agents, the message is that control and auditability are becoming platform features, not something each team writes itself."
+   ],
+   "links": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    },
+    {
+     "label": "Amazon",
+     "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+    }
+   ]
+  },
+  {
+   "cat": "bear",
+   "top": true,
+   "date": "1 Dec",
+   "headline": "SKF Vertevo starts trading in Stockholm and ends its first day valued at about 5.6 billion kronor",
+   "why": "The world's largest bearing maker's automotive arm is now a stand-alone listed company, which will change how it competes for OEM and e-mobility business.",
+   "source": "SKF Vertevo · EFN",
+   "body": [
+    "Shares in SKF Vertevo, the automotive bearing business spun out of SKF, began trading on Nasdaq Stockholm on Tuesday under the tickers SKFVER A and SKFVER B. SKF shareholders received one Vertevo share for every five SKF shares. The company has about 91 million shares and reported net sales of about 23.7 billion kronor over the twelve months to September.",
+    "The B share opened just under 60 kronor, briefly rose above 71 kronor and closed around 61 kronor, Swedish media reported. That puts the company's value at roughly 5.5 to 5.6 billion kronor, well below one year's sales. Chief executive Kerstin Enochsson said the split lets the company make structural changes it could not make inside SKF. Analysts warned that index funds and large-cap managers are likely to sell, with no big anchor buyer stepping in.",
+    "Vertevo supplies hub, driveline and e-motor bearings to car and truck makers and the aftermarket. As a smaller, focused company, it will be watched for how fast it acts on costs and on competition from Chinese bearing makers."
+   ],
+   "links": [
+    {
+     "label": "SKF Vertevo",
+     "url": "https://www.prnewswire.com/news-releases/trading-in-skf-vertevos-shares-commences-today-on-nasdaq-stockholm-302953698.html"
+    },
+    {
+     "label": "EFN (Swedish)",
+     "url": "https://efn.se/skf-vertevo-debuterar-borsvarde-pa-53-miljarder"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "1 Dec",
+   "headline": "Electric cars take a record 53.5% of new car registrations in Sweden in November",
+   "why": "Sweden's EV market is speeding up again, with private buyers returning, which matters for Volvo, Polestar and every supplier planning European volumes.",
+   "source": "Mobility Sweden",
+   "body": [
+    "Sweden registered 24,343 new cars in November, 16% more than a year earlier, according to industry body Mobility Sweden. Battery-electric cars made up 53.5% of them, up from 40% a year ago and the highest share for any month so far. Electric registrations rose 53%, while plug-in hybrids fell to about 21% of the market.",
+    "For the first eleven months, the EV share is close to 45%, up from 36%. Companies still buy about six in ten new cars, but the group says private demand is clearly recovering, and it credits a lower taxable benefit for company EVs as a key policy tool. Electric vans reached just over 28% of light truck registrations, and 10% of new heavy trucks were electric.",
+    "Volvo's XC40/EX40 was the most registered EV in November, ahead of the Tesla Model Y, according to Swedish motoring site Carup. The figures show that the Nordic market is moving well ahead of the EU average."
+   ],
+   "links": [
+    {
+     "label": "Mobility Sweden (Swedish)",
+     "url": "https://via.tt.se/pressmeddelande/4664062/elbilsrekord-i-november?lang=sv"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "1 Dec",
+   "headline": "Factorial signs a sixth major carmaker to develop its solid-state battery",
+   "why": "More large OEMs are testing solid-state cells, a technology that could change pack design, thermal management and vehicle weight later this decade.",
+   "source": "Factorial Energy (GlobeNewswire)",
+   "body": [
+    "US battery developer Factorial Energy has signed a joint development agreement with an unnamed top-10 global carmaker for its Solstice all-solid-state battery. Factorial will deliver cells for the carmaker to test against its automotive requirements, and the two will then study how the cells could fit into vehicle battery packs.",
+    "Solstice uses a sulfide-based solid electrolyte, and Factorial says it could reach up to 450 Wh/kg, well above today's lithium-ion cells. Factorial's partners now include Mercedes-Benz, Stellantis, Hyundai, Kia and Volkswagen's battery company PowerCo. Together with the new partner, they made about 49% of EV sales in Europe and the US last year, the company says. No timeline for production was given.",
+    "For vehicle engineers, solid-state cells promise lighter packs and better thermal stability, but they bring new test needs, including pressure handling and long-term ageing. Development agreements like this are the step where OEM validation work starts."
+   ],
+   "links": [
+    {
+     "label": "Factorial Energy",
+     "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology/2481031"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "1 Dec",
+   "headline": "PTC launches Orion, an AI layer that lets agents work across its CAD, PLM and requirements tools",
+   "why": "Engineering teams using Creo, Windchill or Codebeamer get agents that can read product data, but only within existing permissions and with human sign-off.",
+   "source": "Unite.AI · PTC",
+   "body": [
+    "At its PTC NEXT event in Barcelona, PTC introduced Orion, its first AI platform built to read and interpret product data. It gives agents across PTC's tools a common base, and ties what each agent may do to existing product-data permissions and human approval. The release adds more than 10 new agents and Model Context Protocol (MCP) tools.",
+    "Creo 2027 lets engineers attach requirements and design standards for the assistant to consider alongside the 3D model, and can suggest sketch constraints and place common fasteners. Windchill 2027 opens parts, documents and change data to approved AI agents through MCP and can find duplicate parts. A Codebeamer MCP server, in preview, gives agents read-only access to requirements and traceability links. A new tool, PTC Ignition, maps requirements to product functions so the effect of changes can be judged early.",
+    "For automotive and supplier teams, the focus on traceability and permissions is what makes agents usable in regulated development, where every change must be documented."
+   ],
+   "links": [
+    {
+     "label": "Unite.AI",
+     "url": "https://www.unite.ai/ptc-introduces-orion-as-common-ai-layer-for-product-data/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "1 Dec",
+   "headline": "Nvidia announces Nemotron 4 open models and a 'decision model' that routes tasks",
+   "why": "Another large US company is committing to open-weight models, widening choice for teams that want to host and adapt models themselves.",
+   "source": "CNBC",
+   "body": [
+    "Nvidia announced Nemotron 4, a family of open-weight models in three sizes: Ultra for advanced planning, Super for agents and coding, and Lightning for cheap, high-volume work. Super will be released first, in early 2027, with the other two after it. Nvidia did not give parameter counts.",
+    "It also introduced Nemotron Decision, which Nvidia calls its first decision model. It sends each task to the most suitable model, so simple requests do not use an expensive reasoning model. Nvidia also plans open models for biotech, autonomous vehicles, robots and structured data. Nvidia vice president Kari Briski said open models are a long-term commitment for the company.",
+    "Together with Amazon's Ergo, the launch shows US companies moving to fill the open-model space now led by Chinese labs such as DeepSeek and Moonshot. For product teams, routing models like Decision point to a cost pattern worth copying: use small models by default and escalate only when needed."
+   ],
+   "links": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "30 Nov – 1 Dec",
+   "headline": "Nvidia adds chip tracking for overseas clouds as lawmakers question Jensen Huang over smuggling",
+   "why": "Tighter controls on where AI chips go could affect GPU supply and cloud options for companies outside the US, including in Europe.",
+   "source": "CNBC · CBS News · Axios",
+   "body": [
+    "Nvidia said on Monday it is expanding its export-control programme to limit smuggling and diversion of AI chips. Some non-US cloud providers that specialise in AI will have to use its Fleet Intelligence software, which checks each chip's identity and location, and Nvidia will also check customer sites after delivery. The company is adding a chief compliance officer, a chief security officer and a vice president for national security risk.",
+    "The changes came just before chief executive Jensen Huang faced US lawmakers. After a closed-door briefing with House committees that lasted about 12 hours, Republican committee chairs said Nvidia does not take national security seriously enough, Axios reported. Huang's prepared statement said Nvidia follows export law and does not knowingly sell to likely diverters. A public Senate Banking Committee appearance is set for later this week.",
+    "For European buyers of GPU capacity, more checks on chip location may mean more paperwork from cloud providers, and possibly slower access for smaller ones."
+   ],
+   "links": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/"
+    },
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "EU AI Act: the ban on AI nudifiers and the duty to mark AI-generated content apply from today",
+   "why": "Any product that generates images, video, audio or text for EU users now needs machine-readable marking and safeguards against abusive imagery.",
+   "source": "William Fry · Regulation (EU) 2026/1744",
+   "body": [
+    "Two parts of the EU AI Act, as changed by the Digital Omnibus on AI (Regulation 2026/1744), apply from 2 December 2026. First, a new ban covers AI systems used to create non-consensual intimate images and child sexual abuse material. It is not limited to dedicated 'nudify' apps: law firms note it reaches systems where such misuse is reasonably foreseeable, so providers should be able to show content filters, prompt safeguards and incident handling.",
+    "Second, providers of generative AI systems must mark synthetic audio, images, video and text in a machine-readable way so they can be detected as AI-generated. Commentators note that no approved EU technical standard for this marking exists yet, so the transparency Code of Practice is the main guide. Fines for banned practices can reach 7% of global turnover.",
+    "For design and product teams, this means checking that image and text features add watermarks or metadata, and that labelling for users is in place. The larger high-risk obligations were pushed to December 2027 and August 2028."
+   ],
+   "links": [
+    {
+     "label": "William Fry",
+     "url": "https://www.williamfry.com/knowledge/eu-ai-act-omnibus-deal-reached-postponed-deadlines-watermarking-compromise-and-the-nudificiation-prohibition/"
+    },
+    {
+     "label": "Regulation-ai.eu",
+     "url": "https://www.regulation-ai.eu/en/omnibus/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "1 Dec",
+   "headline": "OpenAI sells ChatGPT Enterprise through AWS and brings its cyber models to Bedrock",
+   "why": "Buying ChatGPT through an existing AWS contract removes a procurement hurdle for many companies and blurs the old OpenAI-Microsoft split.",
+   "source": "OpenAI",
+   "body": [
+    "OpenAI expanded its partnership with AWS at re:Invent. ChatGPT Enterprise can now be bought through AWS Marketplace, which lets companies use existing AWS spending commitments. Amazon Bedrock Managed Agents for OpenAI is in public preview, and Codex is available on Bedrock.",
+    "The deal centres on security. OpenAI's cyber models, including GPT-6 Cyber and the GPT-6 Sol and Luna models for finding exploitable flaws, are offered to eligible AWS customers, with GPT-6.2 Cyber coming soon. OpenAI is funding up to 25 million dollars in AWS credits, up to 50,000 dollars per eligible customer in essential-service industries, valid until 31 March 2027. JPMorgan Chase, Robinhood and Notion are named as users. The two companies are also starting a joint programme that places engineers inside customers' own AWS setups.",
+    "For product leaders, the main point is choice: the leading model makers are now available in more than one cloud, which strengthens buyers' hand in price talks."
+   ],
+   "links": [
+    {
+     "label": "OpenAI",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "30 Nov",
+   "headline": "Apple signs more than 20 news publishers to ground Siri's AI answers, with links back to sources",
+   "why": "Paying publishers and linking to them is becoming a model for how AI assistants show sources, a pattern product teams can learn from.",
+   "source": "Gadget Review · MacRumors",
+   "body": [
+    "Apple has signed licensing deals with more than 20 news organisations so Siri can use their current and archived reporting when answering news and general questions. Named partners include the Associated Press, BBC, CNN, The Washington Post, The Guardian, The Atlantic, Axios, Condé Nast, Hearst and The Telegraph, along with several regional outlets. Siri's answers include links to the original articles.",
+    "Apple did not disclose terms. The Information reported that Apple set aside a shared pool and pays each outlet based on how much of its work Siri uses, unlike the flat fees common in other AI licensing deals. Apple says more publishers will join as Siri reaches more countries.",
+    "The deals contrast with the lawsuits other AI firms face over news content. For UX teams, the design choice to show and link sources inside AI answers is becoming standard, and usage-based payment may set a template for how content partners are paid."
+   ],
+   "links": [
+    {
+     "label": "Gadget Review",
+     "url": "https://www.gadgetreview.com/apple-signs-news-publisher-deals-to-sharpen-siris-real-time-answers"
+    },
+    {
+     "label": "MacRumors (background)",
+     "url": "https://macrumors.com/2026/08/12/apple-siri-ai-publisher-talks"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Huang before the Senate",
+   "text": "Nvidia's chief executive is due before the Senate Banking Committee later this week, after a tense House briefing on chip smuggling.",
+   "link": {
+    "label": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+   }
+  },
+  {
+   "title": "EU truck weight rules",
+   "text": "Truck makers including Scania's owner Traton want higher axle limits for electric trucks before a final compromise; more talks are planned for 7 December.",
+   "link": {
+    "label": "Oskarshamns-Nytt (Swedish)",
+    "url": "https://www.oskarshamns-nytt.se/ny-strid-om-framtidens-lastbilar-scanias-bransch-slar-larm/"
+   }
+  },
+  {
+   "title": "EU vote on Tesla Assisted Driving",
+   "text": "EU type-approval experts may vote on 15 December on Tesla's supervised driving system.",
+   "link": {
+    "label": "Not a Tesla App",
+    "url": "https://notateslaapp.com/news/5098/eu-shares-agenda-for-tesla-fsd-meeting-with-possible-vote"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ford – Ford ends vehicle production in Cologne in June 2028 (1 Dec)",
+   "url": "https://www.fromtheroad.ford.com/de/de/articles/2026/Ford-beendet-im-Juni-2028-die-Fahrzeugproduktion-in-Koeln"
+  },
+  {
+   "label": "Reuters via Business Day – Ford to stop building cars in Germany (1 Dec)",
+   "url": "https://www.businessday.co.za/motoring/2026-12-01-ford-to-stop-building-cars-in-germany-due-to-ev-rules-chinese-rivalry/"
+  },
+  {
+   "label": "Ford – Form 8-K exhibit (1 Dec)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000037996/000003799626000197/exhibit99todecember12026.htm"
+  },
+  {
+   "label": "CNBC – Amazon releases open-weight AI model Ergo (1 Dec)",
+   "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+  },
+  {
+   "label": "Amazon – AWS re:Invent 2026 news briefing (1 Dec)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+  },
+  {
+   "label": "SKF Vertevo – Trading in SKF Vertevo's shares commences today (1 Dec)",
+   "url": "https://www.prnewswire.com/news-releases/trading-in-skf-vertevos-shares-commences-today-on-nasdaq-stockholm-302953698.html"
+  },
+  {
+   "label": "EFN – SKF Vertevo debuterar (1 Dec)",
+   "url": "https://efn.se/skf-vertevo-debuterar-borsvarde-pa-53-miljarder"
+  },
+  {
+   "label": "Mobility Sweden – Elbilsrekord i november (1 Dec)",
+   "url": "https://via.tt.se/pressmeddelande/4664062/elbilsrekord-i-november?lang=sv"
+  },
+  {
+   "label": "Factorial Energy – Joint development agreement with top-10 automaker (1 Dec)",
+   "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology/2481031"
+  },
+  {
+   "label": "Unite.AI – PTC introduces Orion as common AI layer for product data (1 Dec)",
+   "url": "https://www.unite.ai/ptc-introduces-orion-as-common-ai-layer-for-product-data/"
+  },
+  {
+   "label": "CNBC – Nvidia Nemotron 4 open models (1 Dec)",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+  },
+  {
+   "label": "CNBC – Nvidia strengthens AI chip export controls (30 Nov)",
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+  },
+  {
+   "label": "CBS News – Nvidia expands chip export controls and tracking (30 Nov)",
+   "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/"
+  },
+  {
+   "label": "Axios – GOP chair rips Nvidia CEO after House grilling (2 Dec)",
+   "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
+  },
+  {
+   "label": "William Fry – EU AI Act omnibus deal: watermarking and nudification ban (12 May)",
+   "url": "https://www.williamfry.com/knowledge/eu-ai-act-omnibus-deal-reached-postponed-deadlines-watermarking-compromise-and-the-nudificiation-prohibition/"
+  },
+  {
+   "label": "Regulation-ai.eu – Digital Omnibus on AI, Regulation (EU) 2026/1744",
+   "url": "https://www.regulation-ai.eu/en/omnibus/"
+  },
+  {
+   "label": "OpenAI – OpenAI and AWS expand partnership at re:Invent (1 Dec)",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+  },
+  {
+   "label": "Gadget Review – Apple signs news publisher deals for Siri (30 Nov)",
+   "url": "https://www.gadgetreview.com/apple-signs-news-publisher-deals-to-sharpen-siris-real-time-answers"
+  },
+  {
+   "label": "MacRumors – Apple in talks to pay publishers for Siri AI (12 Aug)",
+   "url": "https://macrumors.com/2026/08/12/apple-siri-ai-publisher-talks"
+  },
+  {
+   "label": "Oskarshamns-Nytt – Ny strid om framtidens lastbilar (1 Dec)",
+   "url": "https://www.oskarshamns-nytt.se/ny-strid-om-framtidens-lastbilar-scanias-bransch-slar-larm/"
+  },
+  {
+   "label": "Not a Tesla App – EU agenda for Tesla FSD meeting (27 Nov)",
+   "url": "https://notateslaapp.com/news/5098/eu-shares-agenda-for-tesla-fsd-meeting-with-possible-vote"
+  }
+ ],
+ "note": "All summaries are paraphrased. Model performance and battery figures are vendor-reported. Share prices are as reported by Swedish media."
+}
