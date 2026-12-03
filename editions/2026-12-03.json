@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-03",
+ "weekday": "Thursday",
+ "covers": "Wed 2 Dec",
+ "glance": "US security agencies and eight big tech firms, including Anthropic, OpenAI and Google, are pushing for a faster move to post-quantum encryption after AI labs reported new findings on cryptography. Volvo Cars' sales fell 17% over three months even as its electric car sales grew 28%, and a US bill that would bar Chinese-linked cars until 2042 heads for a House vote. In AI business news, Jeff Dean's new lab raised a 1.2 billion dollar seed round, OpenAI settled its dispute with SpaceX over Cursor, and Claude can now run inside customers' own data centres.",
+ "stories": [
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "2 Dec",
+   "headline": "US agencies and eight tech giants push for faster post-quantum encryption after AI labs report new cryptography findings",
+   "why": "Any product or vehicle that ships with long-lived encryption, from web apps to connected cars, now has a firmer push to plan its post-quantum migration.",
+   "source": "CISA · NSA · The Record",
+   "body": [
+    "The US National Security Agency, the cybersecurity agency CISA and the Office of the National Cyber Director issued a joint statement on 2 December. They said frontier AI models from US companies have solved some previously unsolved maths problems that affect the cryptography protecting digital infrastructure. After talking to the companies, the agencies concluded the findings pose no immediate and widespread threat. The statement named no company or algorithm.",
+    "The NSA separately told owners and suppliers of classified and military systems to speed up their move to quantum-resistant encryption, and to remove encryption methods not approved for government use. As a stopgap where systems cannot yet be upgraded, it suggested larger keys such as 3,072-bit RSA. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a short joint statement backing adoption of NIST's post-quantum standards as soon as possible. It is unclear whether the agencies meant Anthropic's recent lattice research.",
+    "A June executive order already sets a 2035 deadline for federal migration, with high-value systems due to switch key exchange by 2030. For European teams, the practical step is the same: take stock of where RSA and elliptic-curve cryptography sit in products, firmware signing and vehicle back-ends, and plan for crypto-agility."
+   ],
+   "links": [
+    {
+     "label": "CISA – joint statement",
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    {
+     "label": "NSA – press release",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "label": "The Record",
+     "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "2 Dec",
+   "headline": "Volvo Cars' sales fall 17% over three months, but fully electric sales rise 28%",
+   "why": "Sweden's biggest carmaker is selling fewer cars but more EVs, which shifts volumes across its supplier base towards electric drivelines.",
+   "source": "Reuters via Investing.com · Sweden Herald",
+   "body": [
+    "Volvo Cars sold 150,919 cars in September to November, 17% fewer than a year earlier. Demand stayed weak in China and the United States. Fully electric cars were the bright spot: their sales rose 28% and made up 37% of the total. Plug-in hybrid sales fell 36% and now make up 19% of volumes.",
+    "In China, Volvo is working with retailers to steady the business before two cars designed for that market launch. In the US it is putting profit ahead of volume, as consumer sentiment is weak and EV incentives have been removed. In Europe, deliveries were held back because production of the new EX60 is ramping up more slowly than planned, though Volvo says demand for it is strong. The shares fell as much as 2.5% on the day.",
+    "For suppliers in Gothenburg and Ghent, the message is a smaller, more electric Volvo. Volumes of electric drive units, wheel-end parts and thermal systems for the EX60 matter more, while hybrid driveline volumes are shrinking quickly."
+   ],
+   "links": [
+    {
+     "label": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/volvo-cars-septembernovember-sales-drop-17-as-china-us-demand-drags-5060609"
+    },
+    {
+     "label": "Sweden Herald",
+     "url": "https://swedenherald.com/article/new-weak-sales-figures-for-volvo-cars"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "Jeff Dean's Discovery Loop raises a 1.2 billion dollar seed round to automate AI research",
+   "why": "A seed round this large shows investors betting on AI that improves its own models, the same idea behind recent calls for limits on AI building AI.",
+   "source": "SiliconANGLE",
+   "body": [
+    "Discovery Loop, founded in August by former Google chief scientist Jeff Dean, has raised 1.2 billion dollars in a seed round. Radical Ventures and Khosla Ventures led it, with Alphabet and more than 200 angel investors taking part, including Geoffrey Hinton, Fei-Fei Li and Yann LeCun. Co-founders include former Google researchers Sanjay Ghemawat, Oriol Vinyals and Quoc Le. The company has 43 employees and did not disclose a valuation.",
+    "Its first goal is a software engine that develops AI models automatically, which it then wants to apply to drug development, energy, water purification and cybersecurity. In three months the team says it has built a file system for AI agents, a version control tool and a cluster scheduler, and has run more than 5,000 automated improvement loops. It has begun sharing early results with a small group of companies.",
+    "For engineering organisations, the interesting part is the tooling. Agent-native file systems and automated improvement loops are the kind of infrastructure that could later reach simulation and design optimisation work."
+   ],
+   "links": [
+    {
+     "label": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "OpenAI drops its plan to cut off Cursor, now Grok Build, after a new deal with SpaceX",
+   "why": "Teams that build on third-party coding tools have seen how quickly model access can change when ownership changes.",
+   "source": "TechCrunch",
+   "body": [
+    "In August OpenAI said it would stop supplying its models to Cursor from 12 November, after SpaceX bought the AI coding tool for a reported 60 billion dollars. OpenAI pushed the date back when it arrived, and on 2 December said it had reached a new agreement with SpaceX. OpenAI's models will stay available in the product, now called Grok Build, and more developers and businesses will get access to OpenAI's Astra models.",
+    "The deal adds stronger protections on how OpenAI's models and their outputs can be used, alongside OpenAI's own safeguard improvements. TechCrunch notes that OpenAI may not want to lose a popular coding channel while it grows revenue ahead of a planned stock market listing, and that SpaceX benefits from keeping a choice of models in the tool it bought.",
+    "For product and engineering leads, the episode is a reminder to check the model terms behind any AI developer tool, and to keep the option of switching models or tools if a vendor's ownership changes."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "Claude can now run inside customers' own data centres through AWS AI Factories",
+   "why": "Regulated companies, including carmakers and suppliers with strict IP rules, get a way to use a frontier closed model without sending data to a public cloud.",
+   "source": "TechCrunch",
+   "body": [
+    "AWS and Anthropic said at re:Invent that enterprise customers can now run Claude in their own data centres for the first time. It is offered through AWS AI Factories, a fully managed AWS system installed on the customer's site. The customer provides the space and power, and AWS supplies and runs the hardware, which can be Trainium chips, Nvidia GPUs or both, plus storage, databases and other services.",
+    "A new version of AWS's Nitro hardware isolates the workloads so that prompts, outputs and uploaded files are hidden from both Anthropic and AWS. Neither can use the data for training. The companies also launched Claude Managed Agents for Amazon Bedrock, which runs Claude-based agents inside a customer's own AWS setup. Pricing, named customers and regions were not given.",
+    "Until now, organisations that could not send design data off-site had to use open-weight models. This gives engineering-heavy companies, such as OEMs with confidential CAD and test data, another option. The cost and the need for data centre space mean it suits large firms more than small teams."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    }
+   ]
+  },
+  {
+   "cat": "ux",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "Outset raises 80 million dollars for AI-run user research and simulated research participants",
+   "why": "Research teams can expect more pressure to test concepts on simulated users first, and need to know where that helps and where it misleads.",
+   "source": "Outset · Dealroom",
+   "body": [
+    "Outset, which uses AI to run customer interviews, has raised an 80 million dollar Series C led by Scale Venture Partners, bringing its total funding to 131 million dollars. Dropbox, Figma and HubSpot invested as strategic investors. Customers it names include Nestlé, Uber, Microsoft and HubSpot. Reports put the valuation at about 800 million dollars, though Outset did not confirm it.",
+    "Much of the money goes to its Simulations Lab, which builds 'digital twins': simulated people based on interviews with real participants. Teams can use them to test product concepts and marketing messages before checking the findings with live research. Outset says its twins reach 89% accuracy in cross-validation and recontact tests, and reports more than 10 million interview minutes across over 40 languages. These figures come from the company.",
+    "For UX researchers, synthetic participants can help narrow down options quickly, but they repeat patterns from past data. Use them to shape early hypotheses and keep real users in the loop for decisions."
+   ],
+   "links": [
+    {
+     "label": "Outset",
+     "url": "https://outset.ai/resources/blog/outset-raises-series-c"
+    },
+    {
+     "label": "Dealroom",
+     "url": "https://dealroom.co/news/178064-outset-lands-80m-series-c-as-customers-dropbox-figma-hubspot-invest/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "US House to vote next week on a bill barring Chinese-linked cars until at least 2042",
+   "why": "European carmakers with Chinese shareholders, and the suppliers that serve them, face new limits on US market access.",
+   "source": "Reuters via Investing.com",
+   "body": [
+    "The US House of Representatives is set to vote next week on a bipartisan bill that would ban Chinese vehicles from the US market until at least 2042. The Commerce Department could extend the ban on national security grounds. The vote uses fast-track rules, so the bill needs a two-thirds majority. It is led by Representatives Debbie Dingell and John Moolenaar and Senators Bernie Moreno and Elissa Slotkin.",
+    "Until 2029 the rules would apply to carmakers with at least 20% Chinese ownership, falling to 15% from 2030. Commerce could grant waivers to individual carmakers. A July Senate version with a flat 15% threshold could have blocked Mercedes-Benz, which is just under 20% Chinese-owned through BAIC and Geely chairman Li Shufu. The new version would let Mercedes keep selling in the US.",
+    "Reuters did not say how the bill would treat brands majority-owned by Geely, such as Volvo Cars and Polestar. Volvo builds cars in South Carolina. The text and any waivers will matter for Swedish and European suppliers' US volumes."
+   ],
+   "links": [
+    {
+     "label": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-vote-on-chinese-car-ban-next-week-5062084"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "Mistral switches on watermarks and C2PA labels for AI output and opens a public checker",
+   "why": "Product teams using generative AI in the EU now have a reference example of how output labelling can work in practice.",
+   "source": "Mistral AI",
+   "body": [
+    "Mistral has launched two ways of marking AI-generated content. One is an invisible statistical watermark built into generated text. The other is C2PA metadata, a signed timestamp added to supported file types. A detection API and a public checking page at mistral.ai/verify let anyone test content.",
+    "Marking is always on in Vibe, Mistral's assistant, for both Mistral and third-party models, except for OCR and speech transcription. It is off by default in the API and in Studio. Developers can turn it on per request, and enterprise admins can turn it on for their organisation. Mistral warns that detection is statistical, works better on longer text and can give false positives. It says the tools support compliance with rules including the EU AI Act. On the same day it added Z.ai's GLM-5.4 coding model to its EU-hosted cloud.",
+    "The AI Act's labelling duties for generative systems began to apply this week. Designers should plan how labels appear in the interface, and what users see when detection is uncertain."
+   ],
+   "links": [
+    {
+     "label": "Mistral AI – content authenticity",
+     "url": "https://mistral.ai/news/content-authenticity/"
+    },
+    {
+     "label": "Mistral AI – GLM-5.4",
+     "url": "https://mistral.ai/news/glm-5-4/"
+    }
+   ]
+  },
+  {
+   "cat": "bear",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "SKF gets a CDP 'A' climate rating for the fourth year, with targets reset after the Vertevo split",
+   "why": "Buyers increasingly score bearing suppliers on emissions, and SKF's targets now cover only its industrial business.",
+   "source": "SKF via PR Newswire",
+   "body": [
+    "SKF has received an 'A' rating for climate change from CDP for the fourth year in a row, which puts it in the top 6% of companies scored. In 2025 its own Scope 1 and 2 emissions were 79% below 2019 levels. Six more factories were declared decarbonised, and 91% of its electricity came from renewable sources.",
+    "The Science Based Targets initiative has revalidated SKF's climate targets after the automotive business was split off into SKF Vertevo, which started trading in Stockholm on 1 December. The targets now cover only the industrial business, with the same percentages and dates. These are a 95% cut in Scope 1 and 2 emissions and a 31% cut in specified Scope 3 emissions by 2030, and net zero across the value chain by 2050.",
+    "For OEM purchasing teams, this means SKF and Vertevo will now report climate performance separately. Automotive buyers who used SKF group figures in supplier scorecards will need Vertevo's own data from now on."
+   ],
+   "links": [
+    {
+     "label": "PR Newswire (SKF)",
+     "url": "https://www.prnewswire.com/news-releases/skf-receives-cdp-a-rating-for-fourth-consecutive-year-302955379.html"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "Ford recalls about 800,000 Bronco Sport and Escape SUVs over cracked catalytic converters that can leak carbon monoxide",
+   "why": "A component failure with a fix not due until August 2027 shows how long validation and supply of a new part can take.",
+   "source": "Al Jazeera",
+   "body": [
+    "Ford is recalling about 800,000 SUVs, of which about 704,000 are in the US and some 83,000 in Canada. The recall covers 2021–2024 Bronco Sport and 2020–2022 Escape models with 1.5-litre engines. Cracks in the catalytic converter can let carbon monoxide into the cabin, and the defect may be linked to two deaths in a parked Bronco Sport in January. Ford estimates about 18% of the vehicles have the defect.",
+    "US safety regulator NHTSA found the problem while monitoring Ford under a 2024 agreement made after slow recalls of faulty rear cameras. Ford earlier blamed a cracked catalyst inlet cone. Owners will get warning letters from 11 December, but a fix is not expected until August 2027. Ford shares fell about 6% on the day.",
+    "For exhaust and thermal engineers, the case shows the value of durability testing that covers thermal cycling and cracking modes. It also shows the cost of fixes that take a long time to validate."
+   ],
+   "links": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "European climate lawyers file a UN human rights complaint over OpenAI's emissions",
+   "why": "AI's energy footprint is turning into a legal and reporting issue, which will reach companies that buy AI services as well as those that build them.",
+   "source": "AI Weekly · Yahoo Finance (WIRED)",
+   "body": [
+    "ClientEarth and the research group Leitmotiv have filed a complaint with the UN Human Rights Council's Special Procedures about OpenAI's climate impact. They argue that OpenAI has published neither its emissions data nor a plan to reduce them. They also argue it has not explained how its climate impact affects human rights. Reports describe it as the first complaint of its kind against a tech company over AI's climate effects.",
+    "Leitmotiv estimates that emissions linked to OpenAI could exceed 127 million tonnes of CO2-equivalent by 2030. OpenAI has not published its own figure, and some reports give a lower estimate. OpenAI told WIRED it works with partners that prioritise clean energy and wants to help utilities near its data centres add clean power. The process is not binding, but the UN can send OpenAI questions or a letter of allegation. ClientEarth used the same route against Saudi Aramco.",
+    "European companies reporting under CSRD may face more questions about the emissions from the AI services they buy, as Scope 3 data for AI is still scarce."
+   ],
+   "links": [
+    {
+     "label": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/clientearth-files-un-rights-complaint-over-openai-emissions"
+    },
+    {
+     "label": "Yahoo Finance",
+     "url": "https://ca.finance.yahoo.com/news/openai-faces-human-rights-complaint-000100826.html"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "US vote on Chinese-linked cars",
+   "text": "The House votes next week and needs a two-thirds majority. Watch how the final text and Commerce waivers treat Geely-owned brands such as Volvo Cars and Polestar.",
+   "link": {
+    "label": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-vote-on-chinese-car-ban-next-week-5062084"
+   }
+  },
+  {
+   "title": "Post-quantum migration guidance",
+   "text": "More details may follow on which AI findings prompted the US statement, and whether European agencies such as ENISA or Germany's BSI change their own timelines.",
+   "link": {
+    "label": "The Record",
+    "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+   }
+  },
+  {
+   "title": "Volvo EX60 ramp-up",
+   "text": "Volvo blames slow EX60 production for weak European deliveries. December and Q4 figures will show whether output has caught up.",
+   "link": {
+    "label": "Sweden Herald",
+    "url": "https://swedenherald.com/article/new-weak-sales-figures-for-volvo-cars"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "CISA – Joint statement on recent advances in cryptographic and cybersecurity capabilities (2 Dec)",
+   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+  },
+  {
+   "label": "NSA – NSA advises immediate transition to post-quantum cryptography (2 Dec)",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+  },
+  {
+   "label": "The Record – Feds: AI firms disclosed recent discoveries on cryptography (2 Dec)",
+   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+  },
+  {
+   "label": "Reuters via Investing.com – Volvo Cars September–November sales drop 17% (2 Dec)",
+   "url": "https://www.investing.com/news/stock-market-news/volvo-cars-septembernovember-sales-drop-17-as-china-us-demand-drags-5060609"
+  },
+  {
+   "label": "Sweden Herald – New weak sales figures for Volvo Cars (2 Dec)",
+   "url": "https://swedenherald.com/article/new-weak-sales-figures-for-volvo-cars"
+  },
+  {
+   "label": "SiliconANGLE – Jeff Dean's Discovery Loop raises $1.2B seed round (2 Dec)",
+   "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/"
+  },
+  {
+   "label": "TechCrunch – OpenAI reverses Cursor cutoff after new deal with SpaceX (2 Dec)",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+  },
+  {
+   "label": "TechCrunch – AWS is making Anthropic Claude available on-premises for the first time (2 Dec)",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+  },
+  {
+   "label": "Outset – Outset raises Series C (2 Dec)",
+   "url": "https://outset.ai/resources/blog/outset-raises-series-c"
+  },
+  {
+   "label": "Dealroom – Outset lands $80M Series C (2 Dec)",
+   "url": "https://dealroom.co/news/178064-outset-lands-80m-series-c-as-customers-dropbox-figma-hubspot-invest/"
+  },
+  {
+   "label": "Reuters via Investing.com – US House set to vote on Chinese car ban next week (2 Dec)",
+   "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-vote-on-chinese-car-ban-next-week-5062084"
+  },
+  {
+   "label": "Mistral AI – Content authenticity and detection tools for generative AI transparency (2 Dec)",
+   "url": "https://mistral.ai/news/content-authenticity/"
+  },
+  {
+   "label": "Mistral AI – GLM-5.4 now available on Mistral Cloud (2 Dec)",
+   "url": "https://mistral.ai/news/glm-5-4/"
+  },
+  {
+   "label": "PR Newswire – SKF receives CDP 'A' rating for fourth consecutive year (2 Dec)",
+   "url": "https://www.prnewswire.com/news-releases/skf-receives-cdp-a-rating-for-fourth-consecutive-year-302955379.html"
+  },
+  {
+   "label": "Al Jazeera – Ford recalls nearly 800,000 SUVs over carbon monoxide risk (2 Dec)",
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk"
+  },
+  {
+   "label": "AI Weekly – ClientEarth files UN rights complaint over OpenAI emissions (2 Dec)",
+   "url": "https://aiweekly.co/alerts/clientearth-files-un-rights-complaint-over-openai-emissions"
+  },
+  {
+   "label": "Yahoo Finance – OpenAI faces human rights complaint over climate emissions (2 Dec)",
+   "url": "https://ca.finance.yahoo.com/news/openai-faces-human-rights-complaint-000100826.html"
+  }
+ ],
+ "note": "All summaries are paraphrased. Funding, accuracy and benchmark figures are company-reported."
+}
