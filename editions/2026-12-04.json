@@ -1,314 +1,432 @@
 {
-  "date": "2026-12-04",
-  "weekday": "Friday",
-  "covers": "Thu 3 – Fri 4 Dec",
-  "glance": "Nvidia's Jensen Huang faced hostile Senate questioning over AI chips smuggled to China, and new details of the EU's 'Made in Europe' plan show that local-content rules could shut some imported and even European-built EVs out of subsidies from 2028. Also: AI agents cut a Trainium4 chip design task from months to a week, Cognition raised 3 billion dollars, Alibaba released an open Qwen4 model, and Stellantis is moving European EVs to LFP batteries.",
-  "stories": [
+ "date": "2026-12-04",
+ "weekday": "Friday",
+ "covers": "Thu 3 Dec",
+ "glance": "Mistral released Crashtral, an AI model that predicts full-vehicle frontal crashes in seconds, with Stellantis testing it. EU ministers failed to agree on 'Made in Europe' rules that will decide which EVs get subsidies, and Nvidia's Jensen Huang faced hard Senate questions over chips reaching China. Also: new EU inspection rules covering ADAS and EV systems, a 78 billion dollar valuation for Cognition, Alibaba's open Qwen4 model and Stellantis's switch to LFP batteries.",
+ "brief": "Here is Vertical News for Friday the fourth of December. Mistral has released Crashtral, its first physics model. It predicts how a whole car deforms in a frontal crash in seconds, where a detailed simulation can take up to a day. Stellantis is testing it, and open weights are due in January. In Brussels, EU ministers failed to agree on Made in Europe rules that will decide which electric cars qualify for subsidies from 2028. The fight is over whether Japanese and Korean parts count. In Washington, senators grilled Nvidia's Jensen Huang over AI chips reaching China. In other news, the European Commission provisionally found Meta in breach of the Digital Services Act over scam ads, including AI deepfakes. Cognition raised more than three billion dollars at a seventy-eight billion dollar valuation and cut Devin prices. Alibaba released an open Qwen 4 model with a one-million-token context. Google Labs launched Pillowfort, where you sketch on a paused game to change it. AWS said AI agents tuned a Trainium 4 circuit in under a week. F5 is buying the AI agent security firm Zenity for about seven hundred million dollars. Hyundai completed its Ulsan electric car plant, and Stellantis is moving European EVs to LFP batteries. New EU rules will add driver assistance and EV systems to periodic inspections. Finally, RWTH Aachen describes a full-scale rig for bearing ring creep, and a Chinese study finds classic envelope features beat newer AI add-ons for bearing fault diagnosis.",
+ "stories": [
+  {
+   "cat": "vv",
+   "top": true,
+   "date": "3 Dec",
+   "headline": "Mistral launches Crashtral, an AI model that predicts full-vehicle frontal crashes in seconds instead of hours",
+   "why": "Crash CAE is one of the slowest loops in vehicle development, and a model that narrows designs before FE runs and prototypes could change how crash teams work.",
+   "source": "Mistral AI · SiliconANGLE · Trending Topics",
+   "body": [
+    "Mistral has released an early preview of Mistral Crash Dynamics, nicknamed Crashtral, its first physics foundation model. It predicts how a whole vehicle deforms in a frontal impact, including node displacement, von Mises stress and plastic strain at 5 ms steps, in seconds. A detailed finite-element run of the same event can take up to 24 hours on hundreds or thousands of CPU cores. The model handles production meshes of more than 20 million nodes and comes in sizes from 29 million to 1.5 billion parameters.",
+    "It was trained on about 40,000 full-vehicle crash simulations of eight vehicle designs. Mistral reports that the shared 1.5B model beat eight single-vehicle specialist models, and that it reached target accuracy on an unseen truck with 44 simulations instead of 108. Stellantis is testing it against its own crash data and TCS is evaluating it. Open weights are due on Hugging Face in January 2027; side and rear impacts come later.",
+    "Mistral pitches it as a way to cut options early, not to replace certification tests. Credibility work, such as validation against physical tests and clear limits of use, will decide how far OEMs trust it."
+   ],
+   "links": [
     {
-      "cat": "gen",
-      "top": true,
-      "date": "3 Dec",
-      "headline": "Nvidia's Jensen Huang faces hostile Senate questioning over AI chips smuggled to China",
-      "why": "Tighter US export enforcement on AI chips could affect GPU supply, pricing and cloud capacity for anyone building or running AI products, including European engineering teams.",
-      "source": "TechCrunch",
-      "body": [
-        "Nvidia chief executive Jensen Huang spent about three hours before the US Senate Banking Committee on Thursday, after nearly 12 hours in front of House committees on Tuesday. Senators from both parties pressed him on how Nvidia's Blackwell chips ended up at a Chinese facility linked to Megaspeed, a distributor now under federal investigation. Huang accepted that smuggling happens but denied that Nvidia knowingly sold to anyone it believed would divert chips. He said Nvidia's own checks had not confirmed diversion by Megaspeed, which it put on a no-sell list in June 2025.",
-        "The tone was sharp. Senator Elizabeth Warren later said Huang had lied to Congress and should be prosecuted, while Republican senators questioned his credibility and his ties to the White House. The committee also authorised a subpoena for Commerce Secretary Howard Lutnick if he does not appear voluntarily on 17 December.",
-        "The hearing raises the odds of stricter chip tracking and export rules. Nvidia has already set out a plan that includes tracking data-centre GPUs after sale. Any tightening could ripple through GPU availability and cloud prices worldwide."
-      ],
-      "links": [
-        {
-          "label": "TechCrunch – Senate hearing",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-        },
-        {
-          "label": "TechCrunch – Warren",
-          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-        }
-      ]
+     "label": "Mistral AI",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/"
     },
     {
-      "cat": "auto",
-      "top": true,
-      "date": "3 Dec",
-      "headline": "EU 'Made in Europe' rules could cut Toyota, Hyundai and even some Renault EVs off from subsidies",
-      "why": "Local-content rules for EV subsidies would reshape sourcing decisions for parts and battery components across European supply chains from 2028.",
-      "source": "Reuters via Business Day · EV Bytes",
-      "body": [
-        "The EU's proposed Industrial Accelerator Act would tie buyer subsidies and public purchasing of electric cars to local production. Reports on Thursday set out what is at stake. Under the draft, from 2028 at least 70% of a car's parts value, excluding the battery, would need to come from the EU or approved partner countries. From 2031, at least five battery components, such as cells, cathode material and the battery management system, would need to be made in the EU.",
-        "Reuters reports that Toyota and Hyundai, the fourth and fifth largest sellers in the EU, are lobbying for their imported EVs to count as European. A draft from the Irish EU presidency would count cars built in Britain, Switzerland and Norway, but allow Japan and South Korea to qualify only for parts. Renault has warned that even the French-built Renault 5 and the Slovenian-built Twingo could struggle to qualify.",
-        "A final deal is expected around the turn of the year, with rules applying from 2028. For suppliers, this is a strong signal to document parts origin and plan European sourcing for battery systems."
-      ],
-      "links": [
-        {
-          "label": "Business Day (Reuters)",
-          "url": "https://www.businessday.co.za/motoring/2026-12-03-toyota-and-hyundai-face-subsidy-squeeze-under-eu-made-in-europe-rules/"
-        },
-        {
-          "label": "EV Bytes",
-          "url": "https://evbytes.net/news/2026-12-03-the-renault-5-ev-is-built-in-france-it-may-not-count-as-made/"
-        }
-      ]
+     "label": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"
     },
     {
-      "cat": "eng",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "AWS used AI agents to tune a Trainium4 chip circuit in under a week instead of months",
-      "why": "It is a concrete example of agents running hundreds of verified design experiments in parallel, the same pattern engineering teams want for simulation and virtual validation.",
-      "source": "Amazon Science",
-      "body": [
-        "In a post expanding on a re:Invent keynote, AWS engineer Ron Diamant described how AI agents optimised a compute circuit for Trainium4, Amazon's next AI chip, due in the second half of 2027. The agents ran hundreds of power-optimisation experiments in parallel. Formal verification threw out any change that broke the circuit's function, and standard chip design tools simulated speed and power to pick the best candidates. Each round built on the last.",
-        "The result was a circuit about 30% more energy efficient, reached in just under a week. Amazon says the same work previously took months. Trainium4 itself is claimed to offer about ten times the compute of Trainium3, five times the memory bandwidth and support for systems of more than 1,000 connected chips.",
-        "The method matters beyond chips. Pairing generative agents with hard pass/fail checks and trusted solvers is how AI can safely speed up design loops in drivetrain, bearing or vehicle engineering, where every candidate must still pass physics-based validation."
-      ],
-      "links": [
-        {
-          "label": "Amazon Science",
-          "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted"
-        }
-      ]
-    },
-    {
-      "cat": "gen",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Cognition raises 3 billion dollars at a 78 billion dollar valuation for its Devin coding agents",
-      "why": "The money flowing into autonomous coding agents shows where software development tooling is heading, and how fast buyers are adopting it.",
-      "source": "SiliconANGLE",
-      "body": [
-        "Cognition, the maker of the Devin AI coding platform, has raised more than 3 billion dollars at a 78 billion dollar valuation, only three months after its previous round. Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led the round. Annualised recurring revenue rose by 500 million dollars over those three months to 1.4 billion dollars, according to the report.",
-        "Devin writes features, fixes bugs and moves legacy code to modern languages. Part of it runs on SWE-2.1, Cognition's own model built on the open Kimi K3. A feature called Fusion lets a frontier model plan a task, hands the work to a cheaper model, and then has the frontier model check the result. About a fifth of sessions now involve security work, and Cognition recently bought Corridor, which makes a code vulnerability tool.",
-        "For product and engineering leaders, the plan-cheap-execute-verify pattern is worth noting: it is becoming the standard way to cut AI costs without giving up quality checks."
-      ],
-      "links": [
-        {
-          "label": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/"
-        }
-      ]
-    },
-    {
-      "cat": "gen",
-      "top": false,
-      "date": "4 Dec",
-      "headline": "Alibaba releases Qwen4-35B-A3B, an open multimodal model with a one-million-token context",
-      "why": "A capable open model that can run on modest hardware gives European teams a self-hosted option for sensitive design, code or engineering data.",
-      "source": "Hugging Face",
-      "body": [
-        "Alibaba's Qwen team has published Qwen4-35B-A3B under the permissive Apache-2.0 licence. It is a mixture-of-experts model with about 35 billion main parameters, of which only about 3.8 billion are active for each token. That keeps running costs low. It accepts text, images and video and returns text, with a context window of one million tokens.",
-        "The team says the model matches and sometimes beats its larger Qwen3.8-Flash-Next preview, but defers detailed scores to the model card. Checkpoints come in several formats, including quantised versions for running locally.",
-        "For companies that cannot send drawings, test logs or customer data to a US cloud, small open models like this are increasingly good enough for document analysis, coding help and visual inspection tasks. Teams should still check output quality on their own data, since the vendor has not published full benchmark results."
-      ],
-      "links": [
-        {
-          "label": "Hugging Face – Qwen4",
-          "url": "https://huggingface.co/blog/qwen4"
-        }
-      ]
-    },
-    {
-      "cat": "ux",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Google Labs launches Pillowfort, an AI canvas where people sketch on a running game to change it",
-      "why": "Pausing a live prototype and drawing the change you want is a new interaction pattern that could spread to app and product prototyping tools.",
-      "source": "SiliconANGLE",
-      "body": [
-        "Google Labs has released Pillowfort, an experimental browser canvas for making 2D and 3D games with its Gemini 4 models. Creators can start from a written idea, an uploaded sketch or a remix of someone else's game. The AI handles setup, coding and art assets. People with only a vague idea get guided questions about mechanics, players and visual style.",
-        "The interesting part is how editing works. Users can pause a game that is running, then circle, sketch or pin comments on the screen to say what should change, alongside chat instructions. Play continues while updates are processed in the background, and several people can work on the same game. Games can be shared by link or exported as a ZIP file. Google says uploaded art is not used to train its models.",
-        "It is rolling out to adults in the US, India, Japan and four other countries, with a waitlist elsewhere, including Europe. For UX teams, it is a useful reference for direct-manipulation feedback on live prototypes rather than static mock-ups."
-      ],
-      "links": [
-        {
-          "label": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/"
-        }
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "App builder Emergent adds an AI agent that runs Google Ads campaigns for the sites it builds",
-      "why": "AI app builders are moving from making software to running the business around it, which changes how they price and where they earn money.",
-      "source": "TechCrunch",
-      "body": [
-        "Emergent, a startup that lets people build websites and apps by chatting with AI, launched an agent on Thursday that creates, runs and tunes Google Ads campaigns. It is first open to customers who built their sites on Emergent, with outside businesses to follow as early as the first quarter of 2027. Replit made a similar move last month.",
-        "Emergent plans to charge for running campaigns and also earns money from the AI tokens its agents use while analysing results and improving sites. Pricing is still being tested. The company reports a 120 million dollar annualised revenue run rate, up from 100 million in February, and is still losing money.",
-        "The move raises a product question many teams face: automation makes it easy to create low-quality sites and ads at scale. Emergent says it scans for phishing and policy violations, but did not explain how its ad tools would avoid promoting spam. An ad fraud researcher warned that automating ad buying without better signals mainly automates waste."
-      ],
-      "links": [
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-        }
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "F5 agrees to buy AI agent security firm Zenity for about 700 million dollars",
-      "why": "Security vendors are building controls that judge what an AI agent is trying to do, a requirement for any company letting agents act inside its systems.",
-      "source": "Unite.AI",
-      "body": [
-        "Network and application security company F5 announced on Thursday that it will buy Zenity for about 700 million dollars, paid from cash and a new term loan of up to 500 million dollars. The deal should close in F5's second fiscal quarter of 2027, subject to approvals.",
-        "Zenity builds governance and security tools for AI agents. It learns each agent's identity, what resources it can reach, who it talks to and what task it is supposed to do. F5 plans to combine that context with its own controls that sit in front of applications, APIs and models, so it can block risky agent actions while letting normal work through.",
-        "The deal follows AWS's Greenlight launch earlier this week and is part of a wider push to make agent permissions and intent visible. Product teams adding agents to customer-facing or internal tools should expect buyers and security reviewers to ask how agent actions are scoped and logged."
-      ],
-      "links": [
-        {
-          "label": "Unite.AI",
-          "url": "https://www.unite.ai/f5-plans-zenity-acquisition-to-add-ai-agent-intent-controls/"
-        }
-      ]
-    },
-    {
-      "cat": "gen",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "21 US prosecutors ask OpenAI, Google, Anthropic and others for chatbot safeguards against gun violence",
-      "why": "Pressure is growing for crisis protocols and human review in conversational AI, which affects how any team designs chat features.",
-      "source": "AP via WTOP",
-      "body": [
-        "A group called Prosecutors Against Gun Violence sent letters on Thursday to OpenAI, Google, Anthropic, Meta, Microsoft, DeepSeek, Perplexity, Snap, X, Character.AI and others. The 21 signatories include all five New York City district attorneys and the top prosecutors in Denver and Seattle.",
-        "They ask companies to block information on illegally modifying guns or avoiding background checks, and to switch to a crisis mode when a user shows interest in firearms together with violent or suicidal intent. That mode should stay on even if the user later calls it role-play. They also want human review of high-risk chats, referrals to police or crisis teams for serious threats, and published, audited firearm safety policies. The letters cite cases including a February shooting in British Columbia that was allegedly planned with ChatGPT.",
-        "The letters are not legally binding. Still, for teams building chat or agent features, they show the kind of safety design that regulators and courts are starting to expect."
-      ],
-      "links": [
-        {
-          "label": "WTOP (AP)",
-          "url": "https://wtop.com/national/2026/12/prosecutors-want-safeguards-to-stop-ai-chatbots-from-encouraging-gun-violence/"
-        }
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Hyundai opens its Ulsan EV plant, its first new car factory in Korea in 30 years",
-      "why": "The plant shows how Asian rivals are using AI-driven production and robot assembly to build EVs at scale, setting a benchmark for European factories.",
-      "source": "Hyundai Motor via PR Newswire",
-      "body": [
-        "Hyundai Motor held a ceremony on Thursday to mark completion of its dedicated electric vehicle plant in Ulsan, South Korea. The plant cost 2.6 trillion won and can build up to 200,000 EVs a year. Mass production started in October, beginning with the Genesis GV90, a large electric luxury SUV.",
-        "Hyundai says the factory uses manufacturing AI, smart logistics and a flexible line that can build several models. Twelve collaborative robots automatically fit parts during the step where the body, drive system and high-voltage battery are joined, a stage that usually needs heavy manual work. With the new plant, Hyundai's production capacity in Korea now exceeds 2 million vehicles a year.",
-        "For European suppliers and manufacturing engineers, the automated battery-to-body marriage is the detail to watch. It is one of the harder steps to automate and a key cost and quality driver in EV assembly."
-      ],
-      "links": [
-        {
-          "label": "PR Newswire – Hyundai Motor",
-          "url": "https://prnewswire.com/news-releases/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation-302956485.html"
-        }
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Stellantis says its cost programme is ahead of plan and it is moving European EVs to LFP batteries",
-      "why": "A switch to cheaper LFP chemistry at Europe's third-largest carmaker changes demand for battery cells, thermal systems and suppliers' EV parts.",
-      "source": "Investing.com",
-      "body": [
-        "Speaking at a Goldman Sachs investor conference on Thursday, Stellantis chief executive Antonio Filosa said the company's variable cost programme is ahead of schedule. Savings are expected to rise from 2.4 billion euros by early 2027 to 6 billion euros by early 2028, with about 3,000 engineers working on it full time. He said quality improvements have cut warranty and recall costs by about a third in North America and about 15% in Europe.",
-        "Filosa called Europe challenging and said prices need to stabilise. Stellantis is moving from NMC to cheaper LFP battery chemistry and will launch its STLA One platform in 2027. Together, he said, these should bring the profitability of electric and combustion cars closer. Leapmotor, its Chinese partner, is meant to help both profits and CO2 compliance.",
-        "He also said guidance is unchanged and that upcoming CO2 rule changes and the proposed 'Made in Europe' framework should help level the playing field."
-      ],
-      "links": [
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/transcripts/stellantis-at-goldman-sachs-industrials-and-materials-conference-cost-cuts-lead-93CH-5064663"
-        }
-      ]
+     "label": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/mistral-crashtral-emmi-ai-crash-test/"
     }
-  ],
-  "watch": [
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "3 Dec",
+   "headline": "EU ministers split over 'Made in Europe' rules that would decide which EVs qualify for subsidies",
+   "why": "The local-content test could decide from 2028 whether European, Japanese and Korean-built EVs and parts qualify for subsidies and public tenders.",
+   "source": "RTÉ/Reuters · Reuters via Euronext",
+   "body": [
+    "EU industry ministers failed to agree on Thursday on the local-content rules in the proposed Industrial Accelerator Act. The rules would require 'Made in EU' content and low-carbon production for EVs, steel, aluminium and other clean-tech goods to qualify for subsidies and public procurement, probably from 2028. Ireland, which holds the EU presidency, has tabled four drafts and wants a deal by 9 December.",
+    "The dispute is between a narrow list, which for EVs means the EU plus the UK, Norway and Switzerland, and a broader 'Made with Europe' list that would include Japan and South Korea through trade agreements. Ireland's latest text lets in Britain for EV assembly and Japan and Korea for components only. France opposes the Japanese and Korean parts, and Spain broadly backs it. Renault said on Wednesday that its simulations show the R4, R5 and Twingo would fail the test, leaving over 30% of their output ineligible.",
+    "For suppliers, the outcome will shape sourcing decisions for cells, motors and e-axle parts. Reuters notes that 27% of the EU's 15 billion euros of EV imports came from Korea and 9% from Japan."
+   ],
+   "links": [
     {
-      "title": "EU Parliament vote on 2035 car CO2 rules",
-      "text": "Parliament's plenary is due to vote in mid-December on softening the 2035 target to an 87.5% cut with steel credits. The result sets its negotiating position with EU governments.",
-      "link": {
-        "label": "GoodCarBadCar",
-        "url": "https://www.goodcarbadcar.net/eu-car-co2-2035-envi-committee-vote-plenary-december/"
-      }
+     "label": "RTÉ/Reuters",
+     "url": "https://www.rte.ie/news/business/2026/1203/1601584-eu-europe-manufacturing/"
     },
     {
-      "title": "Tesla's assisted driving at EU level",
-      "text": "An EU technical committee is expected to vote on 15 December on wider approval of Tesla's supervised driving system, first approved provisionally by the Dutch regulator RDW.",
-      "link": {
-        "label": "Tesla Oracle",
-        "url": "https://www.teslaoracle.com/2026/12/02/europe-wide-tesla-fsd-assisted-driving-tad-approval-expected-in-tcmvs-december-meeting/"
-      }
+     "label": "Reuters via Euronext (Renault)",
+     "url": "https://live.euronext.com/en/financial-news/renault-calls-made-europe-flexibility-accommodate-evs"
     },
     {
-      "title": "Lutnick before the Senate",
-      "text": "The Senate Banking Committee expects Commerce Secretary Howard Lutnick on 17 December, or will subpoena him, as the chip export inquiry continues.",
-      "link": {
-        "label": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-      }
+     "label": "Reuters via Euronext (Toyota, Hyundai)",
+     "url": "https://live.euronext.com/en/financial-news/analysis-toyota-and-hyundai-risk-getting-squeezed-made-europe-rules-aimed-china"
     }
-  ],
-  "sources": [
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "3 Dec",
+   "headline": "Senators grill Nvidia's Jensen Huang over AI chips reaching China",
+   "why": "Tighter export enforcement and chip tracking could affect GPU supply, pricing and compliance for every company that buys AI compute.",
+   "source": "Tech Policy Press · CBS News",
+   "body": [
+    "Nvidia chief executive Jensen Huang faced the Senate Banking Committee on Thursday in a hearing on US export controls. He said he believes computers with Nvidia chips are being smuggled into China, with the leakage further down the supply chain than Nvidia's direct customers, but he would not say that Nvidia had broken export laws. The hearing came after almost 12 hours of closed-door House interviews earlier in the week.",
+    "Senators pressed him hard. Elizabeth Warren said Nvidia had sold close to a million advanced chips to China, and senators citing press reports said the server company Megaspeed imported at least 4.6 billion dollars of Nvidia hardware. Huang also acknowledged a past relationship with a former Megaspeed executive that he did not disclose on a security clearance form, on his lawyers' advice. These are claims made at the hearing, not findings.",
+    "Nvidia pointed to new compliance roles, a board committee on export controls and chip-location tracking it calls Fleet Intelligence. If such tracking becomes a legal requirement, it could add steps for anyone buying or reselling data-centre GPUs."
+   ],
+   "links": [
     {
-      "label": "TechCrunch – Jensen Huang's credibility takes a beating in the Senate (3 Dec)",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+     "label": "Tech Policy Press (transcript)",
+     "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/"
     },
     {
-      "label": "TechCrunch – Warren says Jensen Huang lied to Congress (3 Dec)",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-    },
-    {
-      "label": "Business Day (Reuters) – Toyota and Hyundai face subsidy squeeze under EU 'made in Europe' rules (3 Dec)",
-      "url": "https://www.businessday.co.za/motoring/2026-12-03-toyota-and-hyundai-face-subsidy-squeeze-under-eu-made-in-europe-rules/"
-    },
-    {
-      "label": "EV Bytes – The Renault 5 EV is built in France; it may not count as made in Europe (3 Dec)",
-      "url": "https://evbytes.net/news/2026-12-03-the-renault-5-ev-is-built-in-france-it-may-not-count-as-made/"
-    },
-    {
-      "label": "Amazon Science – AWS Trainium4 delivers the full value of 4-bit AI (3 Dec)",
-      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted"
-    },
-    {
-      "label": "SiliconANGLE – Cognition raises 3B for its Devin platform (3 Dec)",
-      "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/"
-    },
-    {
-      "label": "Hugging Face – Qwen4 (4 Dec)",
-      "url": "https://huggingface.co/blog/qwen4"
-    },
-    {
-      "label": "SiliconANGLE – Google launches Pillowfort (3 Dec)",
-      "url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/"
-    },
-    {
-      "label": "TechCrunch – Vibe coding startups look to advertising for growth (3 Dec)",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-    },
-    {
-      "label": "Unite.AI – F5 plans Zenity acquisition (3 Dec)",
-      "url": "https://www.unite.ai/f5-plans-zenity-acquisition-to-add-ai-agent-intent-controls/"
-    },
-    {
-      "label": "WTOP (AP) – Prosecutors want safeguards to stop AI chatbots encouraging gun violence (3 Dec)",
-      "url": "https://wtop.com/national/2026/12/prosecutors-want-safeguards-to-stop-ai-chatbots-from-encouraging-gun-violence/"
-    },
-    {
-      "label": "PR Newswire – Hyundai Motor completes Ulsan EV plant (3 Dec)",
-      "url": "https://prnewswire.com/news-releases/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation-302956485.html"
-    },
-    {
-      "label": "Investing.com – Stellantis at Goldman Sachs Industrials and Materials Conference (3 Dec)",
-      "url": "https://www.investing.com/news/transcripts/stellantis-at-goldman-sachs-industrials-and-materials-conference-cost-cuts-lead-93CH-5064663"
-    },
-    {
-      "label": "GoodCarBadCar – EU car CO2 2035 committee vote and December plenary (Nov)",
-      "url": "https://www.goodcarbadcar.net/eu-car-co2-2035-envi-committee-vote-plenary-december/"
-    },
-    {
-      "label": "Tesla Oracle – Europe-wide Tesla assisted driving approval expected in December (2 Dec)",
-      "url": "https://www.teslaoracle.com/2026/12/02/europe-wide-tesla-fsd-assisted-driving-tad-approval-expected-in-tcmvs-december-meeting/"
+     "label": "CBS News",
+     "url": "http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
     }
-  ],
-  "note": "All summaries are paraphrased. Revenue, efficiency and capability figures are company-reported."
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "EU preliminarily finds Meta in breach of the Digital Services Act over scam ads, including AI deepfakes",
+   "why": "It shows how Brussels expects platforms to assess AI impersonation risks, a precedent for any product that hosts generated content.",
+   "source": "European Commission",
+   "body": [
+    "The European Commission said on Thursday that its preliminary view is that Meta failed to assess and reduce the risk of scam advertising on Facebook and Instagram. Its investigation found that Meta's four annual risk reports showed the risk largely unchanged, that fake accounts posting scam ads in bulk were missed, and that tools for users to report scams were inadequate.",
+    "A recurring tactic was AI-generated or manipulated content impersonating public figures, and the Commission says Meta did not properly assess the risk of AI-assisted impersonation. It says millions of such ads generated billions of impressions. Meta can now respond in writing. If the finding is confirmed, the fine can reach 6% of global annual turnover. The proceedings opened in April 2024.",
+    "For product teams in Europe, the case is a reminder that the DSA treats risk assessment as an ongoing duty, and that generative AI abuse now has to be part of it."
+   ],
+   "links": [
+    {
+     "label": "European Commission",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Cognition raises more than 3 billion dollars at a 78 billion dollar valuation and cuts Devin prices",
+   "why": "Funding and price cuts in agentic coding tools affect what software and product teams will pay for AI developers next year.",
+   "source": "Unite.ai",
+   "body": [
+    "Cognition, which makes the Devin coding agent and the Windsurf editor, has raised more than 3 billion dollars at a valuation of 78 billion dollars. The round was led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir. In September the company was valued at 48 billion dollars.",
+    "The company says its annual revenue run rate has grown from close to 900 million dollars to more than 1.4 billion since September. Daily merged Devin pull requests are up 95%, and about a fifth of Devin sessions are now security work. Citi has 14,000 engineers using Devin as their main agentic coding tool. Alongside the round, Cognition cut prices by 30 to 40% in its standard modes and up to 70% for Devin Review.",
+    "For engineering managers, falling prices make it cheaper to trial agents on code review and security fixes. They also suggest that vendors are competing hard on price for enterprise seats."
+   ],
+   "links": [
+    {
+     "label": "Unite.ai",
+     "url": "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
+    },
+    {
+     "label": "Cognition",
+     "url": "https://cognition.com/blog/cognition-at-78b"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Alibaba releases Qwen4-35B-A3B, an open multimodal model with a one-million-token context",
+   "why": "A capable open-weight model that runs on one GPU gives teams a self-hosted option for documents, images and video that must stay in-house.",
+   "source": "Hugging Face · Qwen",
+   "body": [
+    "Alibaba released Qwen4-35B-A3B on Thursday evening US time, the first open-weight model in its Qwen 4 family. It is a mixture-of-experts model with 35 billion parameters in total and about 3 billion active per token. It takes text, images and video as input, produces text, has a context window of about one million tokens and is licensed under Apache 2.0.",
+    "Alibaba says it beats the dense Qwen3.8-27B and matches a larger Flash model at about a third of the size; these benchmark claims are vendor-reported. A new four-level reasoning-effort setting replaces the old on/off thinking switch. The 4-bit weights are about 17.5 GB, and vLLM, llama.cpp, Ollama, LM Studio and MLX supported it from day one. The flagship Qwen4-Max stays closed.",
+    "For engineering firms that cannot send drawings, test reports or code to a cloud API, the model is a realistic local option. Teams should still check data handling and licensing before using it in production."
+   ],
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+     "label": "Qwen on X",
+     "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+    }
+   ]
+  },
+  {
+   "cat": "ux",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Google Labs launches Pillowfort, where people sketch on a paused game to change it",
+   "why": "Drawing directly on a running product as the way to edit it is an interaction pattern UX teams will want to study.",
+   "source": "Google",
+   "body": [
+    "Google Labs has launched Pillowfort, an experimental web canvas for building playable 2D and 3D games with the Gemini 4 models. People can start from an idea, answer guided questions, or upload a sketch or their own assets, which Google says are not used for training.",
+    "The notable part is the editing model. Instead of only typing into a chat, users pause the running game and circle things, sketch or pin comments straight onto the screen, and the AI applies the changes. Games can be shared as a hosted link for others to play or remix, or exported as a ZIP file. It is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines for users over 18, with a waitlist elsewhere.",
+    "For designers, Pillowfort is another sign that AI tools are moving from prompt boxes towards direct manipulation, where you point at the live result. The same pattern could reach prototyping and design-review tools."
+   ],
+   "links": [
+    {
+     "label": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "AWS says AI agents tuned a Trainium4 chip circuit in under a week instead of months",
+   "why": "It is a concrete case of agents running design-space exploration with formal checks, a pattern that transfers to mechanical and CAE optimisation.",
+   "source": "Tbreak",
+   "body": [
+    "At the closing keynote of AWS re:Invent on Thursday, Ron Diamant, AWS's chief Trainium architect, said AI agents optimised a key compute circuit in the Trainium4 chip in under a week. The same work used to take months of engineering time.",
+    "The agents ran hundreds of experiments in parallel. Formal verification threw out designs that were incorrect, and chip-design simulation tools then picked the best on performance and power. The resulting circuit is 30% more energy efficient. Diamant said this was a main reason Trainium4 ended up with ten times the compute of Trainium3, against the six times first promised. AWS has not published a detailed write-up, so the figures come from the keynote.",
+    "The workflow, with agents proposing variants, hard checks rejecting invalid ones and simulation ranking the rest, maps closely onto design optimisation in drivetrain and structural engineering. The verification step is what makes it trustworthy."
+   ],
+   "links": [
+    {
+     "label": "Tbreak",
+     "url": "https://tbreak.com/amazon-trainium-4-ai-agents-chip-design-cptc/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "F5 agrees to buy AI agent security firm Zenity for about 700 million dollars",
+   "why": "Watching what AI agents access and which tools they call is becoming a product category that companies will budget for when they roll out agents.",
+   "source": "F5",
+   "body": [
+    "Network and application security company F5 has agreed to buy Zenity for about 700 million dollars in cash, plus retention equity for staff. Zenity sells security and governance for AI agents across SaaS apps, in-house platforms and endpoints. It tracks how agents behave, including what data they access and which tools they call.",
+    "F5 will pay with cash on hand and a new term loan of up to 500 million dollars. The deal should close in F5's second fiscal quarter of 2027. F5 raised its 2027 revenue growth guidance to 9 to 10%, including about 20 million dollars from Zenity, and expects a margin hit of about one percentage point.",
+    "For product leaders rolling out agents inside companies, deals like this show where enterprise buyers' worries lie: control and audit of agent actions. Designing agent features with clear logs and permission scopes from the start will make them easier to sell."
+   ],
+   "links": [
+    {
+     "label": "F5",
+     "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Hyundai completes its Ulsan EV plant, its first new car factory in Korea in 30 years",
+   "why": "The plant shows the automation and in-line inspection a new EV factory now treats as standard, from cobots at the marriage line to 15-micron paint checks.",
+   "source": "Hyundai",
+   "body": [
+    "Hyundai Motor has completed its EV plant in Ulsan, its first new car factory in South Korea since Asan opened in 1996. The investment was 2.6 trillion won. The plant can build up to 200,000 EVs a year, and mass production started in October with the Genesis GV90.",
+    "Twelve collaborative robots handle the chassis marriage, and overhead robots lift parts of up to 1,700 kg. Camera systems detect paint defects as small as 15 micrometres, low-temperature curing paint cuts CO2 from the paint shop by up to 40%, and an enclosed roller test rig checks finished cars at speeds up to 160 km/h. Rooftop solar produces about 15 GWh a year.",
+    "For European OEMs and suppliers, the plant is a benchmark for EV factory cost and quality as the EU debates local-content rules. Its in-line vision inspection and end-of-line rig testing are the kinds of checks bearing and drivetrain suppliers increasingly have to match."
+   ],
+   "links": [
+    {
+     "label": "Hyundai",
+     "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001316"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Stellantis says its cost programme is ahead of plan and it is moving European EVs to LFP batteries",
+   "why": "A shift from NMC to LFP cells changes pack design, thermal management and supplier choices for Stellantis's coming European EVs.",
+   "source": "Investing.com · Reuters via ad-hoc-news",
+   "body": [
+    "Stellantis chief executive Antonio Filosa told a Goldman Sachs investor conference on Thursday that the company's cost programme is ahead of schedule. Savings are expected to reach 2.4 billion euros by early 2027 and 6 billion euros by early 2028, with about 3,000 engineers working on it full time. Fixed-cost cuts include leaving motorsport and reducing capacity at Zaragoza and Brampton.",
+    "Filosa said Stellantis is moving from NMC to cheaper LFP battery chemistry, tied to new Peugeot models on the STLA One platform from 2027, and that the switch makes a lot of money. He kept guidance, said the company is fully committed to positive free cash flow in 2027, and warned that raw-material and electronics costs will stay high for at least a year. Quality improved about 15% year on year in Europe.",
+    "For battery and drivetrain engineers, LFP's lower energy density means heavier packs for the same range, which affects vehicle mass, suspension and bearing loads."
+   ],
+   "links": [
+    {
+     "label": "Investing.com",
+     "url": "https://www.investing.com/news/transcripts/stellantis-at-goldman-sachs-industrials-and-materials-conference-cost-cuts-lead-93CH-5064663"
+    },
+    {
+     "label": "ad-hoc-news (Reuters)",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/stellantis-stock-ceo-filosa-reaffirms-cash-flow-goal/70610483"
+    }
+   ]
+  },
+  {
+   "cat": "ndt",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "EU agrees new roadworthiness rules: periodic inspections will test ADAS and EV systems",
+   "why": "Test centres and OEMs will need methods to check emergency braking, adaptive cruise and high-voltage systems in periodic inspections.",
+   "source": "European Parliament · Brussels Times",
+   "body": [
+    "EU Parliament and Council negotiators reached a provisional deal late on Wednesday to revise the rules on vehicle technical inspections, and the agreement was published on Thursday. Periodic tests will now cover driver-assistance systems such as adaptive cruise control and automatic emergency braking, and the systems and components of electric and hybrid vehicles. Cars and vans older than four years keep inspections every two years.",
+    "Odometer readings must be recorded in national registers after tests, and buyers of used cars can ask for a vehicle's mileage history. For heavy vehicles, each member state must inspect 5% of buses and trucks at the roadside, and checks of how cargo is secured become mandatory. Remote sensing of exhaust and noise emissions is allowed but voluntary. A new EU temporary certificate, valid for six months, lets owners get tested in another member state.",
+    "Parliament and Council still have to adopt the deal formally, and member states then have three years to apply it. The open question is how to test ADAS and battery health quickly and repeatably at an inspection lane."
+   ],
+   "links": [
+    {
+     "label": "European Parliament",
+     "url": "https://www.europarl.europa.eu/news/de/press-room/20261130IPR49185/road-safety-deal-to-revise-the-technical-inspections-rules-for-vehicles"
+    },
+    {
+     "label": "Brussels Times",
+     "url": "https://www.brusselstimes.com/eu-affairs/2435096/eu-eyes-tighter-controls-on-odometer-fraud-and-modern-car-systems-inspections"
+    }
+   ]
+  },
+  {
+   "cat": "res",
+   "top": false,
+   "date": "2 Dec",
+   "headline": "RWTH Aachen designs a full-scale test rig to reproduce ring creep in large tapered roller bearings",
+   "why": "Ring creep is a common root cause of bearing damage, and a rig that triggers each creep mechanism separately could give fit and seat design firmer validation data.",
+   "source": "Wind (MDPI)",
+   "body": [
+    "Researchers at the Chair for Wind Power Drives at RWTH Aachen University have published a peer-reviewed design for a full-scale rig to study ring creep, the slow rotation of a bearing ring in its seat. The test bearing is a planet carrier tapered roller bearing with an outer diameter of about 1.2 metres, built into the chair's 4 MW system test bench.",
+    "Small bearings do not reproduce creep well, so the team added two independent actuator systems: one excites creep driven by the rolling elements, and eight hydraulic cylinders cycling between about 5 and 405 kN imitate the housing deformation from four planet gear meshes. The rig geometry was optimised with 110 finite-element runs and regression surrogates that matched FE within 2.5 to 4.4%. The chosen design raises average slip by 42% while cutting mass by 12.6%. The simulations suggest the two creep mechanisms act in opposite directions.",
+    "This is a design and simulation study; measured creep rates are still to come. The method, using FE surrogates to design the validation rig itself, is a useful pattern for e-axle and wheel-end bearing work too."
+   ],
+   "links": [
+    {
+     "label": "MDPI Wind",
+     "url": "https://www.mdpi.com/2674-032X/6/4/75"
+    }
+   ]
+  },
+  {
+   "cat": "res",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Physics-based envelope features beat newer deep-learning add-ons for bearing fault diagnosis with few labels",
+   "why": "Teams building condition monitoring with few failure examples get evidence that classic signal processing is what makes models work on new bearings.",
+   "source": "Sensors (MDPI)",
+   "body": [
+    "A peer-reviewed study from China Jiliang University in Hangzhou tested what actually helps deep-learning bearing fault diagnosis when only a few labelled bearings are available. The authors band-pass filtered vibration signals to 5 to 10 kHz, took the envelope, and mapped the envelope spectrum to shaft orders using measured speed. They compared this physics-based input with raw time signals in the same neural network.",
+    "They split training and test data by individual bearing, so the model never saw a test bearing during training, a stricter check than many papers use. On the Paderborn dataset, with four labelled bearings per class, the envelope-order input raised the macro-F1 score from 0.52 to 0.76, winning in 21 of 25 runs and losing none. Fashionable add-ons that model relations between samples added nothing. The authors note the gain misses the usual 5% significance threshold.",
+    "For condition-monitoring teams, the message is to invest in well-understood signal features and honest test splits before reaching for complex architectures."
+   ],
+   "links": [
+    {
+     "label": "MDPI Sensors",
+     "url": "https://www.mdpi.com/1424-8220/26/23/7643"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "'Made in Europe' deadline",
+   "text": "Ireland wants EU ministers to agree the local-content rules by 9 December. Whether Japanese and Korean components count will shape EV sourcing from 2028.",
+   "link": {
+    "label": "RTÉ/Reuters",
+    "url": "https://www.rte.ie/news/business/2026/1203/1601584-eu-europe-manufacturing/"
+   }
+  },
+  {
+   "title": "Crashtral open weights",
+   "text": "Mistral plans to publish open weights for its crash model in January 2027, with side and rear impacts and open engineering benchmarks with Nvidia to follow.",
+   "link": {
+    "label": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"
+   }
+  },
+  {
+   "title": "Chip export enforcement",
+   "text": "After the Huang hearing, watch for legislation that would make chip-location tracking mandatory for advanced AI GPUs.",
+   "link": {
+    "label": "Tech Policy Press",
+    "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "Mistral AI – Mistral Crash Dynamics (Crashtral): physics foundation model (3 Dec)",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+  },
+  {
+   "label": "SiliconANGLE – Mistral introduces Crashtral to bring physics AI simulations to automotive engineering (3 Dec)",
+   "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"
+  },
+  {
+   "label": "Trending Topics – Crashtral: Mistral's Linz-born Emmi team teaches AI to crash cars (3 Dec)",
+   "url": "https://www.trendingtopics.eu/mistral-crashtral-emmi-ai-crash-test/"
+  },
+  {
+   "label": "RTÉ/Reuters – EU states disagree over 'Made in Europe' plans (3 Dec)",
+   "url": "https://www.rte.ie/news/business/2026/1203/1601584-eu-europe-manufacturing/"
+  },
+  {
+   "label": "Reuters via Euronext – Renault calls for 'Made in Europe' flexibility to accommodate EVs (2 Dec)",
+   "url": "https://live.euronext.com/en/financial-news/renault-calls-made-europe-flexibility-accommodate-evs"
+  },
+  {
+   "label": "Reuters via Euronext – Toyota and Hyundai risk getting squeezed by Made in Europe rules (1 Dec)",
+   "url": "https://live.euronext.com/en/financial-news/analysis-toyota-and-hyundai-risk-getting-squeezed-made-europe-rules-aimed-china"
+  },
+  {
+   "label": "Tech Policy Press – Transcript of Jensen Huang's testimony before the Senate Banking Committee (3 Dec)",
+   "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/"
+  },
+  {
+   "label": "CBS News – Live updates: Jensen Huang Senate testimony on AI chips and China (3 Dec)",
+   "url": "http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+  },
+  {
+   "label": "European Commission – Commission preliminarily finds Meta in breach of the DSA over scam ads (3 Dec)",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+  },
+  {
+   "label": "Unite.ai – Cognition raises over $3B at $78B valuation (3 Dec)",
+   "url": "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
+  },
+  {
+   "label": "Cognition – Cognition at $78B (3 Dec)",
+   "url": "https://cognition.com/blog/cognition-at-78b"
+  },
+  {
+   "label": "Hugging Face – Welcome Qwen 4 (4 Dec)",
+   "url": "https://huggingface.co/blog/qwen4"
+  },
+  {
+   "label": "Qwen on X – Qwen4-35B-A3B release (3 Dec US time)",
+   "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+  },
+  {
+   "label": "Google – Create 2D and 3D games with Google Labs' Pillowfort (3 Dec)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+  },
+  {
+   "label": "Tbreak – Trainium 4: how AI agents helped Amazon beat its chip target (3 Dec)",
+   "url": "https://tbreak.com/amazon-trainium-4-ai-agents-chip-design-cptc/"
+  },
+  {
+   "label": "F5 – F5 to acquire AI agent security leader Zenity (3 Dec)",
+   "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity"
+  },
+  {
+   "label": "Hyundai – Hyundai Motor completes Ulsan EV plant (3 Dec)",
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001316"
+  },
+  {
+   "label": "Investing.com – Stellantis at Goldman Sachs Industrials and Materials Conference (3 Dec)",
+   "url": "https://www.investing.com/news/transcripts/stellantis-at-goldman-sachs-industrials-and-materials-conference-cost-cuts-lead-93CH-5064663"
+  },
+  {
+   "label": "ad-hoc-news – Stellantis CEO Filosa reaffirms cash flow goal (3 Dec)",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/stellantis-stock-ceo-filosa-reaffirms-cash-flow-goal/70610483"
+  },
+  {
+   "label": "European Parliament – Road safety: deal to revise the technical inspection rules for vehicles (2 Dec)",
+   "url": "https://www.europarl.europa.eu/news/de/press-room/20261130IPR49185/road-safety-deal-to-revise-the-technical-inspections-rules-for-vehicles"
+  },
+  {
+   "label": "Brussels Times – EU eyes tighter controls on odometer fraud and modern car systems inspections (3 Dec)",
+   "url": "https://www.brusselstimes.com/eu-affairs/2435096/eu-eyes-tighter-controls-on-odometer-fraud-and-modern-car-systems-inspections"
+  },
+  {
+   "label": "Wind (MDPI) – Novel test rig for planet carrier bearing ring creep in wind turbine gearboxes (2 Dec)",
+   "url": "https://www.mdpi.com/2674-032X/6/4/75"
+  },
+  {
+   "label": "Sensors (MDPI) – Physics-informed representations in few-label machinery fault diagnosis (3 Dec)",
+   "url": "https://www.mdpi.com/1424-8220/26/23/7643"
+  }
+ ],
+ "note": "All summaries are paraphrased. Benchmark figures are vendor-reported. Research items are peer-reviewed journal articles."
 }
