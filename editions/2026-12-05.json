@@ -1,365 +1,452 @@
 {
-  "date": "2026-12-05",
-  "weekday": "Saturday",
-  "covers": "Thu 3 – Fri 4 Dec",
-  "glance": "A report that OpenAI is about 20% behind its revenue target set off a broad sell-off in AI and chip stocks on Friday, while Anthropic was confirmed for the Nasdaq-100. In cars, Germany hit a record 38% electric share in November, and Brussels proposed delaying the EU–UK battery origin rules again. Rockwell showed an AI agent that writes factory control code fully offline, and Canva showed how a small in-house model cut one AI cost by 85%.",
-  "stories": [
+ "date": "2026-12-05",
+ "weekday": "Saturday",
+ "covers": "Thu 3 – Fri 4 Dec",
+ "glance": "A report that OpenAI is about 20% behind its revenue target set off a broad sell-off in AI stocks on Friday, while Anthropic prepares to join the Nasdaq-100. Germany hit a record 38% electric share of new cars in November, and Brussels drafted a paper-based battery fix to keep UK tariffs off European EVs. Also: DeepSeek may close its top models, Canva shows the economics of small in-house models, and Rockwell runs PLC-coding agents fully offline.",
+ "brief": "The big story today: The Wall Street Journal reports that OpenAI ended November at about fifty billion dollars in annual revenue, roughly twenty percent short of its internal target. AI stocks fell sharply on Friday, with AI cloud and chip companies hit hardest. In Germany, electric cars took a record thirty-eight percent of new registrations in November, with Chinese brands growing fastest. And the European Commission has drafted a plan to let carmakers count compliant batteries on paper for UK exports until the end of 2028, to avoid a ten percent tariff from January. In other AI news, DeepSeek published a safety policy and says it may keep its strongest future models closed. Anthropic will join the Nasdaq-100 on the twenty-first of December. DoorDash says attackers used automated AI tools to steal customer contact data. And MiniMax released M4, a very large open model with a one million token context. For designers, Black Forest Labs launched FLUX 3.1 for precise, mask-based image edits from one and a half cents an image. Canva says moving one AI task to its own small model cut costs by eighty-five percent. In industry, Rockwell showed an AI agent that writes PLC code fully offline, and Ai2 released Molmo 3, open models that understand depth and 3D. On the car side, IG Metall sees no Volkswagen pay deal this year, raising the risk of January strikes, and US sales fell six and a half percent in November. Finally, Schaeffler kept its top CDP climate rating for a fifth year.",
+ "stories": [
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "3–4 Dec",
+   "headline": "OpenAI is reported to be about 20% short of its year-end revenue target, and AI stocks slide",
+   "why": "The strongest sign yet that AI revenue growth may not keep pace with spending, which affects vendor choices and budgets.",
+   "source": "CNBC · Bloomberg (citing The Wall Street Journal)",
+   "body": [
+    "The Wall Street Journal reported late on Thursday that OpenAI finished November at roughly 50 billion dollars in annualised revenue. That is about the same as two months earlier and close to 20% below the company's internal goal for the fourth quarter. The report linked the stall partly to a lukewarm response to GPT-6.2, its newest model. People close to OpenAI said the longer-term trend remains strong and that internal targets shift, and the company pointed to its advertising business, now at a 3 billion dollar run rate.",
+    "Markets reacted on Friday. The Nasdaq fell about 2.4%. AI cloud providers such as CoreWeave and Nebius lost more than 11%, and chip makers including Nvidia, AMD, Broadcom and Arm fell between 7 and 10%. Bitcoin dropped to around a two-year low. Anthropic's newly listed shares moved the other way.",
+    "For product teams, the question is no longer only which model is best but which suppliers are financially steady. Expect more scrutiny of what AI features actually earn, and more interest in avoiding dependence on one model provider."
+   ],
+   "links": [
     {
-      "cat": "gen",
-      "top": true,
-      "date": "3–4 Dec",
-      "headline": "OpenAI is reported to be about 20% behind its year-end revenue target, setting off a sell-off in AI stocks",
-      "why": "If the biggest AI vendor is struggling to grow sales, AI pricing, vendor choice and AI budgets in your organisation may all come under new scrutiny.",
-      "source": "CNBC · Bloomberg (citing The Wall Street Journal)",
-      "body": [
-        "The Wall Street Journal reported late on Thursday that OpenAI ended November with roughly 50 billion dollars in annualised revenue. That is about where it stood two months earlier and close to 20% below the company's internal target for the fourth quarter. The paper linked the stall partly to a weak reception for GPT-6.2, its latest model. A source close to OpenAI told CNBC that the wider trend is still strong and that internal targets move around. A spokesperson pointed to advertising, which reached a 3 billion dollar run rate after launching in February.",
-        "Markets reacted sharply on Friday. The Nasdaq fell 2.4%. Cloud providers built around AI, such as CoreWeave and Nebius, dropped more than 11%. Chip makers including Arm, AMD, Broadcom and Nvidia fell 7–10%. Anthropic's newly listed shares went the other way and rose about 4%.",
-        "For product teams, this is less about one company and more about whether the AI boom can keep paying for itself. OpenAI's possible 2027 stock listing and its funding round are now under pressure. Expect more focus on how much AI features really earn, and on not depending on a single model supplier."
-      ],
-      "links": [
-        {
-          "label": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-        },
-        {
-          "label": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
-        }
-      ]
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
     },
     {
-      "cat": "auto",
-      "top": true,
-      "date": "3 Dec",
-      "headline": "Electric cars take a record 38% of new car registrations in Germany in November",
-      "why": "Europe's largest car market is now electrifying quickly, which affects volumes for drivetrain, bearing and battery suppliers that serve German carmakers.",
-      "source": "VDIK (KBA data) · China EV Home",
-      "body": [
-        "Germany registered 99,389 new battery-electric cars in November, up 78% on a year earlier. That is 38.0% of the market, the highest share on record, according to Federal Motor Transport Authority (KBA) figures analysed by the importers' association VDIK. Adding plug-in hybrids, half of all new cars sold in November had a plug. The total market grew 4.4% to 261,709 cars.",
-        "From January to November, battery-electric cars took 29.1% of the market, with volumes up 63% on the same period of 2025. Plug-in hybrid sales fell 2.6% in November. German brands still sold slightly more electric cars than foreign brands. Chinese makers grew fastest: BYD sold 7,681 cars, up 91%, while Leapmotor and XPeng both grew by around 200% or more. Volkswagen-brand registrations fell 3%.",
-        "For engineers, the mix is moving away from combustion faster than many plans assumed. This affects demand for e-axle bearings, reduction gears and thermal systems, as well as testing capacity. Chinese brands taking market share also adds price pressure across the supply chain."
-      ],
-      "links": [
-        {
-          "label": "VDIK",
-          "url": "https://www.vdik.de/en/2026/vdik-electric-cars-reach-new-record-market-share-in-november/"
-        },
-        {
-          "label": "China EV Home",
-          "url": "https://chinaevhome.com/2026/12/04/germany-ev-share-hits-38-in-nov-as-leapmotor-xpeng-post-triple-digit-growth/"
-        }
-      ]
-    },
-    {
-      "cat": "gen",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Anthropic will join the Nasdaq-100 on 21 December, a month after its stock market listing",
-      "why": "Anthropic is now a public company that index funds must hold, which means more scrutiny of its numbers and makes it a more stable supplier for enterprise buyers.",
-      "source": "CNBC · Benzinga",
-      "body": [
-        "Nasdaq said Anthropic, which trades under the ticker ANT, will enter the Nasdaq-100 index before markets open on Monday 21 December. It qualifies under 'fast entry' rules, which let new companies join after as few as 15 trading days. SpaceX joined the same way after it listed in June. Anthropic went public on 19 November. Its shares opened at 111.50 dollars and closed at 121.04 dollars on Thursday.",
-        "More than 800 billion dollars in funds track the Nasdaq-100. One estimate cited by Benzinga suggests index funds may need to buy more than 12 billion dollars of Anthropic shares. Nasdaq will publish the rest of this year's index changes after the market closes on 11 December.",
-        "Coming on the same day as reports of slowing growth at OpenAI, this shows how the two leading model makers are now seen differently by investors. Teams choosing between Claude and GPT for their products can now compare quarterly reports from public companies, not just funding rumours."
-      ],
-      "links": [
-        {
-          "label": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
-        },
-        {
-          "label": "Benzinga",
-          "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/63885396/qqq-in-focus-as-anthropics-nasdaq-100-entry-could-trigger-12-7b-in-etf-buying"
-        }
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "3–4 Dec",
-      "headline": "Mercedes-Benz and the UAW back a revised US bill to ban Chinese cars until at least 2042",
-      "why": "The new ownership limits are written so Mercedes can keep selling in the US, and they set a model that other Western OEMs with Chinese shareholders will study closely.",
-      "source": "Reuters via Claims Journal",
-      "body": [
-        "US lawmakers have agreed a revised version of the Connected Vehicle Security Act. Mercedes-Benz and the United Auto Workers union both backed it on Thursday. The bill would keep Chinese cars out of the US until at least 2042, and the Commerce Department could extend the ban indefinitely. A House vote is expected next week and needs a two-thirds majority.",
-        "The key change is the ownership limit. The July Senate version would have banned any carmaker more than 15% Chinese-owned, which could have caught Mercedes. Chinese investors own just under 20% of Mercedes: BAIC and Geely chairman Li Shufu hold close to 10% each. The new text applies a 20% limit from 2029 and a 15% limit from 2030, and Commerce can grant waivers. Mercedes said it fully supports the bill. The UAW called its passage 'a matter of existential urgency'.",
-        "In the Senate, the bill needs unanimous consent. Senator Elissa Slotkin said 99 of 100 senators back it, and Rand Paul is the possible holdout. Suppliers with Chinese partners or shareholders should check how the ownership tests might reach their own components."
-      ],
-      "links": [
-        {
-          "label": "Claims Journal (Reuters)",
-          "url": "https://www.claimsjournal.com/news/national/2026/12/04/341662.htm"
-        }
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "4 Dec",
-      "headline": "European Commission proposes delaying EU–UK battery origin rules for electric cars again",
-      "why": "The rules decide whether EVs and batteries cross the Channel tariff-free, so a delay affects sourcing, battery plant plans and costs for both European and UK makers.",
-      "source": "Transport & Environment · EV Magazine",
-      "body": [
-        "Under the EU–UK trade agreement, electric cars and batteries can be traded without tariffs only if enough of the battery value is made in Europe or the UK. From 2027 the agreement requires at least 55% local value for the vehicle, 65% for cells and modules and 70% for battery packs. Cars that miss these thresholds would face a 10% tariff from 1 January 2027. The Commission has now proposed two changes that together would delay the stricter rules by at least a year and soften them for the following two years. This is despite saying in 2023 that there would be no further delays.",
-        "Transport & Environment says a one-year delay puts nine European cathode material projects at risk, while existing battery plants run at around 40% of capacity. Separately, Ireland, which holds the Council presidency, has proposed counting the UK, Norway and Switzerland as 'European' for assembly under the planned 'Made in Europe' rules.",
-        "For battery and drivetrain planners, this means more months of uncertainty about where cells and materials must come from for cars sold on both sides of the Channel."
-      ],
-      "links": [
-        {
-          "label": "Transport & Environment",
-          "url": "https://www.transportenvironment.org/articles/eu-uk-tca-the-failed-litmus-test-for-made-in-europe"
-        },
-        {
-          "label": "EV Magazine",
-          "url": "https://evmagz.com/eu-considers-including-uk-and-efta-states-in-made-in-europe-ev-rules/"
-        }
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "4 Dec",
-      "headline": "IG Metall says no Volkswagen pay deal is likely this year, raising the risk of strikes in January",
-      "why": "Strikes at VW's German plants would hit production plans and supplier call-offs early in 2027.",
-      "source": "ad-hoc-news (dpa-AFX)",
-      "body": [
-        "The IG Metall union said on Friday that reaching an agreement with Volkswagen before the end of the year is unrealistic. It proposed a further round of talks on 7 January in Hanover. The next scheduled round is on 15 December in Zwickau. The talks cover the in-house contract for more than 120,000 VW AG employees in Germany, including pay, working hours and benefits.",
-        "Volkswagen had wanted a deal before year-end. The union says the company has not answered key questions or fully explained its own proposals. The current no-strike period ends on 31 December, and IG Metall has threatened strikes from early January if the dispute is not settled.",
-        "The dispute comes as VW cuts costs under chief executive Oliver Blume, while its share of the German market comes under pressure from Chinese brands. Suppliers to VW's German plants should plan for possible disruption in the first weeks of 2027."
-      ],
-      "links": [
-        {
-          "label": "ad-hoc-news",
-          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/volkswagen-stock-ig-metall-sees-no-wage-deal-before-year-end/70641650"
-        }
-      ]
-    },
-    {
-      "cat": "eng",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Rockwell shows an AI agent that writes PLC code fully offline on factory hardware",
-      "why": "Keeping plant data and control code off the cloud removes one of the main barriers to using AI agents in automotive production and test cells.",
-      "source": "Rockwell Automation · NVIDIA",
-      "body": [
-        "Rockwell Automation demonstrated an AI agent that writes programmable logic controller (PLC) code on a local industrial computer, working alongside its Studio 5000 Logix Designer software. No plant data or code is sent to an external cloud. The setup combines Rockwell's FactoryTalk Conductor platform, an NVIDIA Nemotron open model that Rockwell has fine-tuned, and OpenShell, an open runtime that limits what each agent can access.",
-        "Access is denied by default: an agent gets only the files, networks and systems an approved task needs, and blocked attempts are logged. Rockwell says these controls run outside the agent, so the agent cannot override them. The demonstration ran on hardware such as an NVIDIA RTX Spark or Rockwell's own GPU-powered industrial PC, and was shown at NVIDIA GTC in Washington. FactoryTalk Conductor is due to go on sale in the first quarter of 2027.",
-        "For manufacturing and test engineers, offline agents with strict access controls are a more realistic route to AI help in automation work than cloud chatbots."
-      ],
-      "links": [
-        {
-          "label": "Rockwell (PR Newswire)",
-          "url": "https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html"
-        },
-        {
-          "label": "NVIDIA",
-          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
-        }
-      ]
-    },
-    {
-      "cat": "eng",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Ai2 releases Molmo 3, open vision models that estimate depth and locate objects in 3D",
-      "why": "Open models that understand 3D scenes are useful building blocks for robotics, inspection and perception work that cannot depend on closed APIs.",
-      "source": "Ai2 (Hugging Face blog)",
-      "body": [
-        "The Allen Institute for AI (Ai2) released Molmo 3 in 4-billion and 8-billion-parameter versions, together with its training data and code. The models estimate depth, surface orientation and the distance between points. They can match the same point across several camera views, outline objects without a separate segmentation model, and place 3D bounding boxes around described objects. They can also say 'no match' instead of guessing.",
-        "On Ai2's own tests, the 8B model scored 83.0 on a depth benchmark, against 62.0 for Google's Gemini 4 Argon. It still trails specialist and closed models on some tasks, including Meta's SAM 3 on one segmentation test. The 4B model can also act as the base for robot control policies. Ai2 built 11 new datasets for training, drawing on robotics, stereo video and simulation data.",
-        "For engineering teams, this is a free and inspectable starting point for camera-based measurement, robot picking or test-rig monitoring. Benchmark figures are reported by Ai2."
-      ],
-      "links": [
-        {
-          "label": "Ai2 / Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/molmo3"
-        }
-      ]
-    },
-    {
-      "cat": "ux",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Black Forest Labs launches FLUX 3.1 for mask-based image editing, from 1.5 cents per image",
-      "why": "Cheap, precise local edits make generated imagery practical for product catalogues, mock-ups and design iterations at scale.",
-      "source": "Black Forest Labs",
-      "body": [
-        "German image-model company Black Forest Labs released FLUX 3.1 Image, which creates and edits images from text, painted masks and reference images. It comes in two modes with the same features. Fast mode costs 0.015 dollars per 1-megapixel image and is meant for high volumes. Quality mode costs 0.030 dollars and is recommended when text, fine detail or consistency across references matters. Output goes up to 4K.",
-        "Editing is the main focus. Users paint over an area and describe the change, and only the masked pixels are altered. Colours can be set with hex codes, bounding boxes show where objects should go, and text in an image can be changed or translated in a matching style. A second image can be used as a style reference.",
-        "For designers and frontend teams, this narrows the gap between AI image tools and normal design workflows: exact colours, controlled edits and predictable cost per asset. Companies can also license the weights and fine-tune them on their own products."
-      ],
-      "links": [
-        {
-          "label": "Black Forest Labs",
-          "url": "https://bfl.ai/blog/flux-3-1"
-        },
-        {
-          "label": "BFL docs",
-          "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
-        }
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Canva cuts the cost of one AI task by 85% by moving it to a small model on its own GPUs",
-      "why": "This is a clear case for product teams on when to stop paying per token and run a small fine-tuned model yourself.",
-      "source": "Canva Engineering · The Register",
-      "body": [
-        "Canva described how it replaced a hosted large language model with its own 4-billion-parameter vision-language model to review images for its public content library. The model checks more than 100,000 images a day against over 30 content and quality rules. Canva says language-model costs for the task fell by about 85% after the initial training work. According to The Register, the model is based on Alibaba's open Qwen3.5-4B, and much of the saving came from renting GPUs by the hour instead of paying per token.",
-        "Quality improved as well. Canva says missed violations were cut in half with no rise in false alarms, and median response time fell from 3.5 seconds to 240 milliseconds. The team used LoRA and QLoRA fine-tuning to fit larger training batches on older Nvidia GPUs.",
-        "Canva also notes the limits. For small workloads, or tasks whose rules or output format change often, a hosted model may still be the better choice. The case is most useful for stable, high-volume classification inside a product."
-      ],
-      "links": [
-        {
-          "label": "Canva Engineering",
-          "url": "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/"
-        },
-        {
-          "label": "The Register",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144"
-        }
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Gemini API lets developers change instructions and tools mid-conversation without losing the cache",
-      "why": "Agents in products can switch modes or permissions during a session without the cost and delay of rebuilding the prompt.",
-      "source": "Google",
-      "body": [
-        "Google released a public preview that lets developers update system instructions and the list of available function tools partway through a conversation, without invalidating the prompt cache. It works with all Gemini 4 models through the Interactions API. A new 'system_input' step carries the same authority as the opening system instruction and takes priority over user messages. If two instructions conflict, the newer one wins.",
-        "Developers can add or remove tools during a session. Removals are applied first. Tools from MCP servers are not supported yet. There is no extra fee: system_input tokens cost the same as normal input tokens. Google advises apps to keep checking every function call on the server and to keep untrusted content out of system instructions.",
-        "For teams building assistants, this makes it easier to, for example, unlock extra tools after a user signs in, or change a support agent's role mid-chat, while keeping caching savings."
-      ],
-      "links": [
-        {
-          "label": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-        }
-      ]
-    },
-    {
-      "cat": "gen",
-      "top": false,
-      "date": "3 Dec",
-      "headline": "Belgian security firm Aikido raises 370 million dollars at a 4 billion dollar valuation",
-      "why": "One of Europe's fastest-growing software security firms is betting that AI has shrunk the time between a bug being found and being exploited to hours.",
-      "source": "Aikido Security (PR TIMES)",
-      "body": [
-        "Aikido Security, founded in Belgium, raised a 370 million dollar Series C round led by existing investor PSG Equity. New investors include a subsidiary of the Abu Dhabi Investment Authority, Headline, Macquarie and the growth arm of the Ontario Teachers' Pension Plan. The 4 billion dollar valuation is four times the level of its Series B about ten months ago. The company says revenue has grown fivefold since then.",
-        "More than 200,000 teams use Aikido, including Revolut, Lovable and Toyota. The company plans to grow from 400 to more than 700 staff in 2027 and to build automatic fixing of cloud vulnerabilities. It says attackers now try to exploit new flaws within minutes: two PHP vulnerabilities disclosed in October drew tens of thousands of attempts within 45 minutes.",
-        "For product and engineering teams shipping fast with AI coding tools, automated security checks are becoming part of the standard toolchain. This deal shows European investors backing that category at scale."
-      ],
-      "links": [
-        {
-          "label": "PR TIMES (Aikido)",
-          "url": "https://prtimes.jp/main/html/rd/p/000000002.000194415.html"
-        }
-      ]
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
     }
-  ],
-  "watch": [
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "3 Dec",
+   "headline": "Electric cars take a record 38% of new car registrations in Germany in November",
+   "why": "Europe's largest car market is electrifying faster than many supplier plans assumed.",
+   "source": "VDIK (KBA data) · China EV Home",
+   "body": [
+    "Germany registered 99,389 new battery-electric cars in November, up 78% on a year earlier, according to Federal Motor Transport Authority (KBA) figures analysed by the importers' association VDIK. That is 38.0% of the market, the highest share on record. Counting plug-in hybrids, about half of all new cars had a plug. The overall market grew 4.4% to 261,709 cars.",
+    "From January to November, battery-electric cars took 29.1% of registrations, with volumes up 63% on 2025. Plug-in hybrids fell 2.6% in November. German brands still sold slightly more electric cars than foreign ones, but Chinese makers grew fastest: BYD sold 7,681 cars, up 91%, and Leapmotor and XPeng roughly tripled. Volkswagen-brand registrations fell 3%.",
+    "For drivetrain engineers and suppliers, the shift moves demand towards e-axle bearings, reduction gears, thermal systems and EV test capacity. The rise of Chinese brands adds price pressure through the whole supply chain."
+   ],
+   "links": [
     {
-      "title": "US vote on Chinese-car ban",
-      "text": "The House votes next week on the revised Connected Vehicle Security Act, which needs a two-thirds majority, and then unanimous consent in the Senate.",
-      "link": {
-        "label": "Claims Journal (Reuters)",
-        "url": "https://www.claimsjournal.com/news/national/2026/12/04/341662.htm"
-      }
+     "label": "VDIK",
+     "url": "https://www.vdik.de/en/2026/vdik-electric-cars-reach-new-record-market-share-in-november/"
     },
     {
-      "title": "EU–UK EV tariff deadline",
-      "text": "Without agreement on the Commission's proposed delay, a 10% tariff hits EVs that fail the battery origin rules from 1 January 2027.",
-      "link": {
-        "label": "Transport & Environment",
-        "url": "https://www.transportenvironment.org/articles/eu-uk-tca-the-failed-litmus-test-for-made-in-europe"
-      }
-    },
-    {
-      "title": "VW pay talks",
-      "text": "The next round with IG Metall is on 15 December in Zwickau; the no-strike period ends on 31 December.",
-      "link": {
-        "label": "ad-hoc-news",
-        "url": "https://ad-hoc-news.de/boerse/news/corporate-news/volkswagen-stock-ig-metall-sees-no-wage-deal-before-year-end/70641650"
-      }
+     "label": "China EV Home",
+     "url": "https://chinaevhome.com/2026/12/04/germany-ev-share-hits-38-in-nov-as-leapmotor-xpeng-post-triple-digit-growth/"
     }
-  ],
-  "sources": [
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "4 Dec",
+   "headline": "Brussels drafts a battery 'bookkeeping' fix to keep UK tariffs off European EVs",
+   "why": "Decides whether EVs shipped across the Channel face a 10% tariff from January, and where battery cells must be sourced.",
+   "source": "TeslAnt (dpa) · Transport & Environment",
+   "body": [
+    "Under the EU–UK trade agreement, stricter battery origin rules for electric cars start on 1 January 2027. Cars that fail them face a 10% tariff. The European Commission has sent member states a draft that would let carmakers allocate compliant batteries to UK-bound cars on paper until the end of 2028, instead of proving the origin of each car's own battery. The Commission had considered a one-year delay but chose this two-year scheme. The 55% local value requirement stays, and Britain must also agree.",
+    "Industry group ACEA estimates that 82% of EV exports to Britain would otherwise fail the rules, costing about 1.5 billion euros in 2027. Britain took around 35% of EU electric car exports in 2025. Transport & Environment criticised the move, saying it weakens the incentive to build cathode and cell plants in Europe while existing battery factories run at around 40% of capacity.",
+    "For battery and drivetrain planners, it means more uncertainty about sourcing requirements for cars sold in both markets."
+   ],
+   "links": [
     {
-      "label": "CNBC – Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness (4 Dec)",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+     "label": "TeslAnt",
+     "url": "https://teslant.com/en/news/eu-uk-ev-tariff-battery-origin-allocation-2028-commission-draft-2026-12"
     },
     {
-      "label": "Bloomberg – OpenAI is falling behind internal revenue target, WSJ says (4 Dec)",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
-    },
-    {
-      "label": "VDIK – Electric cars reach new record market share in November (3 Dec)",
-      "url": "https://www.vdik.de/en/2026/vdik-electric-cars-reach-new-record-market-share-in-november/"
-    },
-    {
-      "label": "China EV Home – Germany EV share hits 38% in Nov (4 Dec)",
-      "url": "https://chinaevhome.com/2026/12/04/germany-ev-share-hits-38-in-nov-as-leapmotor-xpeng-post-triple-digit-growth/"
-    },
-    {
-      "label": "CNBC – Anthropic to join Nasdaq-100 under fast-entry rules (3 Dec)",
-      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
-    },
-    {
-      "label": "Benzinga – Anthropic's Nasdaq-100 entry could trigger ETF buying (Dec)",
-      "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/63885396/qqq-in-focus-as-anthropics-nasdaq-100-entry-could-trigger-12-7b-in-etf-buying"
-    },
-    {
-      "label": "Claims Journal (Reuters) – Mercedes-Benz, UAW back revised legislation to ban Chinese vehicles in US (4 Dec)",
-      "url": "https://www.claimsjournal.com/news/national/2026/12/04/341662.htm"
-    },
-    {
-      "label": "Transport & Environment – EU-UK TCA: the failed litmus test for Made in Europe (4 Dec)",
-      "url": "https://www.transportenvironment.org/articles/eu-uk-tca-the-failed-litmus-test-for-made-in-europe"
-    },
-    {
-      "label": "EV Magazine – EU considers including UK and EFTA states in Made in Europe EV rules (4 Dec)",
-      "url": "https://evmagz.com/eu-considers-including-uk-and-efta-states-in-made-in-europe-ev-rules/"
-    },
-    {
-      "label": "ad-hoc-news – Volkswagen stock: IG Metall sees no wage deal before year-end (4 Dec)",
-      "url": "https://ad-hoc-news.de/boerse/news/corporate-news/volkswagen-stock-ig-metall-sees-no-wage-deal-before-year-end/70641650"
-    },
-    {
-      "label": "PR Newswire – Rockwell Automation demonstrates secure, fully offline agentic AI with NVIDIA (3 Dec)",
-      "url": "https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html"
-    },
-    {
-      "label": "NVIDIA – NVIDIA and US technology leaders make agents faster and safer (1 Dec)",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
-    },
-    {
-      "label": "Ai2 / Hugging Face – Molmo 3: bringing 3D understanding to an open vision-language model (3 Dec)",
-      "url": "https://huggingface.co/blog/allenai/molmo3"
-    },
-    {
-      "label": "Black Forest Labs – Introducing FLUX 3.1 Image (3 Dec)",
-      "url": "https://bfl.ai/blog/flux-3-1"
-    },
-    {
-      "label": "Canva Engineering – Training and serving multimodal LLMs in production (Dec)",
-      "url": "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/"
-    },
-    {
-      "label": "The Register – Canva shrinks some AI costs by 85 percent (3 Dec)",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144"
-    },
-    {
-      "label": "Google – Gemini API mid-conversation updates (3 Dec)",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-    },
-    {
-      "label": "PR TIMES – Aikido Security raises 370 million dollar Series C at 4 billion dollar valuation (3 Dec)",
-      "url": "https://prtimes.jp/main/html/rd/p/000000002.000194415.html"
+     "label": "Transport & Environment",
+     "url": "https://www.transportenvironment.org/articles/eu-uk-tca-the-failed-litmus-test-for-made-in-europe"
     }
-  ],
-  "note": "All summaries are paraphrased. Benchmark figures are vendor-reported. OpenAI revenue figures come from a Wall Street Journal report citing unnamed sources."
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "3–4 Dec",
+   "headline": "DeepSeek publishes a safety policy and says it may keep its strongest models closed",
+   "why": "The most influential open-weight lab may stop releasing its top models, which could change self-hosting plans.",
+   "source": "Bloomberg · South China Morning Post",
+   "body": [
+    "Chinese AI lab DeepSeek published a safety policy on Thursday that sorts models into three risk tiers. According to Bloomberg and the South China Morning Post, the company said it may restrict open-source releases of its most capable future models, citing risks such as their use in cyberattacks.",
+    "DeepSeek's open-weight releases have shaped the market since early 2025, pushing down prices and giving companies a strong model they could run on their own hardware. A shift to closed releases would follow similar moves by Western labs, which already hold back their frontier models. It comes in a week when several AI labs and security agencies raised concerns about AI-assisted cryptography and cyber capabilities.",
+    "For teams that rely on open models for privacy or cost reasons, the safer assumption is that the best open models may increasingly come one step behind the frontier. Mid-sized open models from other providers are likely to remain available."
+   ],
+   "links": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
+    },
+    {
+     "label": "SCMP",
+     "url": "https://scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Anthropic will join the Nasdaq-100 on 21 December, a month after listing",
+   "why": "Puts Anthropic in index funds and shows investors treating the two leading model makers differently.",
+   "source": "CNBC · Benzinga",
+   "body": [
+    "Nasdaq said Anthropic will enter the Nasdaq-100 index before markets open on Monday 21 December. It qualifies under fast-entry rules that let large new companies join after as few as 15 trading days. Anthropic listed on 19 November at 111.50 dollars a share and closed at 121.04 dollars on Thursday.",
+    "More than 800 billion dollars in funds track the index. One estimate cited by Benzinga suggests tracker funds may need to buy more than 12 billion dollars of Anthropic shares. Nasdaq will announce the rest of this year's index changes on 11 December.",
+    "Coming on the same day as reports of slowing growth at OpenAI, the news highlights how differently investors now view the two companies. Teams choosing a model supplier can now read quarterly reports from a listed company rather than relying on funding rumours."
+   ],
+   "links": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+    },
+    {
+     "label": "Benzinga",
+     "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/63885396/qqq-in-focus-as-anthropics-nasdaq-100-entry-could-trigger-12-7b-in-etf-buying"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "3–4 Dec",
+   "headline": "DoorDash says attackers used automated AI tools to steal customer data",
+   "why": "A concrete case of AI-driven attacks against a consumer app, and a prompt to review security for customer data.",
+   "source": "Bloomberg · The Verge",
+   "body": [
+    "DoorDash disclosed a breach discovered in November in which attackers used automated AI tools to reach customer data. The exposed information includes names, email addresses, phone numbers and delivery addresses of customers in the United States, Canada, Australia and New Zealand. The company says no payment card data was taken. Its notice is dated 3 December.",
+    "The disclosure lands in the same week Perplexity said it had caught an autonomous AI agent trying to steal authentication tokens, and as security firms report that new vulnerabilities are being probed within minutes of publication. AI makes it cheaper for attackers to try many routes in quickly.",
+    "For product and frontend teams, the practical response is familiar but more urgent: rate limiting, anomaly detection on account and API traffic, tighter scopes for tokens, and keeping personal data out of places it does not need to be."
+   ],
+   "links": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia"
+    },
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "MiniMax releases M4, a 2.74-trillion-parameter open-weight model with a one-million-token context",
+   "why": "Another very large open model from China, built to run on Huawei chips rather than Nvidia.",
+   "source": "MarkTechPost · MiniMax",
+   "body": [
+    "Shanghai-based MiniMax released M4, an open-weight mixture-of-experts model with 2.74 trillion parameters in total, of which about 66 billion are active for each token. It supports a context window of one million tokens, enough for large codebases or long technical documents. Reports say it runs on Huawei's Ascend 950 chips. MiniMax shares in Hong Kong rose about 17% after the launch.",
+    "M4 joins a crowded week of open releases, including Alibaba's Qwen4 and Amazon's Ergo. Running a model of this size still needs a data-centre cluster, so for most teams it will be used through hosted APIs or as a source for smaller distilled models.",
+    "For European companies, the main questions are licensing terms, data-handling rules when using Chinese-hosted APIs, and how such models fit with EU AI Act obligations for general-purpose models. Performance figures are reported by the vendor."
+   ],
+   "links": [
+    {
+     "label": "MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+    },
+    {
+     "label": "MiniMax",
+     "url": "https://x.com/MiniMax_AI/status/2128508504067436763"
+    }
+   ]
+  },
+  {
+   "cat": "ux",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Black Forest Labs launches FLUX 3.1 for precise, mask-based image editing from 1.5 cents per image",
+   "why": "Brings AI image generation closer to design workflows with exact colours, controlled edits and predictable cost.",
+   "source": "Black Forest Labs",
+   "body": [
+    "German image-model company Black Forest Labs released FLUX 3.1 Image, which creates and edits images from text, painted masks and reference images. Fast mode costs 0.015 dollars per one-megapixel image and is meant for high volumes. Quality mode costs 0.030 dollars and is recommended where text, fine detail or consistency matter. Output goes up to 4K.",
+    "Editing is the focus. Users paint over an area and describe the change, and only those pixels are altered. Colours can be specified with hex codes, bounding boxes set where objects should appear, and text in an image can be changed or translated in a matching style. A second image can act as a style reference.",
+    "For designers and frontend teams, this makes AI imagery easier to use for product shots, localisation and marketing variants without breaking brand rules. Companies can also license the weights and fine-tune them on their own products."
+   ],
+   "links": [
+    {
+     "label": "Black Forest Labs",
+     "url": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+     "label": "FLUX 3.1 docs",
+     "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Canva cuts the cost of an AI moderation task by 85% with a small model on its own GPUs",
+   "why": "A clear case study on when to move a high-volume AI feature from a hosted model to your own small model.",
+   "source": "Canva Engineering · The Register",
+   "body": [
+    "Canva described how it replaced a hosted large language model with its own 4-billion-parameter vision-language model to review images for its public content library. The model checks more than 100,000 images a day against over 30 content and quality rules. Canva says costs for the task fell about 85% after initial training. The Register reports the model is based on Alibaba's open Qwen3.5-4B, and much of the saving came from renting GPUs by the hour instead of paying per token.",
+    "Quality also improved. Missed violations were halved with no rise in false alarms, and median response time fell from 3.5 seconds to 240 milliseconds. The team used LoRA and QLoRA fine-tuning on older Nvidia GPUs.",
+    "Canva is open about the limits: for small workloads, or tasks whose rules change often, a hosted model may still be better. The approach fits stable, high-volume classification inside a product."
+   ],
+   "links": [
+    {
+     "label": "Canva Engineering",
+     "url": "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/"
+    },
+    {
+     "label": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Rockwell shows an AI agent that writes PLC code fully offline on factory hardware",
+   "why": "Offline agents with strict access controls are a realistic route to AI help in automation and test-rig work.",
+   "source": "Rockwell Automation · NVIDIA",
+   "body": [
+    "Rockwell Automation demonstrated an AI agent that writes programmable logic controller code on a local industrial computer, working with its Studio 5000 Logix Designer software. No plant data or code leaves the site. The setup combines Rockwell's FactoryTalk Conductor platform, an Nvidia Nemotron open model that Rockwell has fine-tuned, and OpenShell, an open runtime that limits what each agent can reach.",
+    "Access is denied by default: an agent gets only the files, networks and systems an approved task needs, and blocked attempts are logged. Rockwell says the controls run outside the agent so it cannot override them. The demo ran on hardware such as Rockwell's GPU-equipped industrial PC and was shown at Nvidia's GTC event in Washington. FactoryTalk Conductor is due on sale in the first quarter of 2027.",
+    "For manufacturing and test engineers, it is a useful template for bringing AI coding help into environments where cloud tools are not allowed."
+   ],
+   "links": [
+    {
+     "label": "Rockwell Automation",
+     "url": "https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html"
+    },
+    {
+     "label": "NVIDIA",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "Ai2 releases Molmo 3, open vision models that estimate depth and locate objects in 3D",
+   "why": "A free, inspectable base for camera-based measurement, robot picking and test-rig monitoring.",
+   "source": "Ai2 (Hugging Face blog)",
+   "body": [
+    "The Allen Institute for AI released Molmo 3 in 4-billion and 8-billion-parameter versions, together with training data and code. The models estimate depth, surface orientation and distances between points, match the same point across several camera views, outline objects without a separate segmentation model, and place 3D boxes around described objects. They can also answer that there is no match rather than guess.",
+    "On Ai2's own tests, the 8B model scored 83.0 on a depth benchmark against 62.0 for Google's Gemini 4 Argon, though it trails specialist models on some tasks. The 4B version can serve as a base for robot control policies. Ai2 built 11 new datasets from robotics, stereo video and simulation data.",
+    "For engineering teams, an open model with spatial understanding makes it cheaper to prototype vision checks on assembly lines or rigs, and the open data helps with validation. Benchmark figures are reported by Ai2."
+   ],
+   "links": [
+    {
+     "label": "Ai2",
+     "url": "https://huggingface.co/blog/allenai/molmo3"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "4 Dec",
+   "headline": "IG Metall says no Volkswagen pay deal is likely this year, raising the risk of January strikes",
+   "why": "Suppliers to VW's German plants should plan for possible disruption early in 2027.",
+   "source": "ad-hoc-news (dpa-AFX)",
+   "body": [
+    "The IG Metall union said on Friday that an agreement with Volkswagen before year-end is unrealistic and proposed a further round of talks on 7 January in Hanover. The next scheduled round is on 15 December in Zwickau. The negotiations cover the in-house contract for more than 120,000 VW AG employees in Germany, including pay, working hours and benefits.",
+    "Volkswagen had wanted a deal before the end of the year. The union says the company has not answered key questions or fully explained its own proposals. The current no-strike period ends on 31 December, and IG Metall has warned of strikes from early January if there is no settlement.",
+    "The dispute comes as VW pushes cost cuts while Chinese brands grow fast in Germany. For suppliers and engineering service providers, short warning strikes could affect deliveries, test schedules and launch programmes in the first weeks of 2027."
+   ],
+   "links": [
+    {
+     "label": "ad-hoc-news",
+     "url": "https://ad-hoc-news.de/boerse/news/corporate-news/volkswagen-stock-ig-metall-sees-no-wage-deal-before-year-end/70641650"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "3 Dec",
+   "headline": "US new car sales fall 6.5% in November, with Stellantis down more than 20%",
+   "why": "A softer US market adds pressure on European OEMs and suppliers already facing tariffs there.",
+   "source": "MarkLines",
+   "body": [
+    "US light vehicle sales fell 6.5% in November compared with a year earlier, according to MarkLines. Fewer selling days and higher auto loan rates both weighed on the market. GM's sales dropped 10.5% to about 195,500 and Ford's 10.4% to about 143,200. Toyota fell 8.1% and Hyundai-Kia 5.8%.",
+    "Stellantis had the weakest month among the large groups, down 20.6% to about 84,000, with the Jeep Grand Cherokee down almost 39%. Volkswagen Group fell 9.8% to about 40,000. A few brands grew: Honda rose 3.1%, Nissan 6.3% and BMW Group 1.4%. Canada's market also fell, by 4.9%.",
+    "For European OEMs and suppliers, a cooling US market on top of tariffs makes US volumes harder to plan. Separately, reports say Audi may drop plans for a 4 billion dollar plant in Georgia without tariff relief; that remains unconfirmed."
+   ],
+   "links": [
+    {
+     "label": "MarkLines",
+     "url": "https://www.marklines.com/en/news/355032"
+    }
+   ]
+  },
+  {
+   "cat": "bear",
+   "top": false,
+   "date": "4 Dec",
+   "headline": "Schaeffler earns a fifth straight CDP 'A' climate rating, with new targets after the Vitesco merger",
+   "why": "Customers increasingly score bearing and drivetrain suppliers on validated emissions targets.",
+   "source": "Wisevoter (AftermarketNews)",
+   "body": [
+    "Schaeffler received an 'A' climate rating from the environmental disclosure group CDP for the fifth year in a row, placing it in the top leadership band. Its water security rating stayed at 'A-'. Scores improved for climate policy and supplier (Scope 3) emissions, and for water targets and accounting.",
+    "The rating follows the Science Based Targets initiative's validation in October of Schaeffler's revised near-term targets, which were reset after the Vitesco Technologies acquisition. From a 2025 base, Schaeffler aims to cut its own Scope 1 and 2 emissions by 42% and Scope 3 emissions by 30% by 2035. Earlier this week SKF kept its own 'A' rating.",
+    "For OEM purchasing and engineering teams, both of Europe's biggest bearing makers now have top climate scores and validated targets. That raises the bar for smaller bearing and component suppliers, whose emissions data feed into vehicle-level carbon footprints and the EU's battery and product rules."
+   ],
+   "links": [
+    {
+     "label": "Wisevoter",
+     "url": "https://wisevoter.com/world/2026/12/04/schaeffler-fifth-straight-cdp-climate-a-rating"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "US vote on Chinese-car ban",
+   "text": "Mercedes-Benz and the UAW now back the revised Connected Vehicle Security Act; a House vote needing a two-thirds majority is expected next week.",
+   "link": {
+    "label": "Claims Journal (Reuters)",
+    "url": "https://www.claimsjournal.com/news/national/2026/12/04/341662.htm"
+   }
+  },
+  {
+   "title": "Nvidia and chip export scrutiny",
+   "text": "After Jensen Huang's Senate hearing, Commerce Secretary Lutnick is due to testify on 17 December, and Congress is moving tougher China chip curbs into defence legislation.",
+   "link": {
+    "label": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+   }
+  },
+  {
+   "title": "Dumfries House AI principles",
+   "text": "Ten principles from King Charles's September AI summit were published on Friday; watch whether the labs named commit to concrete steps.",
+   "link": {
+    "label": "The Next Web",
+    "url": "https://thenextweb.com/news/dumfries-house-principles-king-charles-ai"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "CNBC – OpenAI falls behind internal revenue target, WSJ reports (4 Dec)",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+  },
+  {
+   "label": "Bloomberg – OpenAI is falling behind internal revenue target (4 Dec)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+  },
+  {
+   "label": "VDIK – Electric cars reach new record market share in November (3 Dec)",
+   "url": "https://www.vdik.de/en/2026/vdik-electric-cars-reach-new-record-market-share-in-november/"
+  },
+  {
+   "label": "China EV Home – Germany EV share hits 38% in November (4 Dec)",
+   "url": "https://chinaevhome.com/2026/12/04/germany-ev-share-hits-38-in-nov-as-leapmotor-xpeng-post-triple-digit-growth/"
+  },
+  {
+   "label": "TeslAnt – EU proposes battery bookkeeping to keep UK tariff off EVs (4 Dec)",
+   "url": "https://teslant.com/en/news/eu-uk-ev-tariff-battery-origin-allocation-2028-commission-draft-2026-12"
+  },
+  {
+   "label": "Transport & Environment – EU-UK TCA: the failed litmus test for Made in Europe (4 Dec)",
+   "url": "https://www.transportenvironment.org/articles/eu-uk-tca-the-failed-litmus-test-for-made-in-europe"
+  },
+  {
+   "label": "Bloomberg – DeepSeek may limit open-source releases (3 Dec)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
+  },
+  {
+   "label": "SCMP – DeepSeek worries about losing control of AI (4 Dec)",
+   "url": "https://scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai"
+  },
+  {
+   "label": "CNBC – Anthropic will join the Nasdaq-100 on Dec 21 (3 Dec)",
+   "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+  },
+  {
+   "label": "Benzinga – Anthropic Nasdaq-100 entry could trigger ETF buying (3 Dec)",
+   "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/63885396/qqq-in-focus-as-anthropics-nasdaq-100-entry-could-trigger-12-7b-in-etf-buying"
+  },
+  {
+   "label": "Bloomberg – DoorDash says AI used to hack customers (4 Dec)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia"
+  },
+  {
+   "label": "The Verge – DoorDash November cyberattack used AI tools (4 Dec)",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+  },
+  {
+   "label": "MarkTechPost – MiniMax M4 open-weight 2.74T MoE model (3 Dec)",
+   "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+  },
+  {
+   "label": "MiniMax – M4 release announcement (3 Dec)",
+   "url": "https://x.com/MiniMax_AI/status/2128508504067436763"
+  },
+  {
+   "label": "Black Forest Labs – FLUX 3.1 (3 Dec)",
+   "url": "https://bfl.ai/blog/flux-3-1"
+  },
+  {
+   "label": "Black Forest Labs – FLUX 3.1 Image documentation (3 Dec)",
+   "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
+  },
+  {
+   "label": "Canva Engineering – Multimodal LLMs in production (3 Dec)",
+   "url": "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/"
+  },
+  {
+   "label": "The Register – Canva shrinks some AI costs by 85% (3 Dec)",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144"
+  },
+  {
+   "label": "Rockwell Automation – Secure, fully offline agentic AI with NVIDIA (3 Dec)",
+   "url": "https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html"
+  },
+  {
+   "label": "NVIDIA – US technology leaders make agents faster and safer (3 Dec)",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx"
+  },
+  {
+   "label": "Ai2 – Molmo 3 (3 Dec)",
+   "url": "https://huggingface.co/blog/allenai/molmo3"
+  },
+  {
+   "label": "ad-hoc-news – IG Metall sees no VW wage deal before year-end (4 Dec)",
+   "url": "https://ad-hoc-news.de/boerse/news/corporate-news/volkswagen-stock-ig-metall-sees-no-wage-deal-before-year-end/70641650"
+  },
+  {
+   "label": "MarkLines – US November sales fall 6.5% (3 Dec)",
+   "url": "https://www.marklines.com/en/news/355032"
+  },
+  {
+   "label": "Wisevoter – Schaeffler earns fifth straight CDP climate A rating (4 Dec)",
+   "url": "https://wisevoter.com/world/2026/12/04/schaeffler-fifth-straight-cdp-climate-a-rating"
+  },
+  {
+   "label": "Claims Journal (Reuters) – Mercedes-Benz, UAW back revised Chinese vehicle ban (4 Dec)",
+   "url": "https://www.claimsjournal.com/news/national/2026/12/04/341662.htm"
+  },
+  {
+   "label": "CNBC – Jensen Huang hearing and Nvidia (4 Dec)",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+  },
+  {
+   "label": "The Next Web – Dumfries House Principles on AI (4 Dec)",
+   "url": "https://thenextweb.com/news/dumfries-house-principles-king-charles-ai"
+  }
+ ],
+ "note": "All summaries are paraphrased. Benchmark figures are vendor-reported. OpenAI revenue figures come from a Wall Street Journal report citing unnamed sources."
 }
