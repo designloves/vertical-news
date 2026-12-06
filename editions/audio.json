@@ -274,5 +274,11 @@
     "sha": "983394deeb16",
     "duration": 114.5,
     "voice": "bf_emma"
+  },
+  "2026-12-06": {
+    "file": "2026-12-06.mp3",
+    "sha": "f0594a8f4bbd",
+    "duration": 119.3,
+    "voice": "bf_emma"
   }
 }
