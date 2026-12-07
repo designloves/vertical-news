@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-07",
+ "weekday": "Monday",
+ "covers": "Fri 4 – Mon 7 Dec",
+ "glance": "Mercedes-Benz and its unions agreed to keep every German plant open in return for 2.5 extra unpaid hours a week, while LG Energy Solution stopped production at all of its battery plants worldwide after a cyberattack. In AI, Reuters reports the NSA is weighing limits on AI-driven cryptography research, and the FBI warned that attackers are automating break-ins with AI agents.",
+ "brief": "Here is your Vertical News brief for Monday the seventh of December, covering the weekend. The top story: Mercedes-Benz, its works council and the IG Metall union agreed on Saturday to keep all German Mercedes plants open. In return, staff will work two and a half extra hours a week without extra pay until the end of 2031, and Mercedes commits more than seven billion euros to its German plants. Second, LG Energy Solution, which supplies battery cells to many carmakers, halted production at every plant it runs worldwide after a cyberattack on Sunday, and has not said when it will restart. Third, Reuters reports that the US National Security Agency is weighing limits on AI-assisted cryptography research, including security clearances and first access to major findings. Also: the FBI warned that attackers are using AI agents to automate break-ins, and urged defenders to automate their response. Britain's business secretary rejected a national law to slow frontier AI. The US attorney general said there is no evidence that Nvidia broke criminal laws. Bloomberg reports Apple has discussed an App Store for AI agents. The vibe-coding startup Anything is shutting down its app builder. ElevenLabs added a video timeline and voice design to its Flows canvas. Amazon released Chronos-3, open forecasting models for time-series data. And Sweden's new government plans a broader electric car premium and a national target for electric vehicle sales.",
+ "stories": [
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "5 Dec",
+   "headline": "Mercedes-Benz agrees to keep all German plants open in return for 2.5 extra unpaid hours a week",
+   "why": "It sets the template for how German carmakers and suppliers will trade working time for investment, and Volkswagen's pay talks are next.",
+   "source": "IG Metall Baden-Württemberg · Stuttgarter Zeitung · Business Recorder",
+   "body": [
+    "Mercedes-Benz, its central works council, the IG Metall union and the employers' group Südwestmetall reached a deal on Saturday evening after weeks of conflict. In mid-November the company had frozen investment in Germany and warned that plants could close unless labour costs came down.",
+    "Under the agreement, all German production sites of Mercedes-Benz AG stay open, with binding plans for their future, and the company commits more than 7 billion euros to its German assembly and component plants. In return, employees work 2.5 extra hours a week without extra pay, taking the 35-hour week to 37.5 hours. One collective bonus is cut step by step from 2027 and another ends on 1 January. The rules run until the end of 2031 at most. HR chief Britta Seeger called the package the absolute minimum needed to keep investing in Germany. Both sides' committees still have to approve it.",
+    "For suppliers and engineering service firms, the deal means Mercedes' German plants have a planning horizon to 2031. It also comes alongside a separate voluntary exit programme for office and engineering staff, so the white-collar workforce is still shrinking."
+   ],
+   "links": [
+    {
+     "label": "IG Metall Baden-Württemberg",
+     "url": "https://baden-wuerttemberg.igmetall.de/2026/2026-12-05-pressemitteilung-54-2026"
+    },
+    {
+     "label": "Stuttgarter Zeitung",
+     "url": "https://www.stuttgarter-zeitung.de/wirtschaft/gute-nachrichten-von-autohersteller-einigung-bei-mercedes-drohung-mit-werkschliessungen-ist-vom-tisch-79821281.html"
+    },
+    {
+     "label": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40452368/mercedes-unions-strike-cost-cutting-deal-to-avert-plant-closures"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "6–7 Dec",
+   "headline": "LG Energy Solution halts production at all its battery plants worldwide after a cyberattack",
+   "why": "One of the largest EV cell suppliers is offline with no restart date, a direct supply risk for carmakers and a warning for every connected factory.",
+   "source": "The Korea Times · Bloomberg · Nikkei Asia",
+   "body": [
+    "LG Energy Solution detected a cyberattack early on Sunday 6 December and shut down its network systems to contain it. In a regulatory filing on Monday, the South Korean battery maker said production had stopped at all of its plants at home and abroad. Besides its Ochang site in Korea, it runs plants in Poland, the United States, Canada and China.",
+    "The company says it will restart in phases after safety checks at each site, but has given no timeline. It has reported the attack to the authorities, set up a round-the-clock emergency team and believes a data leak is unlikely because it cut off its systems quickly. Its shares fell as much as 5.5% on Monday, according to Bloomberg. The company has not said what kind of attack it was; some reports describe suspected ransomware.",
+    "LG Energy Solution supplies cells to General Motors, Tesla, Hyundai and several European carmakers, and its Wrocław plant in Poland is a key source for Europe. A long stop would hit EV output just as manufacturers are trying to meet EU CO2 targets. It also shows how IT security has become a production risk for the whole drivetrain supply chain."
+   ],
+   "links": [
+    {
+     "label": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-operations-after-cyberattack"
+    },
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop"
+    },
+    {
+     "label": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/spotlight/cybersecurity/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack2"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "6 Dec",
+   "headline": "NSA weighs limits on AI-driven cryptography research, including clearances and first access to findings",
+   "why": "If adopted, the rules would make some security research a controlled activity and could restrict what commercial AI users are allowed to probe.",
+   "source": "Reuters via Unite AI · Bloomberg",
+   "body": [
+    "Reuters reported on Sunday, citing two people familiar with the matter, that the US National Security Agency has shared proposals with AI companies that would tighten control over AI-assisted code-breaking work. Ideas include security clearances for industry staff doing sensitive cryptography research, giving the NSA first access to significant findings, and limiting commercial users' ability to search for weaknesses in cryptographic algorithms.",
+    "Reuters could not confirm whether these would become formal requirements or who would enforce them. According to the report, Google, OpenAI and Anthropic have already paused AI cryptography research at the NSA's request, with Anthropic's work suspended since October. The report follows last week's joint statement from OpenAI and Anthropic that unreleased models found weaknesses in some internet cryptography. One outside expert told Reuters there is no way to keep a monopoly over maths.",
+    "For product teams, this is another sign that the move to post-quantum encryption is becoming a near-term job. It also raises the question of whether security tools built on frontier models may face usage limits."
+   ],
+   "links": [
+    {
+     "label": "Unite AI (Reuters report)",
+     "url": "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/"
+    },
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "5–6 Dec",
+   "headline": "FBI warns attackers are using AI agents to automate break-ins, and urges automated defences",
+   "why": "Attack speed is now machine speed, so teams that run cloud products or factory IT need automated credential revocation and isolation.",
+   "source": "BleepingComputer · FBI IC3",
+   "body": [
+    "The FBI published a public service announcement on Saturday warning that hackers are using AI to automate attacks on government agencies and companies worldwide. Since at least October, AI-powered campaigns have hit several critical infrastructure sectors, including government and law enforcement. The notice follows a November advisory on ARTEX, an open-source penetration-testing framework that uses AI agents and has been linked to a supply-chain attack and to breaches at South Korean banks.",
+    "The FBI listed 102 IP addresses tied to the activity and signs to look for, such as bursts of accounts created seconds apart, rapid API calls and password spraying. It warns that these signs are unreliable on their own because agents can disguise themselves as normal scanners.",
+    "Its advice is practical: revoke compromised credentials and isolate systems automatically, swap long-lived machine credentials for short-lived, narrowly scoped tokens, rate-limit APIs and cut exposed admin interfaces. It also says internal AI tools that read outside content, such as emails, invoices or tickets, should need human approval before doing anything sensitive. That is a design rule worth building into agent features now."
+   ],
+   "links": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "6 Dec",
+   "headline": "UK business secretary rejects a national law to slow frontier AI",
+   "why": "Britain is choosing standards and testing over speed limits, which keeps it closer to the US approach than to the EU's AI Act.",
+   "source": "Unite AI · The Guardian",
+   "body": [
+    "In a BBC interview on Sunday, Business Secretary Jonathan Reynolds said a UK law to slow frontier AI would be counterproductive because it would cut Britain off from the newest models. He argued no single country can solve the problem with its own statute, and that the real test is whether AI is properly controlled and regulated, not how fast it moves.",
+    "The comments come after a week of pressure for stronger safeguards. MI6 chief Blaise Metreweli warned on Friday that released models cannot be recalled and asked for independent testing before release. The Prime Minister has set out principles on human control, incident reporting and independent checks, and the AI Security Institute is to draft technical standards ahead of a planned international agreement in November 2027.",
+    "For European teams, the result is a widening gap: the EU AI Act sets binding duties by risk class, while the UK relies on voluntary principles and testing. Firms selling in both markets will need to meet the stricter EU rules anyway."
+   ],
+   "links": [
+    {
+     "label": "Unite AI",
+     "url": "https://www.unite.ai/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive/"
+    },
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "6 Dec",
+   "headline": "US attorney general says there is no evidence Nvidia broke criminal laws, but probes into chips reaching China continue",
+   "why": "It lowers the legal risk around the most important AI chip supplier, though its late quarterly filing is still unresolved.",
+   "source": "TechCrunch",
+   "body": [
+    "Attorney General Todd Blanche said on NBC's Meet the Press on Sunday that the Justice Department has no evidence that Nvidia is breaking criminal laws, and called the company a good corporate citizen. Based on Jensen Huang's testimony to Congress last week, he said he did not believe Nvidia or Huang had broken any laws.",
+    "Blanche added that the department is running several investigations into how companies are getting servers to China, which he said would require them to lie to Nvidia. Lawmakers have been sharply critical: House committee chairs accused Huang of wilful blindness, and Senator Elizabeth Warren said he should be prosecuted.",
+    "The comments come days after Nvidia missed its deadline for its quarterly report and disclosed material weaknesses in its financial controls. For companies that depend on Nvidia hardware for AI, simulation and in-vehicle compute, the main open question is now that filing, not a criminal case."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "6 Dec",
+   "headline": "Apple has discussed an App Store for AI agents, Bloomberg reports",
+   "why": "If apps ship with their own agents, product teams will need to design for being called by Siri, not just opened by people.",
+   "source": "Bloomberg (Power On) · FourWeekMBA",
+   "body": [
+    "In his Sunday Power On newsletter, Bloomberg's Mark Gurman reported that Apple has held internal talks about an App Store for AI agents. In one scenario, downloading an iPhone app would also install that app's agent automatically, much as some apps add an iMessage extension today. This is a report of discussions, and Apple has announced nothing.",
+    "Gurman argues such a store would let Apple keep its App Store business, which he estimates at more than 20 billion dollars a year, while agents become a bigger way to use phones. He also says Apple needs to rethink iOS around AI rather than add AI to the grid of apps. Apple's own advanced agent is not expected before late 2027.",
+    "For digital product teams, the direction matters more than the date. If an agent layer sits between users and apps, the work shifts to clean actions, clear permissions and outputs that another system can read, plus deciding what your agent may do without the user watching."
+   ],
+   "links": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+    },
+    {
+     "label": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-apple-weighs-an-app-store-for-ai-agents-bloomberg-reports/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "6 Dec",
+   "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after a 100 million dollar valuation",
+   "why": "A second app-builder exit in a week shows how fragile prompt-to-app products are, and why teams need an export plan for anything built on them.",
+   "source": "TechCrunch",
+   "body": [
+    "Anything, a San Francisco startup that let people build apps by describing them, told customers it will no longer be an AI app builder. The editor is disabled on 11 December, hosted apps go offline on 4 January, and code, databases and assets will be deleted after 4 March. It is also winding down Skydive, an agent platform it launched in August. The company recommends moving to Replit, and users can export everything as a single ZIP file.",
+    "Anything raised 11 million dollars at a 100 million dollar valuation in 2025, reported a 2 million dollar revenue run rate within two weeks of launch and claims 1.5 million builders. Apple removed its app from the App Store twice this year. The company has not explained the decision. Rival Rocket shut down days earlier after a funding round fell through.",
+    "The lesson for product teams is plain: prototypes and internal tools built on these platforms can disappear at short notice. Check export options and data ownership before a pilot becomes something people rely on."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+   ]
+  },
+  {
+   "cat": "ux",
+   "top": false,
+   "date": "7 Dec",
+   "headline": "ElevenLabs adds a video timeline, voice design and an editing agent to its Flows canvas",
+   "why": "Node-based canvases that mix audio, video and agents are becoming a standard way to build media workflows, which matters for anyone designing creative tools.",
+   "source": "ElevenLabs",
+   "body": [
+    "ElevenLabs released a December update to Flows, its node-based canvas for building AI media workflows. A new Studio node adds a multi-track timeline where users trim and layer video, images, audio and text, then export without leaving the canvas. The Flows Agent can now build and edit that timeline from a description of the video you want.",
+    "A Voice Design node creates a voice from a text prompt or a character image and reuses it across every script in a Flow, so changing the voice updates it everywhere. Studio nodes also work inside templates and apps, so a finished workflow can be rerun with new inputs. Team-wide defaults for models, aspect ratios and resolutions sync with collaborators and the agent. Smaller changes include node snapping, hidden connections for presenting and sounds when a generation finishes.",
+    "For UX designers, the interesting pattern is the mix of direct manipulation and an agent working on the same canvas, with shared defaults so the agent follows team conventions. It is a useful reference for anyone building AI into professional tools."
+   ],
+   "links": [
+    {
+     "label": "ElevenLabs",
+     "url": "https://elevenlabs.io/blog/whats-new-in-flows"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "5 Dec",
+   "headline": "Amazon releases Chronos-3, open forecasting models for time-series data that can be steered with text",
+   "why": "Free, zero-shot forecasting of sensor and demand data is directly useful for condition monitoring, test-rig data and production planning.",
+   "source": "Amazon (Hugging Face) · MarkTechPost",
+   "body": [
+    "Amazon released Chronos-3, a family of five pretrained time-series forecasting models from 25 million to 1.5 billion parameters under the Apache 2.0 licence. They forecast single series, multiple related series and series with extra inputs without task-specific training. The context window grows to 32,768 points from 8,192 in Chronos-2, and the models output 103 quantile levels for detailed uncertainty ranges.",
+    "A new option lets users steer forecasts with plain-text descriptions of events, translated by a language model into a form the forecaster can use. Amazon claims state-of-the-art zero-shot accuracy on three public benchmarks and says even the smallest model beats Chronos-2; these are vendor figures. Fine-tuning is not yet available.",
+    "For engineering teams, long context and quantile outputs suit vibration, temperature and load signals from bearings, drivetrains and test benches, where the question is often how likely a value is to cross a limit. The smallest models are light enough to try on ordinary hardware before investing in custom models."
+   ],
+   "links": [
+    {
+     "label": "Hugging Face – amazon/chronos-3",
+     "url": "https://huggingface.co/amazon/chronos-3"
+    },
+    {
+     "label": "MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "4–5 Dec",
+   "headline": "Sweden's new government plans a broader electric car premium and a national target for EV sales",
+   "why": "A wider premium and a sales target would support Swedish EV demand and planning for Volvo Cars, Polestar, Scania and Volvo Group.",
+   "source": "Regeringen · Carup · Allt om Elbil",
+   "body": [
+    "In his government declaration to the Riksdag on Friday 4 December, Prime Minister Ulf Kristersson announced a national electrification target for new vehicle sales, covering cars and trucks, and a broader electric car premium. The new coalition of the Moderates, Centre Party, Christian Democrats and Liberals gave no levels, amounts or start dates.",
+    "Today, some buyers can get up to 64,800 kronor towards an EV, but only depending on where they live, household income and a car price cap of 450,000 kronor. An earlier proposal reported in Swedish media was 1,000 kronor a month for three years for new EVs costing up to 550,000 kronor, but that is not confirmed. The Centre Party wants 90% of new cars, 75% of light trucks and 50% of heavy trucks to be fully electric by 2030. Fully electric cars took 53.5% of new car sales in November, and close to 45% so far this year.",
+    "The details will decide how much the premium moves the market. For heavy trucks, a target plus stronger support would help the business case for electric trucks from Scania and Volvo."
+   ],
+   "links": [
+    {
+     "label": "Regeringen – Regeringsförklaringen 2026",
+     "url": "https://www.regeringen.se/contentassets/617728dbf6bd4970bf1a98fa1c9a3b14/regeringsforklaringen-2026.pdf"
+    },
+    {
+     "label": "Carup",
+     "url": "https://carup.se/nytt-mal-for-elbilar-infors-i-sverige-c-kraver-9-av-10/"
+    },
+    {
+     "label": "Allt om Elbil",
+     "url": "https://alltomelbil.se/beskedet-nya-regeringen-infor-bredare-elbilspremie/"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "LG Energy Solution restart",
+   "text": "Watch for a restart timeline and any statements from carmakers about cell shortages, especially at plants supplied from Wrocław.",
+   "link": {
+    "label": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-operations-after-cyberattack"
+   }
+  },
+  {
+   "title": "US vote on Chinese-linked cars",
+   "text": "The House is expected to vote this week on a bill that would keep Chinese-linked vehicles off US roads until at least 2042. A Senate vote would follow.",
+   "link": {
+    "label": "Ford Authority",
+    "url": "https://fordauthority.com/2026/12/us-house-could-vote-to-ban-chinese-vehicles-next-week/"
+   }
+  },
+  {
+   "title": "Tidal's AI music purge",
+   "text": "Tidal starts removing about 29 million fully AI-generated tracks from 9 December. Watch how it handles false positives, a test case for AI-content detection at scale.",
+   "link": {
+    "label": "Engadget",
+    "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "IG Metall Baden-Württemberg – Einigung bei Mercedes-Benz (5 Dec)",
+   "url": "https://baden-wuerttemberg.igmetall.de/2026/2026-12-05-pressemitteilung-54-2026"
+  },
+  {
+   "label": "Stuttgarter Zeitung – Einigung bei Mercedes: Mehrarbeit, Werkschließungen vom Tisch (5 Dec)",
+   "url": "https://www.stuttgarter-zeitung.de/wirtschaft/gute-nachrichten-von-autohersteller-einigung-bei-mercedes-drohung-mit-werkschliessungen-ist-vom-tisch-79821281.html"
+  },
+  {
+   "label": "Business Recorder – Mercedes, unions strike cost-cutting deal to avert plant closures (6 Dec)",
+   "url": "https://www.brecorder.com/news/40452368/mercedes-unions-strike-cost-cutting-deal-to-avert-plant-closures"
+  },
+  {
+   "label": "The Korea Times – LG Energy Solution suspends global production after cyberattack (7 Dec)",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261207/lg-energy-solution-suspends-global-production-operations-after-cyberattack"
+  },
+  {
+   "label": "Bloomberg – LG Energy halts global production after cyberattack (7 Dec)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop"
+  },
+  {
+   "label": "Nikkei Asia – LG Energy Solution suspends plants globally over cyberattack (7 Dec)",
+   "url": "https://asia.nikkei.com/spotlight/cybersecurity/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack2"
+  },
+  {
+   "label": "Unite AI – NSA considers security clearances for AI cryptography work (6 Dec)",
+   "url": "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/"
+  },
+  {
+   "label": "Bloomberg – NSA mulls curbs on AI-backed cryptography work, Reuters says (6 Dec)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
+  },
+  {
+   "label": "BleepingComputer – FBI urges automated defenses against AI-powered cyberattacks (6 Dec)",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  {
+   "label": "Unite AI – Reynolds says UK law to slow frontier AI would be counterproductive (6 Dec)",
+   "url": "https://www.unite.ai/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive/"
+  },
+  {
+   "label": "The Guardian – Reynolds rejects calls for new UK law to regulate AI (6 Dec)",
+   "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+  },
+  {
+   "label": "TechCrunch – Attorney General Todd Blanche doesn't think Nvidia committed any crimes (6 Dec)",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+  },
+  {
+   "label": "Bloomberg – Apple discusses AI agent App Store (6 Dec)",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+  },
+  {
+   "label": "FourWeekMBA – Apple weighs an App Store for AI agents, Bloomberg reports (6–7 Dec)",
+   "url": "https://fourweekmba.com/ai-apple-weighs-an-app-store-for-ai-agents-bloomberg-reports/"
+  },
+  {
+   "label": "TechCrunch – Vibe-coding startup Anything shuts down its AI app builder (6 Dec)",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
+   "label": "ElevenLabs – What's new in Flows (7 Dec)",
+   "url": "https://elevenlabs.io/blog/whats-new-in-flows"
+  },
+  {
+   "label": "Hugging Face – amazon/chronos-3 model card (Dec)",
+   "url": "https://huggingface.co/amazon/chronos-3"
+  },
+  {
+   "label": "MarkTechPost – Amazon Chronos-3 time series foundation model (5 Dec)",
+   "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+  },
+  {
+   "label": "Regeringen – Regeringsförklaringen 2026 (4 Dec)",
+   "url": "https://www.regeringen.se/contentassets/617728dbf6bd4970bf1a98fa1c9a3b14/regeringsforklaringen-2026.pdf"
+  },
+  {
+   "label": "Carup – Nytt mål för elbilar införs i Sverige (5 Dec)",
+   "url": "https://carup.se/nytt-mal-for-elbilar-infors-i-sverige-c-kraver-9-av-10/"
+  },
+  {
+   "label": "Allt om Elbil – Nya regeringen inför bredare elbilspremie (4 Dec)",
+   "url": "https://alltomelbil.se/beskedet-nya-regeringen-infor-bredare-elbilspremie/"
+  },
+  {
+   "label": "Ford Authority – US House could vote to ban Chinese vehicles next week (Dec)",
+   "url": "https://fordauthority.com/2026/12/us-house-could-vote-to-ban-chinese-vehicles-next-week/"
+  },
+  {
+   "label": "Engadget – Tidal is banning AI-generated music (Nov)",
+   "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
+  }
+ ],
+ "note": "All summaries are paraphrased. Benchmark figures are vendor-reported. The Apple App Store and NSA items are based on reports citing unnamed sources and have not been confirmed by the companies or agency."
+}
