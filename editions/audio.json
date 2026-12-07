@@ -280,5 +280,11 @@
     "sha": "cea4c880a474",
     "duration": 110.0,
     "voice": "bf_emma"
+  },
+  "2026-12-07": {
+    "file": "2026-12-07.mp3",
+    "sha": "bb4aac023c7b",
+    "duration": 109.3,
+    "voice": "bf_emma"
   }
 }
