@@ -1,147 +1,99 @@
 {
   "date": "2026-12-08",
   "weekday": "Tuesday",
-  "covers": "Sun 6 – Tue 8 Dec",
-  "glance": "OpenAI, Microsoft, Nvidia and Notion launched a working group to make agent context portable between platforms, building on standards that Anthropic created, though Anthropic is not a member. The Financial Times reports that Europe's big carmakers are putting AI agents into engineering to close the development-speed gap with China, and LG Energy Solution had 13 of its 15 battery plants running again by Tuesday morning. Google doubled prices on two Gemini 4 models, and a Harvard study found that only 2.9% of US consumers pay for AI.",
+  "covers": "Mon 7 Dec",
+  "glance": "California has proposed a bill that would let the state slow frontier AI development, the first US attempt to regulate its pace. BMW brings hands-off motorway driving to the Nordics under the new UN DCAS rule, and a draft EU plan puts magnets and inverters first in cutting reliance on China. Battery prices rose for only the second time on record, and three new NDT papers show AI and simulation improving defect detection.",
+  "brief": "Good morning, this is Vertical News for Tuesday the eighth of December. In California, state senator Josh Becker has proposed a bill that would let the state slow down frontier AI. Developers would publish verified monthly reports on safety spending, and a state agency could limit research resources and delay new model releases. It is the first serious American attempt to regulate the pace of AI, not just its transparency. BMW is bringing hands-off motorway driving to Sweden, Norway and Denmark. Its Motorway Assistant will work in twenty-one countries by the end of the year, at up to one hundred and thirty kilometres an hour, thanks to approval under the new UN rule for driver assistance systems. And a draft EU plan to cut dependence on China puts permanent magnets and power inverters first, with possible price support from twenty twenty-seven for magnets sourced elsewhere. The Commission presents it on Wednesday. In other news, BloombergNEF says battery pack prices rose five percent this year, to one hundred and seventeen dollars per kilowatt hour, though European prices fell. A TechCrunch report suggests undisclosed Chinese conditions on Nvidia's Mellanox deal may have helped Chinese labs. DoorDash now lets the Instinct agent order by text message. Viktor, a ten-month-old AI coworker startup, raised one hundred million dollars, and so did DatologyAI. Suno backs YouTube's AI music rules but wants a generous definition of human-made. Finally, three new NDT papers: simulation-trained crack imaging with laser ultrasonics, weld X-ray inspection trained only on good parts, and fatigue damage spotted at seventy-three percent of life.",
   "stories": [
     {
       "cat": "gen",
       "top": true,
       "date": "7 Dec",
-      "headline": "OpenAI, Microsoft, Nvidia and Notion launch a group to make AI agent context portable",
-      "why": "Teams building agents and AI features could move skills, instructions and knowledge between vendors instead of rebuilding them for each one.",
-      "source": "Interoperable Context · Techstrong.ai",
+      "headline": "California bill would let the state slow down frontier AI development",
+      "why": "The first serious US attempt to regulate how fast frontier AI moves, not just how it is disclosed, sets a new reference point next to the EU AI Act.",
+      "source": "CBS News San Francisco · The Center Square",
       "body": [
-        "Four companies published an open letter on Monday announcing a working group called Interoperable Context. The aim is to let organisations reuse the same context, such as knowledge bases, skills, plugins, instructions and documents made by agents, across different AI tools without rebuilding them on each platform.",
-        "The group says it will build on standards that are already in wide use: the Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins. Members commit to extending these where they exist and writing new standards together where they don't. Conversation histories, memories and personalisation data are explicitly out of scope, so each platform can keep those to itself. Anthropic created MCP and Agent Skills but is not listed as a member, and the letter does not say how the group will be governed or how it relates to the Linux Foundation's Agentic AI Foundation.",
-        "For product and frontend teams, this means investing in skills and MCP servers is less likely to lock you in to one vendor. It's still worth watching whether Anthropic and Google join, because a standards group missing the companies that wrote the standards may end up splitting them."
+        "California state senator Josh Becker presented the Keeping Human Control of AI Act in Sacramento on Monday, backed by Attorney General Rob Bonta and the advocacy groups Encode AI and Secure AI Project. Becker said AI capabilities are \"now outpacing our ability to control it.\"",
+        "The bill has two tiers. First, frontier developers would publish monthly reports on how they split resources between risk reduction, capability work and other activities, with independent verification and third-party audits. Second, the state's Office of Emergency Services could limit resources for frontier AI research, restrict the use of AI to automate AI research, and delay new model deployments. It would also cap compute for systems that build more capable successors and set a waiting period before a new model can be used to build the next one. No thresholds or time limits have been published yet, and the attorney general would enforce it through civil action.",
+        "California, New York and Illinois already have frontier AI laws, while the federal government opposes tighter rules. For European teams building on US models, the bill is an early signal that release timing itself could become regulated."
       ],
       "links": [
         {
-          "label": "Interoperable Context – open letter",
-          "url": "https://interoperable-context.org/letter"
+          "label": "CBS News",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/"
         },
         {
-          "label": "Techstrong.ai",
-          "url": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/"
-        }
-      ]
-    },
-    {
-      "cat": "eng",
-      "top": true,
-      "date": "7 Dec",
-      "headline": "Europe's carmakers put AI agents into engineering to catch up with China's development speed",
-      "why": "AI agents that set up CAE runs and check designs overnight are now part of OEM plans to cut development time, and that changes the work of simulation and validation teams.",
-      "source": "Financial Times (via Startup Fortune)",
-      "body": [
-        "The Financial Times reports that BMW, Mercedes-Benz, Volkswagen, Renault and Stellantis are all deploying AI agents in design, engineering and supply-chain work. One named example is at Seat, part of Volkswagen Group: a first engineering check on a body-in-white went from more than a week to about an hour, using agents from the German startup Synera, which also supplies Volkswagen, BMW and Hyundai. These agents can read a body design, set up simulations and flag problems overnight, and an engineer signs off at the end.",
-        "The goal is speed. Volkswagen is cutting development from 50 months to 36 and plans to spend up to 1 billion euros on AI by 2030. Stellantis wants programmes that take up to 40 months to finish in about 24. Chinese brands can go from approval to showroom in under two years.",
-        "The report also adds caveats. Most of this work is still in pilots, and the published figures cover only a few showcase tasks. AlixPartners has estimated that AI design and testing could cut up to eight months from a five-year cycle, which on its own would not close the gap."
-      ],
-      "links": [
-        {
-          "label": "Startup Fortune (summarising the FT)",
-          "url": "https://startupfortune.com/european-carmakers-turn-to-ai-agents-to-match-chinas-speed-in-car-development/"
+          "label": "The Center Square",
+          "url": "https://www.newslinelocal.com/2026/12/07/legislator-advocates-promote-bill-to-add-guardrails-on-ai/"
         }
       ]
     },
     {
       "cat": "auto",
       "top": true,
-      "date": "7–8 Dec",
-      "headline": "LG Energy Solution has 13 of its 15 battery plants running again after the cyberattack",
-      "why": "LGES supplies cells to European and US carmakers from Poland and other sites, so a long outage would have reached vehicle lines.",
-      "source": "Korea Times · The Record",
+      "date": "7 Dec",
+      "headline": "BMW brings hands-off motorway driving to Sweden, Norway and Denmark under the new UN DCAS rule",
+      "why": "Type approval under UNECE Regulation 171, not the software, now decides when an ADAS feature can ship in each market.",
+      "source": "BMW Group",
       "body": [
-        "LG Energy Solution began restarting factories on Monday, starting with seven plants in the US. By 8 a.m. Korean time on Tuesday, 13 of its 15 plants worldwide had passed system checks and resumed production. The two still down, in China and Indonesia, could restart as early as Wednesday after safety inspections.",
-        "The company detected an external attack on its network early on Sunday and shut down its facilities as a precaution. Korean media suspect ransomware, but LGES has not confirmed this. An IT affiliate, LG CNS, separately blocked access to cloud PC systems after a suspected breach the same day, and it has not been said whether the two incidents are linked.",
-        "Analysts quoted by the Korea Times expect a limited hit to earnings if everything is back to normal within a week, because the company can draw on inventory and run extra shifts. The shares rose more than 5% on Tuesday. For automotive supply chains, the episode shows how exposed battery production is when a single network compromise can stop plants on several continents at once."
+        "BMW says its Motorway Assistant, which allows hands-off driving at up to 130 km/h, will be available in 21 countries by the end of 2026. The newest markets are Sweden, Norway, Denmark, Poland, Czechia and Japan, and the system now covers about 360,000 km of roads in Europe, North America and Asia. Drivers confirm automatic lane changes with a glance in the mirror. It remains an SAE Level 2 system, so the driver must stay attentive.",
+        "The expansion rests mainly on approval under UNECE Regulation 171 (Driver Control Assistance Systems). It applies to the new iX3 and later models, and European iX3 owners get it by over-the-air update. Older cars, which had special approvals only in Germany, Canada and the US, cannot be re-approved. In Germany, update 11/2026.3 also adds about 4,000 km of motorway-like roads separated from oncoming traffic. BMW says its customers have driven more than 300 million km hands-off.",
+        "For ADAS, validation and homologation teams, this is a clear case of the new regulation turning a software feature into a market-by-market approval programme, and of OTA updates only being able to unlock what the hardware and approval already allow."
       ],
       "links": [
         {
-          "label": "Korea Times",
-          "url": "https://www.koreatimes.co.kr/amp/business/companies/20261208/lg-energy-resumes-operations-at-13-plants-after-cyberattack"
+          "label": "BMW Group newsroom",
+          "url": "https://newsroom.bmwgroup.com/global/more-roads-more-countries-bmw-expands-the-motorway-assistant-via-an-over-the-air-software-update/"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": true,
+      "date": "7 Dec",
+      "headline": "EU draft plan puts permanent magnets and inverters first in a push to cut reliance on China",
+      "why": "Rare-earth magnets and inverters are at the heart of e-axles and traction motors, so EU sourcing support would reach straight into e-drivetrain bills of materials.",
+      "source": "Bloomberg via Clash Report · BigGo Finance · Longbridge",
+      "body": [
+        "Bloomberg reported on Monday on a draft of the European Commission's DiversifyEU plan, which is due to be presented on Wednesday 9 December. This is a draft and may still change. It lists 835 products, about 16% of EU imports, where the EU depends heavily on foreign suppliers, nearly half of them from China.",
+        "Permanent magnets and power inverters are in the first wave, with electric cars, wind turbines and industrial machinery named as users. The Commission is weighing price support from 2027 for buyers who source magnets outside China, and limits on exports of magnet scrap. External dependence for inverters is put at 80% for solar and 60% for storage. Batteries, nickel and chips are left for a later assessment. Tariffs, quotas or minimum prices would only follow sector plans and joint purchasing, and a new tool called ReadyEU could let the Commission act faster.",
+        "For motor and e-axle suppliers, the practical question is whether non-Chinese magnet sourcing becomes subsidised, and what that does to cost and qualification plans for 2027 and beyond."
+      ],
+      "links": [
+        {
+          "label": "Clash Report",
+          "url": "https://clashreport.com/world/articles/eu-diversifyeu-tariffs-export-curbs-china-6gv07ekcgoq"
         },
         {
-          "label": "The Record",
-          "url": "https://therecord.media/lg-energy-cyberattack-factories"
+          "label": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/3bed51c2-1591-452e-83cd-75df2f67a6e8"
+        },
+        {
+          "label": "Longbridge",
+          "url": "https://longbridge.com/en/news/308013490"
         }
       ]
     },
     {
-      "cat": "gen",
+      "cat": "auto",
       "top": false,
-      "date": "6–7 Dec",
-      "headline": "NSA weighs clearance rules for AI cryptography research; Google, OpenAI and Anthropic have paused work",
-      "why": "If the US restricts what AI systems may probe in cryptography, security tooling and research access for European teams could change as well.",
-      "source": "Reuters via CNBC",
+      "date": "2–7 Dec",
+      "headline": "BNEF: battery pack prices rose 5% in 2026, only the second rise on record",
+      "why": "EV cost plans assumed falling battery prices; North America is now dearer than Europe, while European packs got cheaper.",
+      "source": "electrive · Energy-Storage.news",
       "body": [
-        "Reuters reports, citing two people familiar with the matter, that the US National Security Agency is weighing restrictions on AI-powered cryptography research. The options include requiring government security clearances for staff at AI companies who do sensitive cryptography work, limiting commercial AI users' ability to search for weaknesses in algorithms, and giving the agency a first look at significant findings.",
-        "According to the report, Google halted this work in November at the NSA's request, and Anthropic has been on hold since October. OpenAI and Anthropic said in a joint statement on Saturday that they already block their models from finding new cryptographic weaknesses, but argued that slowing legitimate research will not stop other countries. Reuters notes that a clearance requirement would be the strictest US rule on cryptography since the 1990s. Many AI researchers in the US are foreign nationals, so a clearance rule could shut them out of this work.",
-        "This follows last week's disclosures that AI found weaknesses in widely used encryption. It is not yet clear whether the rules will become formal or which agency would enforce them."
+        "BloombergNEF's annual survey puts the global volume-weighted average battery pack price at 117 dollars per kWh in 2026, up 5% in real terms from 108 dollars in 2025. BNEF had forecast a fall to 105. Packs for battery-electric cars rose less, by 2% to 104 dollars per kWh, while stationary storage racks jumped 23% to 89 dollars. LFP packs averaged 88 dollars per kWh, and sodium-ion cells were included for the first time at about 80 dollars per kWh in China.",
+        "Regional gaps widened. China averaged 88 dollars per kWh (up 2%), North America 145 (up 16%), Europe 130 (down 4%) and India 121. BNEF blames strong storage demand, raw material costs and trade policy, including smaller Chinese export VAT refunds and US tariffs.",
+        "BNEF expects about 112 dollars per kWh in 2027, but China plans to end its remaining battery export VAT refunds in January, which could push imported cell prices up again for European carmakers."
       ],
       "links": [
         {
-          "label": "CNBC (Reuters)",
-          "url": "https://cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
-        }
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "Google doubles API prices for Gemini 4 Carbon and Argon, with Flash models to follow on 1 January",
-      "why": "Teams with Gemini in production should check their unit costs now, because the price increases come in two steps over the next month.",
-      "source": "The Next Web",
-      "body": [
-        "Google has ended the 50% launch discount on Gemini 4 Carbon and Argon. Input now costs 4 dollars per million tokens instead of 2, and output costs 20 dollars instead of 10. Cached input goes from 0.10 to 0.20 dollars. From 15 December, Google will send Argon API calls to Carbon at Carbon's price.",
-        "More increases come on 1 January 2027. Gemini 3.8 Flash and 3.6 Flash will double to 1.50 dollars input and 7.50 dollars output per million tokens, and caching prices, text-to-speech models and Gemini Robotics ER 2 will double too. Google calls this a move to its published standard rates. A pricing analyst told The Register that most AI price changes this year were cuts, so a doubling on the same model sends a different signal.",
-        "For product managers, this is a reminder that introductory model prices are not permanent. Budgets for AI features, and especially for coding agents that use many tokens, should allow for rising prices, and it helps to be able to switch to another model."
-      ],
-      "links": [
+          "label": "electrive",
+          "url": "https://www.electrive.com/2026/12/07/battery-prices-rise-by-five-per-cent-in-2026/"
+        },
         {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
-        }
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "6 Dec",
-      "headline": "Harvard study: only 2.9% of US consumers pay for AI, and most cancel within a year",
-      "why": "If you are pricing a consumer AI product, the data shows how easily subscribers switch and how sensitive they are to price.",
-      "source": "Fortune · Harvard Business School / NBER",
-      "body": [
-        "A Harvard Business School working paper, led by Mark Egan and not yet peer-reviewed, used card transactions from 174 million US consumers to study spending on generative AI. As of April 2026, about 2.9% paid for at least one major AI service from OpenAI, Anthropic, Google or xAI, and nearly all of them chose plans at 30 dollars a month or less.",
-        "Annual retention at the four providers was between 20% and 45%, against a 91% median for B2B software. The authors estimate that a 10% price rise would cut demand by 46%. Consumers treat ChatGPT, Claude and Gemini as close substitutes and are more loyal to AI in general than to any one brand, with switching spikes around major model launches.",
-        "For product strategy, the findings support building AI into tools people already use every day rather than selling standalone subscriptions. They also explain why AI companies are courting enterprise customers on usage-based contracts, which tend to keep customers longer."
-      ],
-      "links": [
-        {
-          "label": "Fortune",
-          "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/"
-        }
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "Meta launches its Muse AI agent across the EU, two weeks after the UK",
-      "why": "Consumer agents that fill in forms and book travel on European sites will change how people reach your product and complete flows in it.",
-      "source": "The Next Web",
-      "body": [
-        "Meta made Muse, its personal AI agent, available to adults across the European Union on Monday, on iOS, Android, the web and WhatsApp. The agent can send emails, book travel, fill in forms and chase refunds, and it asks for approval before important steps such as purchases. It is free for most use, with paid plans for heavier use.",
-        "Meta says each user gets a separate cloud computer for the agent and that conversations are kept away from its ad systems. It is working with local retailers to make their sites easier for the agent to use, but has not named EU partners. In the UK, Sainsbury's, M&S and easyJet signed up. OpenAI brought its own agents to Europe last week, while Google has kept its Gemini Spark agent out of the region.",
-        "For digital product teams, the practical question is whether your checkout, booking and account flows work for an agent acting on a user's behalf, with clear labels, stable structure and easy confirmation steps."
-      ],
-      "links": [
-        {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch"
+          "label": "Energy-Storage.news",
+          "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/"
         }
       ]
     },
@@ -149,121 +101,18 @@
       "cat": "gen",
       "top": false,
       "date": "7 Dec",
-      "headline": "Amodei says Anthropic would back a global AI pause only if it is verifiable and includes China",
-      "why": "How the leading labs talk about slowing down shapes the regulation that European companies will end up working under.",
-      "source": "Unite.AI",
+      "headline": "Report: Nvidia's undisclosed China merger terms may have helped Chinese labs work around chip limits",
+      "why": "Export-control policy decides which chips and models are available worldwide, and the scrutiny of Nvidia is growing.",
+      "source": "TechCrunch",
       "body": [
-        "Anthropic chief executive Dario Amodei said in a post on X that neither Anthropic nor the US industry should pause frontier AI development alone. He said he would support a global pause that can be verified and includes China, but called that very unlikely, and even less likely to last.",
-        "His more realistic path is a slowdown spread across several measures: democratic regulation to set the pace, chip export controls, action against unauthorised distillation of models, and stronger security at the labs. He estimates these together could buy one or two extra years for safety work. Anthropic says it is already testing this internally: it will not use a newly trained frontier model for capability research for 14 days, and it has delayed its next model's pretraining by at least six weeks.",
-        "The comments come during a week of debate about AI capability after the cryptography findings, and as EU regulators prepare their first AI Act cases against frontier labs."
-      ],
-      "links": [
-        {
-          "label": "Unite.AI",
-          "url": "https://www.unite.ai/amodei-backs-verifiable-global-ai-pause-rejects-going-alone/"
-        }
-      ]
-    },
-    {
-      "cat": "gen",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "Cohere releases Transcribe 2 and a small Nano model for open speech recognition",
-      "why": "An open speech model you can run yourself makes voice input and meeting transcription cheaper to build, and keeps audio on your own hardware.",
-      "source": "TechCrunch · Cohere",
-      "body": [
-        "Cohere has released Transcribe 2, an updated version of its open speech recognition model with 2 billion parameters, plus a 450-million-parameter Nano version that can run on consumer devices. Cohere says Transcribe 2 is the highest-ranked open model on Hugging Face's OpenASR leaderboard, with a 4.39% average word error rate across seven English test sets, and that it beats ElevenLabs' closed Scribe v3. These are the company's own figures.",
-        "New features include word-level timestamps, automatic language detection, and a choice between verbatim and cleaned-up transcripts. The cleaned-up mode suits dictation apps. Cohere says it trained the model to handle background noise, distant speakers and echo, and the release supports 14 languages.",
-        "For product teams, a strong open model that runs on the device helps with privacy-sensitive voice features, such as in-car voice notes, field service reports or user-research interviews, without paying per minute to a cloud API."
+        "TechCrunch reports that when Chinese regulators approved Nvidia's 6.9 billion dollar purchase of Mellanox in 2019, they attached conditions that were never made public. According to Reuters, one condition kept Mellanox's key networking technology from being moved to the US.",
+        "The report links this to DeepSeek, whose V3 model reportedly cost just under 6 million dollars to train on H800 chips, using eight 400G InfiniBand network cards per node to make up for the chips' limited bandwidth. The connection is an inference by reporters, not a proven fact. Nvidia did not comment; Jensen Huang has described the arrangement as a non-public agreement rather than a secret one.",
+        "The story adds to the congressional pressure on Nvidia over Chinese access to its technology, which could lead to tighter rules on networking hardware as well as GPUs."
       ],
       "links": [
         {
           "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-        },
-        {
-          "label": "Cohere",
-          "url": "https://cohere.com/blog/transcribe-2"
-        }
-      ]
-    },
-    {
-      "cat": "ux",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "ElevenLabs adds a video timeline and agent-driven editing to its Flows canvas",
-      "why": "Node-based canvases are becoming a common pattern for AI creative tools, and this update shows how they combine with familiar timeline editing.",
-      "source": "ElevenLabs",
-      "body": [
-        "ElevenLabs has added video editing to Flows, its node-based canvas for generating audio, images and video. A new Studio node puts a multi-track timeline inside the canvas, so users can trim, arrange and layer clips and export without switching tools. The Flows Agent can also build and edit a timeline from a written description of the video.",
-        "A Voice Design node creates a voice from a text prompt or a character image and reuses it across every script in a flow. Studio nodes also work inside templates and apps, so a team can rerun the same video workflow with new inputs. Shared preferences set default models, aspect ratios and resolutions for collaborators and the agent.",
-        "For UX designers, the update is a useful example of mixing a free-form node canvas with a precise, familiar editor, and of letting an agent and a person work on the same object. These are design problems many AI tools are still trying to solve."
-      ],
-      "links": [
-        {
-          "label": "ElevenLabs",
-          "url": "https://elevenlabs.io/blog/whats-new-in-flows"
-        }
-      ]
-    },
-    {
-      "cat": "ux",
-      "top": false,
-      "date": "6–7 Dec",
-      "headline": "A viral list names eight telltale 'smells' of AI-generated interfaces",
-      "why": "It gives design teams a shared vocabulary for reviewing AI-generated screens before they ship.",
-      "source": "GitHub gist · AI Weekly",
-      "body": [
-        "A GitHub gist that spread widely over the weekend lists eight recurring traits of interfaces made by AI models. They include monospace labels and fake technical decoration, pulsing badges that suggest live data that isn't there, a sameness of purple gradients, cards nested inside cards, too many emoji and icons, and inflated marketing copy. The author blames training data and model fine-tuning for these defaults.",
-        "Its closing rule sums up the argument: if a design choice exists only to show the creator could make it, remove it. Commentators called the problem 'taste debt' for teams shipping vibe-coded pages.",
-        "This is one developer's list, not research, and it does not measure how often these traits appear. Still, it gives designers a practical checklist for reviewing AI-generated prototypes and a way to explain to stakeholders why a screen feels generic."
-      ],
-      "links": [
-        {
-          "label": "GitHub gist",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
-        },
-        {
-          "label": "AI Weekly",
-          "url": "https://aiweekly.co/alerts/gist-names-eight-llm-ui-smells-blames-rlhf-and-training-data"
-        }
-      ]
-    },
-    {
-      "cat": "eng",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "AMD buys Warsaw robotics and autonomous-vehicle simulation firm Robotec.ai",
-      "why": "Chipmakers now want to own the simulation and hardware-in-the-loop tools that engineers use to validate autonomous systems.",
-      "source": "AMD",
-      "body": [
-        "AMD said on Monday it has acquired Robotec.ai, a Warsaw-based company that builds simulation software for robots and autonomous vehicles. Terms were not disclosed. Robotec.ai's tools connect open-source and commercial simulators into one stack that covers digital twins, physics-based simulation and hardware-in-the-loop testing. Its products include GPU-accelerated lidar and radar sensor simulation and a tool that turns facility scans into OpenUSD digital twins.",
-        "AMD says owning the company will let customers test how their robot or vehicle software runs on different AMD chips, and how to split processing between sensors and a central computer, before committing to hardware. The two companies already worked together on digital-twin workloads and on training humanoid control policies on AMD hardware. AMD says it will keep supporting an open simulation ecosystem.",
-        "For virtual validation teams, the deal fits a trend: compute vendors such as Nvidia and now AMD want to own the simulation layer. That can speed up hardware selection, but teams should watch how open the tools stay."
-      ],
-      "links": [
-        {
-          "label": "AMD newsroom",
-          "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
-        }
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "Audi's board backs a 4 billion dollar Georgia plant, with a deal for Neckarsulm; VW votes on Thursday",
-      "why": "Audi's first US plant would shift production and supplier demand out of Europe, and the conditions attached show how German labour is shaping these decisions.",
-      "source": "Bloomberg via Transport Topics",
-      "body": [
-        "Audi's supervisory board unanimously approved a planned 4 billion dollar factory in Georgia on Monday. It would be Audi's first plant in the US, build the brand's largest SUVs and employ about 4,500 people. Audi currently imports all its US cars from Europe and Mexico and pays tariffs on them, and the CEO has said the US business is losing money.",
-        "Worker representatives backed the plan after agreeing a path for the Neckarsulm plant in Germany, which could get a high-volume electric model if it meets agreed cost targets. Labour has pushed for the next Q4 e-tron to be built there.",
-        "The project still needs approval from Volkswagen's supervisory board, where employees hold half the seats, at a vote scheduled for 10 December. For European suppliers, a US Audi plant means new localisation decisions, and Neckarsulm's future now depends on whether it can meet those cost targets."
-      ],
-      "links": [
-        {
-          "label": "Transport Topics (Bloomberg)",
-          "url": "https://www.ttnews.com/articles/audi-factory-georgia"
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
         }
       ]
     },
@@ -271,121 +120,235 @@
       "cat": "pm",
       "top": false,
       "date": "7 Dec",
-      "headline": "WPP Media expects ads in AI search to pass 120 billion dollars by 2030",
-      "why": "If AI answers become a major ad channel, product discovery and acquisition strategies will need to change.",
-      "source": "WPP Media",
+      "headline": "DoorDash lets an AI agent order for you by text message, but agent orders are still rare",
+      "why": "Commerce is moving from apps to agents, which shifts who owns the customer interface, even though real usage is still tiny.",
+      "source": "TechCrunch",
       "body": [
-        "WPP Media raised its forecast for global advertising growth in 2026 to 11%, up from 8.9% in its midyear outlook, and to 8.5% for 2027. Part of the growth comes from a new category: ads in generative AI search. WPP Media expects that to grow from 9.8 billion dollars this year to 22.9 billion in 2027 and more than 120 billion by 2030.",
-        "Commerce media, including retail media, is forecast to grow almost 12% to about 201 billion dollars. WPP Media puts the UK market at 70.9 billion dollars, up 8.6%.",
-        "For product and growth teams, the forecast suggests that being found inside AI answers, through paid placements as well as organic mentions, will become a budget line of its own. It also suggests that AI assistants will be funded more by ads over time, which affects trust and UX in the products that carry them."
+        "DoorDash has partnered with Instinct, an agent startup that launched invite-only in August and is now valued in the billions. Users connect their DoorDash account once and then text their Instinct agent, which orders from restaurants, grocery stores and retailers without the DoorDash app being opened. It can fill a basket from a screenshot of a recipe or shopping list, and take the date and address from an event invitation.",
+        "The numbers show how early this is. Uber's finance chief recently said only 500 out of 320 million trips and orders across Uber and Uber Eats had been placed through an agent. The launch also follows a breach that exposed contact details of more than 273 million DoorDash customers, which makes trust in third-party agents a live question.",
+        "For product teams, it is a working example of a platform letting an outside agent become the front end, and of the design work needed on account linking, confirmation and error handling when the user never sees your app."
       ],
       "links": [
         {
-          "label": "WPP Media",
-          "url": "https://www.wppmedia.com/is/news/report-this-year-next-year-end-of-year-2026"
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+        }
+      ]
+    },
+    {
+      "cat": "pm",
+      "top": false,
+      "date": "7 Dec",
+      "headline": "Ten-month-old 'AI employee' startup Viktor raises 100 million dollars at a 2 billion dollar valuation",
+      "why": "AI coworker products are now sold on outcomes, with approval steps before risky actions as a core UX pattern.",
+      "source": "The Outpost (summarising SiliconANGLE and The Next Web)",
+      "body": [
+        "Viktor, founded in February by two former Meta engineers, has raised a 100 million dollar Series B led by DST Global, following a 75 million dollar round led by Accel in May. The company reports 50 million dollars in annualised revenue as of September and just over 50 staff. These figures are company-reported.",
+        "Viktor is an AI agent that lives inside Slack and Microsoft Teams and connects to tools such as Google Drive, Notion, Shopify and Meta Ads. Customers have used it to build about 30,000 internal tools. A new feature, Viktor Jobs, lets teams assign whole outcomes rather than single tasks; the agent asks for approval before irreversible steps such as spending money or sending messages outside the company.",
+        "For product and design teams, the approval gate is the interesting part: it is becoming the standard way to give agents real authority without losing control."
+      ],
+      "links": [
+        {
+          "label": "The Outpost",
+          "url": "https://theoutpost.ai/news-story/ten-month-old-ai-agent-startup-viktor-raises-100m-at-a-2b-valuation-34746/"
+        }
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
+      "date": "7 Dec",
+      "headline": "DatologyAI raises 100 million dollars to help companies train their own models on their own data",
+      "why": "Companies want custom models trained inside their own cloud, which matters for data sovereignty in Europe.",
+      "source": "Chip Dispatch",
+      "body": [
+        "DatologyAI has raised a 100 million dollar Series B at a 1 billion dollar valuation, co-led by Bain Capital Ventures and NEA, with Battery Ventures and HRT Ventures joining. Its annual recurring revenue grew from just under 3 million dollars at the start of 2026 to more than 30 million, and customers include two of the largest US tech companies and the trading firm Hudson River Trading.",
+        "The company selects, filters and generates training data for custom models, and its software runs inside the customer's own cloud so data does not leave. Chief executive Ari Morcos is a former Meta AI researcher.",
+        "The round reflects a shift from simply calling general-purpose models to training smaller, specialised models on proprietary data, an approach that suits industrial firms with sensitive engineering or test data."
+      ],
+      "links": [
+        {
+          "label": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/datologyai-raises-100m-series-b-at-1b-valuation-as-arr-passes-30m"
+        }
+      ]
+    },
+    {
+      "cat": "ux",
+      "top": false,
+      "date": "7 Dec",
+      "headline": "Suno backs YouTube's AI music crackdown, but wants its own definition of 'human-involved'",
+      "why": "Who defines 'human-made', and how it is labelled, is becoming a design and policy question for every generative product.",
+      "source": "TechCrunch via The Outpost",
+      "body": [
+        "Suno, the AI music generator, has endorsed YouTube's decision to stop paying subscription revenue for fully AI-generated songs. Chief executive Mikey Shulman said payment should depend on human effort and intent. But Suno proposes that any track made with several prompts counts as human-involved, and only a single low-effort prompt would need disclosure. TechCrunch notes that low effort is not defined.",
+        "Suno says more than 80% of its tracks are made in its custom mode, a company figure. It plans a 'Human-authored' badge and read-only 'Liner Notes' that show how a song was made. Other platforms differ: Tidal is removing fully AI songs, Bandcamp and iHeartRadio ban them, and Spotify and Apple Music allow them with labels.",
+        "For UX teams, this is a live example of provenance labels being designed under commercial pressure, and of how vague thresholds can make a label meaningless."
+      ],
+      "links": [
+        {
+          "label": "The Outpost",
+          "url": "https://theoutpost.ai/news-story/suno-backs-youtube-s-ai-music-crackdown-on-its-own-generous-terms-34742/"
+        }
+      ]
+    },
+    {
+      "cat": "res",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "Simulation-trained autoencoder sharpens laser-ultrasonic crack images",
+      "why": "Training on both FE simulations and test data made non-contact ultrasonic scans far more accurate, a pattern that could carry over to automated crack inspection of machined parts.",
+      "source": "Journal of Nondestructive Evaluation (peer-reviewed)",
+      "body": [
+        "Researchers at Nanjing University of Aeronautics and Astronautics and Naval Aviation University in Qingdao published a peer-reviewed paper on crack imaging with laser ultrasonics. A convolutional autoencoder compresses each measured wavefield into a short code, and a small classifier labels each scan path as damaged or healthy. A coarse scan finds the damage, then a fine scan in four directions builds a tomography-style image. The network was trained on a mix of finite-element simulations and real measurements.",
+        "On a 300 by 300 mm aluminium plate with notches 0.5 to 2.5 mm deep and two real cracks, the overlap between the imaged and true defect shapes was 0.93 to 1.00, against 0.46 to 0.68 for the standard wavenumber method.",
+        "The tests were on aluminium plates, not steel rings or shafts, and no runtimes were reported. Still, it is a good example of simulation data making AI-based NDT practical where real defect samples are scarce."
+      ],
+      "links": [
+        {
+          "label": "Springer",
+          "url": "https://link.springer.com/article/10.1007/s10921-026-01466-z"
+        }
+      ]
+    },
+    {
+      "cat": "res",
+      "top": false,
+      "date": "5 Dec",
+      "headline": "Tsinghua AI finds weld defects in X-ray images after training only on good parts",
+      "why": "Defect images are scarce in in-line X-ray and CT inspection, so methods that learn only from good parts are easier to deploy.",
+      "source": "Journal of Nondestructive Evaluation (peer-reviewed)",
+      "body": [
+        "A team from Tsinghua University's mechanical engineering department published a peer-reviewed method for finding defects in radiographs of steel pipe welds without any labelled defect images. It uses reverse distillation: a frozen, pretrained network feeds a decoder trained only on defect-free X-rays. At test time the model builds 'normality prototypes' from each image and checks positional consistency, so anything that does not fit the learned picture of a good weld is flagged.",
+        "The authors report that it beats existing unsupervised methods, with image-level average precision above 98 in their figures. The dataset is not public and the detailed result tables are behind a paywall.",
+        "Pipe welds are not bearing rings or gears, but the problem is the same one in-line inspection of steel parts faces: plenty of good images, very few bad ones."
+      ],
+      "links": [
+        {
+          "label": "Springer",
+          "url": "https://link.springer.com/article/10.1007/s10921-026-01471-2"
+        }
+      ]
+    },
+    {
+      "cat": "res",
+      "top": false,
+      "date": "1 Dec",
+      "headline": "Nonlinear ultrasonic waves locate fatigue damage at about 73% of life, before a crack appears",
+      "why": "Detecting fatigue damage this early could improve structural health monitoring and test-rig monitoring of fatigue tests.",
+      "source": "Journal of Nondestructive Evaluation (peer-reviewed)",
+      "body": [
+        "Researchers at Fuyang Normal University and Zhejiang University's State Key Lab of Fluid Power and Mechatronic Systems published a peer-reviewed method for finding fatigue damage early. They use a guided ultrasonic wave mode chosen so that its speed matches its third harmonic, and use the strength of that third harmonic as a damage index in a probability map of the part.",
+        "On notched aluminium plates under fatigue loading, the method marked the damaged region at about 73% of fatigue life, before any visible crack. Macroscopic cracks were located at 95% of life.",
+        "The tests used thin aluminium plates, so the link to steel automotive components is indirect. But catching damage this early is exactly what test labs want when deciding whether to stop a fatigue test or trust a component in service."
+      ],
+      "links": [
+        {
+          "label": "Springer",
+          "url": "https://link.springer.com/article/10.1007/s10921-026-01475-y"
         }
       ]
     }
   ],
   "watch": [
     {
-      "title": "VW board vote on Audi's US plant",
-      "text": "Volkswagen's supervisory board votes on the Georgia factory on 10 December. Labour holds half the seats and has tied its support to guarantees for German plants.",
+      "title": "EU DiversifyEU plan due Wednesday",
+      "text": "The Commission is expected to present its plan on Wednesday 9 December, with magnets and inverters first. A draft on scrap exports is expected on 15 December.",
       "link": {
-        "label": "Transport Topics",
-        "url": "https://www.ttnews.com/articles/audi-factory-georgia"
+        "label": "Clash Report",
+        "url": "https://clashreport.com/world/articles/eu-diversifyeu-tariffs-export-curbs-china-6gv07ekcgoq"
       }
     },
     {
-      "title": "Who joins Interoperable Context",
-      "text": "The group has invited other companies to join. Whether Anthropic and Google sign up will decide whether agent context standards stay unified.",
+      "title": "Volkswagen board and Audi's Georgia plant",
+      "text": "Reuters reported that Audi's supervisory board was due to meet on 7 December and Volkswagen's on 10 December, where Audi's planned 4 billion dollar US plant could be approved.",
       "link": {
-        "label": "Open letter",
-        "url": "https://interoperable-context.org/letter"
+        "label": "Finimize",
+        "url": "https://finimize.com/content/audis-4-billion-georgia-plant-heads-to-the-boardroom"
       }
     },
     {
-      "title": "NSA rules on AI cryptography",
-      "text": "It is still unclear whether the proposed clearance and first-look rules will become formal, or how far they would reach beyond the big labs.",
+      "title": "US vote on banning Chinese vehicles",
+      "text": "The US House is expected to vote this week on the Connected Vehicle Security Act, which would ban Chinese vehicles for at least 15 years. It needs a two-thirds majority.",
       "link": {
-        "label": "CNBC",
-        "url": "https://cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+        "label": "InsideEVs",
+        "url": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/"
       }
     }
   ],
   "sources": [
     {
-      "label": "Interoperable Context – Open letter (7 Dec)",
-      "url": "https://interoperable-context.org/letter"
+      "label": "CBS News – California lawmaker proposes 'speed limits' for AI (7 Dec)",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/"
     },
     {
-      "label": "Techstrong.ai – Nvidia, OpenAI and Microsoft launch AI agent interoperability initiative (7 Dec)",
-      "url": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/"
+      "label": "The Center Square – Legislator, advocates promote bill to add guardrails on AI (7 Dec)",
+      "url": "https://www.newslinelocal.com/2026/12/07/legislator-advocates-promote-bill-to-add-guardrails-on-ai/"
     },
     {
-      "label": "Startup Fortune – European carmakers turn to AI agents to match China's speed (7 Dec)",
-      "url": "https://startupfortune.com/european-carmakers-turn-to-ai-agents-to-match-chinas-speed-in-car-development/"
+      "label": "BMW Group – More roads, more countries: BMW expands the Motorway Assistant (7 Dec)",
+      "url": "https://newsroom.bmwgroup.com/global/more-roads-more-countries-bmw-expands-the-motorway-assistant-via-an-over-the-air-software-update/"
     },
     {
-      "label": "Korea Times – LG Energy resumes operations at 13 plants after cyberattack (8 Dec)",
-      "url": "https://www.koreatimes.co.kr/amp/business/companies/20261208/lg-energy-resumes-operations-at-13-plants-after-cyberattack"
+      "label": "Clash Report – EU DiversifyEU draft (7 Dec)",
+      "url": "https://clashreport.com/world/articles/eu-diversifyeu-tariffs-export-curbs-china-6gv07ekcgoq"
     },
     {
-      "label": "The Record – LG Energy Solution restarts some factories after cyberattack (7 Dec)",
-      "url": "https://therecord.media/lg-energy-cyberattack-factories"
+      "label": "BigGo Finance – EU dependency plan (7 Dec)",
+      "url": "https://finance.biggo.com/news/3bed51c2-1591-452e-83cd-75df2f67a6e8"
     },
     {
-      "label": "CNBC – NSA weighing restrictions on AI-powered cryptography work (6 Dec)",
-      "url": "https://cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+      "label": "Longbridge – EU DiversifyEU and Industrial Accelerator Act (8 Dec)",
+      "url": "https://longbridge.com/en/news/308013490"
     },
     {
-      "label": "The Next Web – Google doubles Gemini 4 Carbon and Argon API prices (7 Dec)",
-      "url": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
+      "label": "electrive – Battery prices rise by five per cent in 2026 (7 Dec)",
+      "url": "https://www.electrive.com/2026/12/07/battery-prices-rise-by-five-per-cent-in-2026/"
     },
     {
-      "label": "Fortune – Harvard study on AI subscription retention (6 Dec)",
-      "url": "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/"
+      "label": "Energy-Storage.news – Battery pack prices rise for only second time on record (2 Dec)",
+      "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/"
     },
     {
-      "label": "The Next Web – Meta Muse AI agent launches in the EU (7 Dec)",
-      "url": "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch"
+      "label": "TechCrunch – Nvidia's deal with Beijing regulators (7 Dec)",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
     },
     {
-      "label": "Unite.AI – Amodei backs verifiable global AI pause, rejects going alone (7 Dec)",
-      "url": "https://www.unite.ai/amodei-backs-verifiable-global-ai-pause-rejects-going-alone/"
+      "label": "TechCrunch – Instinct and DoorDash team up for agent-led deliveries (7 Dec)",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
     },
     {
-      "label": "TechCrunch – Cohere updates its open-source transcription model, launches a Nano version (7 Dec)",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      "label": "The Outpost – Viktor raises 100M at a 2B valuation (7 Dec)",
+      "url": "https://theoutpost.ai/news-story/ten-month-old-ai-agent-startup-viktor-raises-100m-at-a-2b-valuation-34746/"
     },
     {
-      "label": "Cohere – Transcribe 2 (7 Dec)",
-      "url": "https://cohere.com/blog/transcribe-2"
+      "label": "Chip Dispatch – DatologyAI raises 100M Series B (7 Dec)",
+      "url": "https://chipdispatch.com/articles/datologyai-raises-100m-series-b-at-1b-valuation-as-arr-passes-30m"
     },
     {
-      "label": "ElevenLabs – What's new in Flows (7 Dec)",
-      "url": "https://elevenlabs.io/blog/whats-new-in-flows"
+      "label": "The Outpost – Suno backs YouTube's AI music crackdown (7 Dec)",
+      "url": "https://theoutpost.ai/news-story/suno-backs-youtube-s-ai-music-crackdown-on-its-own-generous-terms-34742/"
     },
     {
-      "label": "GitHub gist – LLM UI smells (6 Dec)",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+      "label": "J. Nondestructive Evaluation – Crack damage imaging with laser ultrasonics and autoencoders (1 Dec)",
+      "url": "https://link.springer.com/article/10.1007/s10921-026-01466-z"
     },
     {
-      "label": "AI Weekly – Gist names eight LLM UI smells (6 Dec)",
-      "url": "https://aiweekly.co/alerts/gist-names-eight-llm-ui-smells-blames-rlhf-and-training-data"
+      "label": "J. Nondestructive Evaluation – Contextual normality prototypes for radiographic weld defects (5 Dec)",
+      "url": "https://link.springer.com/article/10.1007/s10921-026-01471-2"
     },
     {
-      "label": "AMD – Deal advances physical AI and robotics simulation (7 Dec)",
-      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+      "label": "J. Nondestructive Evaluation – Early fatigue damage localisation with third-order nonlinear guided waves (1 Dec)",
+      "url": "https://link.springer.com/article/10.1007/s10921-026-01475-y"
     },
     {
-      "label": "Transport Topics – Audi wins board support for first US factory (7 Dec)",
-      "url": "https://www.ttnews.com/articles/audi-factory-georgia"
+      "label": "Finimize – Audi's 4 billion dollar Georgia plant heads to the boardroom (4 Dec)",
+      "url": "https://finimize.com/content/audis-4-billion-georgia-plant-heads-to-the-boardroom"
     },
     {
-      "label": "WPP Media – This Year Next Year, end-of-year 2026 forecast (7 Dec)",
-      "url": "https://www.wppmedia.com/is/news/report-this-year-next-year-end-of-year-2026"
+      "label": "InsideEVs – US vote on Chinese car ban (3 Dec)",
+      "url": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/"
     }
   ],
-  "note": "All summaries are paraphrased. Benchmark figures are vendor-reported. The carmaker AI-agent story is based on a summary of a Financial Times report."
+  "note": "All summaries are paraphrased. Funding, revenue and benchmark figures are company-reported. The EU DiversifyEU plan is a reported draft and may change."
 }
