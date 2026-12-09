@@ -1,358 +1,362 @@
 {
-  "date": "2026-12-09",
-  "weekday": "Wednesday",
-  "covers": "Mon 7 – Tue 8 Dec",
-  "glance": "Microsoft has asked the US Congress for a law that would let the government test and stop dangerous frontier AI models before release, and Senator Elissa Slotkin wants a pause on frontier development. Audi's board backed its first US factory and promised Neckarsulm an EV in return, which has opened a fight with Volkswagen's works council before VW's board votes on Thursday. Google's Nano Banana 3 brings layers and transparent images to AI image editing, and Schaeffler plans to use the new German wage deal to cut pay.",
-  "stories": [
+ "date": "2026-12-09",
+ "weekday": "Wednesday",
+ "covers": "Mon 7 – Tue 8 Dec",
+ "glance": "Microsoft asked Congress for a US AI safety law with power to halt dangerous model releases. AMD bought Warsaw's Robotec.ai to own more of the robot and self-driving simulation chain, while Schaeffler said it will cut hours and pay at underused combustion-engine plants. Audi's board backed its first US factory as the fight over German production moves to Volkswagen's board.",
+ "brief": "Good morning. Here is Vertical News for Wednesday, the ninth of December. Microsoft has asked the US Congress to pass an AI safety law in the first half of 2027. It wants mandatory government testing of the most advanced models before release, and legal power to halt a release judged too dangerous, while sparing smaller companies and open models. AMD is buying Robotec dot A I, a Warsaw company whose software simulates sensors, robots and self-driving cars in software-in-the-loop and hardware-in-the-loop tests. It is AMD's second physical AI deal in about ten weeks. Schaeffler says it will use Germany's new metal-industry wage deal to cut hours and pay at underused plants, and warns that demand for combustion-engine parts has probably not hit bottom. Audi's board has backed a four billion dollar plant in Georgia, and promised Neckarsulm an electric model if costs come down. Volkswagen's board votes on Thursday. In other AI news, Cohere released an updated open transcription model and a small version that runs on devices. Google's Nano Banana 3 adds step-by-step edits and transparent images. Meta launched its Muse agent across the EU. OpenAI, Microsoft, Nvidia and Notion pledged shared standards for agent context. Anthropic advised teams to check whether plain code will do before building an agent. And the New York Times sued SpaceX's AI unit over Grok. Finally, Volvo's electric trucks in South Africa have passed half a million kilometres, and Ford's BlueCruise has logged one point six billion hands-free kilometres.",
+ "stories": [
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "8 Dec",
+   "headline": "Microsoft asks Congress for an AI safety law that could halt dangerous model releases",
+   "why": "One of the largest AI vendors now wants binding pre-release testing for frontier models in the US, which would bring American rules closer to Europe's approach.",
+   "source": "StockAnalysis · CASRAI",
+   "body": [
+    "Microsoft president Brad Smith has asked the US Congress to pass a broad, bipartisan AI safety law in the first half of 2027. In a blog post and white paper published on 8 December, he set out five steps: legal limits on the most dangerous AI capabilities, safety rules that include government testing of the most advanced models, a duty for cloud providers to know their customers, better incident response, and more international cooperation.",
+    "The central idea is mandatory government testing of models at the true frontier before they are released, with explicit legal power to halt or delay a release judged too dangerous. Smaller companies and open-weight models would be exempt. Microsoft names AI built to break encryption, and AI that improves itself without human oversight, as capabilities private companies should not have. Cloud providers would run checks on customers much like banks do for money laundering. No regulator and no technical threshold for the frontier are named yet.",
+    "For product teams, the practical point is that compliance work for frontier models may soon be needed on both sides of the Atlantic, with the heaviest checks placed on the largest providers rather than on companies that build on top of them."
+   ],
+   "links": [
     {
-      "cat": "gen",
-      "top": true,
-      "date": "8 Dec",
-      "headline": "Microsoft asks Congress for powers to test and stop dangerous frontier AI models before release",
-      "why": "When one of the biggest AI vendors asks for pre-release government testing, binding rules for frontier models in the US become more likely, closer to what Europe already has.",
-      "source": "Microsoft · The Next Web",
-      "body": [
-        "Microsoft president Brad Smith published a five-point plan on Tuesday, together with a 65-page white paper, and asked Congress to pass bipartisan AI safety legislation in the first half of 2027. The core idea is that the government should test the most advanced models before release and have clear legal power to delay or stop one it judges too dangerous.",
-        "The other points: legal limits on certain capabilities for private companies, such as AI built to break encryption or recursive self-improvement without meaningful human oversight; know-your-customer checks by cloud providers on who buys frontier compute; reporting of confirmed critical incidents within 72 hours; and an international framework modelled on civil aviation. Open-weight and smaller models would be exempt from government testing. Smith also floated capping private compute at the frontier and wants an FDA-style agency to set standards.",
-        "The current US administration opposes new AI rules, so any bill faces a hard road. For teams in Europe the plan matters because it moves a major US vendor towards ideas the EU AI Act already includes, such as evaluations and incident reporting for the most capable models."
-      ],
-      "links": [
-        {
-          "label": "Microsoft – AI safety can't wait",
-          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
-        },
-        {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"
-        }
-      ]
+     "label": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/microsoft-asks-congress-ai-safety-law/"
     },
     {
-      "cat": "auto",
-      "top": true,
-      "date": "7–8 Dec",
-      "headline": "Audi's board backs its first US factory and promises Neckarsulm an EV, which starts a fight with VW's works council",
-      "why": "How Volkswagen splits production between US plants and German sites under tariff pressure will shape work for suppliers and engineering partners across Europe.",
-      "source": "Audi · Reuters · EVXL",
-      "body": [
-        "Audi's supervisory board on Monday unanimously backed plans for an Audi-owned US plant. Volkswagen Group's board still has to approve it, and Bloomberg reports that vote is set for Thursday, 10 December. Audi announced a site in Georgia in October with an investment of about 4 billion dollars and around 4,500 jobs. Reuters says the plant is expected to build the large Q7, Q8 and Q9 SUVs. Audi sold about 165,000 cars in the US in 2025 and imports all of them.",
-        "In return, management and the works council agreed a framework to give Neckarsulm a high-volume EV, but only if the plant makes deep, lasting cuts to manufacturing and labour costs, to be negotiated in the coming weeks. IG Metall says the car is the Q4 e-tron, which is now built at VW's Zwickau plant. VW works council chief Daniela Cavallo says the promise conflicts with Zwickau's agreement and wants an independent legal review. She also said labour cannot block the US plant for job reasons alone. Audi has confirmed 12,500 further job cuts.",
-        "For suppliers, this points to more localised US content for large SUVs and more cost pressure in Germany."
-      ],
-      "links": [
-        {
-          "label": "Audi press release",
-          "url": "https://www.audi.com/en/media-releases/audi-ag-supervisory-board-unanimously-backs-plans-for-audi-owned-us-manufacturing-plant-18588"
-        },
-        {
-          "label": "EVXL",
-          "url": "https://evxl.co/2026/12/08/audi-board-backs-georgia-plant-neckarsulm-ev-promise/"
-        },
-        {
-          "label": "Reuters via TimesLive",
-          "url": "https://www.timeslive.co.za/motoring/2026-12-08-vw-labour-chief-says-audi-us-plant-must-be-judged-on-business-merits/"
-        }
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "8 Dec",
-      "headline": "Volkswagen's board is split over using its Chinese-developed electronics architecture in Europe",
-      "why": "If a Chinese-developed E/E architecture comes to European VW models, it changes who writes vehicle software and how suppliers integrate with it.",
-      "source": "Reuters (via Investing.com)",
-      "body": [
-        "Reuters reports, citing sources, that VW's leadership is divided over expanding the China Electronic Architecture (CEA), developed with Xpeng, beyond China. Passenger car chief Thomas Schaefer and China chief Ralf Brandstaetter favour wider use. CEO Oliver Blume is said to be sceptical, and Audi CEO Gernot Doellner backs the Rivian software joint venture. One source described a power struggle on the board. VW declined to comment.",
-        "Wider use of CEA is expected to save 4 to 5 billion euros. The sources put software development costs at about 280 dollars an hour at Rivian, compared with roughly 55 to 77 dollars in China and at least twice that in Germany. VW has paid 5.3 billion of the 5.8 billion dollars it committed to Rivian, with the rest tied to the ID.Every1 due in 2027. Possible Chinese export controls and cultural barriers between engineering teams are named as risks.",
-        "Stellantis already uses Chinese technology in European models. For European suppliers and software teams, the question is whether the future reference architecture comes from California or from China."
-      ],
-      "links": [
-        {
-          "label": "Reuters via Investing.com",
-          "url": "https://investing.com/news/stock-market-news/exclusivevolkswagen-board-split-over-using-chinese-software-in-europe-sources-say-5073554"
-        }
-      ]
-    },
-    {
-      "cat": "bear",
-      "top": false,
-      "date": "8 Dec",
-      "headline": "Schaeffler plans to use the new German metal-industry wage deal to cut pay at underused plants",
-      "why": "Europe's largest bearing and drivetrain supplier expects the slump in combustion-engine parts to get worse, which says a lot about where powertrain volumes are heading.",
-      "source": "AWP via finanzen.ch · Süddeutsche Zeitung",
-      "body": [
-        "Schaeffler CEO Klaus Rosenfeld told the Süddeutsche Zeitung that the company will use the metal and electrical industry agreement reached at the end of November. It allows companies in difficulty to reduce agreed pay if they invest in return. Options include unpaid extra hours, cuts to agreed benefits, or moving 40-hour contracts to 35 hours with proportionally lower pay.",
-        "Rosenfeld said Schaeffler has too much automotive capacity and that plants making parts for combustion engines are underused. He added that the low point has probably not been reached yet. A month ago the company announced 3,460 job cuts, 2,660 of them in Germany, with several sites to close. The shares fell almost 3% to 5.06 euros on the news.",
-        "The move follows Mercedes-Benz, which kept its German plants open in return for longer weekly hours without extra pay. For bearing and drivetrain engineers, it confirms a fast shift of capacity away from ICE components."
-      ],
-      "links": [
-        {
-          "label": "finanzen.ch (AWP)",
-          "url": "https://finanzen.ch/nachrichten/aktien/schaffler-aktie-schwacher-konzern-will-neuen-tarifabschluss-fuer-gehaltskuerzungen-nutzen-1036833410"
-        }
-      ]
-    },
-    {
-      "cat": "ux",
-      "top": false,
-      "date": "8 Dec",
-      "headline": "Google's Nano Banana 3 adds layers, object-level edits and transparent images, and comes to Docs and Slides",
-      "why": "Layers and transparent output move AI image generation from one-off pictures to editable assets that fit into real design workflows.",
-      "source": "Google · Engadget",
-      "body": [
-        "Google released Nano Banana 3, its new image generation and editing model, on Tuesday. It can create images with transparent backgrounds for stickers, icons and other assets, and it works with layers, so one element can change without redoing the whole picture. You can also recolour an object by giving a hex code and change a font by naming it. Google says consistency of subjects and composition between generations has improved.",
-        "The model is available in the Gemini app, Google Search (including AI Mode and Lens) and Gemini Notebook. Google AI Pro and Ultra subscribers also get it in Docs, Slides and Drive. Images carry a SynthID watermark that can be checked in Google's tools. The announcements do not mention API pricing.",
-        "For designers, hex-level colour control and transparent PNGs answer common complaints about AI image tools. It also puts more image editing inside Google's office apps, competing with Canva and Adobe for quick marketing and presentation graphics."
-      ],
-      "links": [
-        {
-          "label": "Google blog",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-        },
-        {
-          "label": "Engadget",
-          "url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/"
-        }
-      ]
-    },
-    {
-      "cat": "gen",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "Senator Slotkin proposes pausing frontier AI and data-centre growth, and a 10% tax on AI company revenue",
-      "why": "Together with Microsoft's plan and California's bill, it shows the US debate moving fast from voluntary pledges to hard limits.",
-      "source": "Office of Senator Elissa Slotkin",
-      "body": [
-        "US Senator Elissa Slotkin of Michigan published an AI roadmap on Monday. It calls for an immediate pause on three things: development of frontier models and recursive self-improvement, the construction of data centres until states set their own rules, and sales of the most capable chips to China.",
-        "During the pause, Congress would set up a joint committee on AI and a new independent AI Safety Agency that could make binding rules, test models before release and fine violators. The plan includes an AI bill of rights: the right to reach a human instead of a chatbot, to know when AI was used in high-stakes decisions and challenge them, and protection from surveillance pricing. AI companies would pay an extra federal tax of up to 10% of revenue into a fund for affected workers.",
-        "It is a set of proposals, not a bill, and has little chance under the current administration. For product teams, the right to a human and to challenge AI decisions echoes rules already in the EU AI Act and GDPR."
-      ],
-      "links": [
-        {
-          "label": "Slotkin AI plan fact sheet (PDF)",
-          "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf"
-        }
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "Meta launches its Muse personal AI agent across the EU, free for adults",
-      "why": "A free agent that books, buys and fills in forms for millions of Europeans puts pressure on every consumer product to work well when an agent, not a person, is the user.",
-      "source": "The Next Web · 9to5Mac",
-      "body": [
-        "Meta made Muse available to users aged 18 and over in the EU on Sunday, on iOS, Android, the web and WhatsApp, two weeks after the UK launch. The agent can send emails, book travel, fill in forms and chase refunds, and it asks for approval before important steps such as purchases. Basic use is free, with paid plans for heavier use. Support on Meta's AI glasses will follow.",
-        "Meta says each Muse runs in its own cloud virtual computer and that conversations are kept away from its ad systems. Muse passed 10 million users in the US and Canada by October. In the UK, retailers such as Sainsbury's and easyJet signed up as partners, but Meta named no EU partners at launch. OpenAI brought its Dots agents to Europe a week earlier, while Google has kept its Gemini Spark agent out of the region.",
-        "For e-commerce and service teams in Europe, agent traffic is now a real channel. Clear page structure, stable checkout flows and machine-readable product data will matter more."
-      ],
-      "links": [
-        {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch"
-        },
-        {
-          "label": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/"
-        }
-      ]
-    },
-    {
-      "cat": "gen",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "OpenAI, Microsoft, Nvidia and Notion pledge shared standards so AI agents can reuse the same context",
-      "why": "If instructions, skills and documents move between agents, teams can avoid being locked into one vendor's agent platform.",
-      "source": "Interoperable Context · Analytics India Magazine",
-      "body": [
-        "Four companies published a joint letter committing to expand support for standards that let users carry context between AI agents. The examples include shared knowledge bases, plugins, skills, instructions, and documents or artifacts. Where standards exist, such as MCP, AGENTS.md and Agent Skills, the signers say they will adopt and extend them. Where none exist, they plan to develop them together.",
-        "The letter is a pledge, not a specification. It sets no timelines and describes no formal governance, but it invites other companies to join a working group. It also says conversation history, memory and personalisation may stay private to each platform.",
-        "For teams building internal agents, the practical advice is unchanged: keep instructions and tools in open formats like MCP servers and AGENTS.md files, so they can move if you switch vendors."
-      ],
-      "links": [
-        {
-          "label": "Interoperable Context letter",
-          "url": "https://interoperable-context.org/letter"
-        },
-        {
-          "label": "Analytics India Magazine",
-          "url": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together"
-        }
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "8 Dec",
-      "headline": "Anthropic's agent playbook: check whether simple code will do first, and plan for the slow path to production",
-      "why": "It's a practical checklist for product teams deciding whether, and how, to build an AI agent.",
-      "source": "Anthropic · The Decoder",
-      "body": [
-        "Anthropic has published a guide on how its own engineers take agent ideas into production. The first step is to check whether ordinary code can solve the problem before building an agent at all. A prototype can take a few days, but production takes much longer, especially in regulated industries.",
-        "The guide sets out five phases: pick the use case, map the workflow and design the architecture, build and test, approve the launch, and run the agent over time. It names the usual delays: getting access to systems, security reviews, and getting experts to test and approve the agent. It recommends setting acceptance criteria and starting security reviews early, testing on real production data instead of synthetic cases, running the agent alongside the live system, and naming an operational owner before launch.",
-        "For PMs, the message is to plan the approval and ownership steps as carefully as the model work. That applies to automotive and other safety-minded organisations too."
-      ],
-      "links": [
-        {
-          "label": "Anthropic guide",
-          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
-        },
-        {
-          "label": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
-        }
-      ]
-    },
-    {
-      "cat": "ux",
-      "top": false,
-      "date": "7 Dec",
-      "headline": "Cursor lets whole teams steer its cloud coding agents from Slack, Teams, GitHub, Linear and Jira",
-      "why": "Coding agents are becoming shared team tools, which changes how design, product and engineering hand work to each other.",
-      "source": "Cursor changelog",
-      "body": [
-        "Cursor's Cloud Agents now work with several people by default. Teammates can add context to a running agent or redirect it from a Slack or Teams thread, a GitHub pull request, Linear or Jira. The agent confirms requests at once, posts progress, and when it needs a decision it asks the right person in the thread and tells the channel what it is waiting for.",
-        "Permissions are tied to people. An agent started in a shared space runs on a team service account, so personal secrets and files are not loaded. When someone steers it, the agent uses that person's access, sends approval prompts to them privately, and credits commits and usage to them. Only team members with access to the repository can see or steer it. The feature has to be turned on in settings.",
-        "For product teams, a designer or PM can now point an agent at a UI change from the same thread where it was discussed, while engineers keep control of review and merge."
-      ],
-      "links": [
-        {
-          "label": "Cursor changelog",
-          "url": "https://cursor.com/changelog/multiplayer-slack"
-        }
-      ]
-    },
-    {
-      "cat": "eng",
-      "top": false,
-      "date": "8 Dec",
-      "headline": "TCS becomes the first systems integrator to build automotive crash solutions on Mistral's physics AI model",
-      "why": "Integrators are now testing AI crash models against real CAE workflows, a necessary step before carmakers trust them in safety work.",
-      "source": "Technuter · TCS",
-      "body": [
-        "Tata Consultancy Services is the first systems integrator to build custom solutions on Mistral's Crash Dynamics model (Crashtral), which predicts how a car structure deforms in a frontal crash in seconds instead of hours. The work is a demonstrator for the auto sector and builds on an existing TCS and Mistral partnership in generative AI.",
-        "TCS will use its CAE and simulation teams to evaluate, benchmark and validate the model on crash performance, material behaviour and occupant safety. It will also look at what validation is needed to use physics AI in safety-critical work. Later work may cover aerodynamics, thermal engineering, injection moulding, electronics and robotics. Mistral's Johannes Brandstetter said the stakes are high and the data is complex. No carmakers or figures were named.",
-        "Mistral says the model is meant to sit next to classic simulation and physical tests, which remain the basis for certification. Open weights are planned for January 2027, so simulation teams will soon be able to test it on their own data."
-      ],
-      "links": [
-        {
-          "label": "Technuter",
-          "url": "https://technuter.com/breaking-news/tcs-selected-as-the-first-systems-integrator-to-bring-mistrals-crash-dynamics-model-to-global-auto-makers.html"
-        },
-        {
-          "label": "Mistral – Crash Dynamics",
-          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
-        }
-      ]
+     "label": "CASRAI",
+     "url": "https://casrai.org/news/microsoft-asks-congress-frontier-ai-safety-law-2027"
     }
-  ],
-  "watch": [
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": true,
+   "date": "7 Dec",
+   "headline": "AMD buys Warsaw's Robotec.ai, maker of simulation and digital-twin tools for robots and self-driving cars",
+   "why": "Sensor simulation, software-in-the-loop and hardware-in-the-loop testing are core to virtual validation of ADAS, and chip makers now want to own that tool chain.",
+   "source": "Unite.AI · 24/7 Wall St.",
+   "body": [
+    "AMD announced on 7 December that it is acquiring Robotec.ai, a Warsaw-based company that builds simulation software for robots and autonomous vehicles. The price and headcount were not disclosed. It is AMD's second physical AI deal in about ten weeks, after it bought the world-model developer World Labs for about 8.2 billion dollars in shares.",
+    "Robotec.ai's tools cover the testing chain engineers know from ADAS work. RoSi orchestrates tests of robots and autonomous systems in software-in-the-loop and hardware-in-the-loop setups, from one sensor up to whole fleets. GPU Sensors is an open-source library for GPU-based lidar and sensor simulation. Slingshot turns site scans and sensor logs into OpenUSD digital twins that load into RoSi, Nvidia Isaac Sim or O3DE. The two companies had already run automotive digital-twin and scenario workloads, including lidar and radar simulation, on AMD GPUs.",
+    "For simulation and validation teams, it means a second big hardware vendor is building its own simulation tool chain to compete with Nvidia. That could mean more choice, but also more pressure to tie scenario and sensor models to one vendor's hardware."
+   ],
+   "links": [
     {
-      "title": "VW board vote on Audi's US plant",
-      "text": "Volkswagen's supervisory board is expected to vote on Thursday, 10 December. The Zwickau–Neckarsulm dispute over the Q4 e-tron may shape the outcome.",
-      "link": {
-        "label": "EVXL",
-        "url": "https://evxl.co/2026/12/08/audi-board-backs-georgia-plant-neckarsulm-ev-promise/"
-      }
+     "label": "Unite.AI",
+     "url": "https://www.unite.ai/amd-acquires-robotec-ai-to-link-robotics-simulation-with-its-hardware/"
     },
     {
-      "title": "US House vote on Chinese-car ban",
-      "text": "The Connected Vehicle Security Act is on the House floor this week under a fast-track process that needs a two-thirds majority. Volvo is protected by an earlier authorisation, but Polestar is not.",
-      "link": {
-        "label": "Electrek",
-        "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
-      }
-    },
-    {
-      "title": "Schaeffler and Audi labour-cost talks",
-      "text": "Both companies are now negotiating cost cuts at German sites under the new wage agreement. The results will set a pattern for other suppliers.",
-      "link": {
-        "label": "finanzen.ch",
-        "url": "https://finanzen.ch/nachrichten/aktien/schaffler-aktie-schwacher-konzern-will-neuen-tarifabschluss-fuer-gehaltskuerzungen-nutzen-1036833410"
-      }
+     "label": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/08/amd-is-betting-on-robots-and-self-driving-cars-with-robotec-ai-its-second-physical-ai-deal/"
     }
-  ],
-  "sources": [
+   ]
+  },
+  {
+   "cat": "bear",
+   "top": true,
+   "date": "8 Dec",
+   "headline": "Schaeffler wants to use the new German metal wage deal to cut hours and pay at underused plants",
+   "why": "Europe's largest bearing and drivetrain supplier says its combustion-engine plants are not fully loaded and the bottom may not have been reached.",
+   "source": "dpa via Automobil Industrie · finanzen.net",
+   "body": [
+    "Schaeffler CEO Klaus Rosenfeld told Süddeutsche Zeitung that the company plans to use the metal and electrical industry wage agreement reached in late November to lower pay. The deal lets companies in a difficult position temporarily depart from collective standards, for example with extra unpaid hours or lower benefits, if they invest in return. Rosenfeld said 40-hour contracts could move to 35 hours, with pay reduced to match. No percentage and no specific plants were named.",
+    "Rosenfeld said Schaeffler has too much automotive capacity, that plants making parts for combustion engines are not fully loaded, and that the low point has probably not been reached. The company announced about a month ago that it will cut 3,460 jobs, 2,660 of them in Germany, and close several sites.",
+    "For the bearing and drivetrain supply chain, this is another sign that combustion-engine volumes are shrinking faster than capacity. Suppliers and test labs that depend on engine and transmission programmes should expect more cost pressure and fewer new projects in that area."
+   ],
+   "links": [
     {
-      "label": "Microsoft – AI safety can't wait (8 Dec)",
-      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+     "label": "Automobil Industrie (dpa)",
+     "url": "https://www.automobil-industrie.vogel.de/schaeffler-arbeitszeit-gehalt-tarifvertrag-a-a817933da2715f0ffb76d31970d9b92e/"
     },
     {
-      "label": "The Next Web – Microsoft asks Congress for power to halt dangerous AI model releases (8 Dec)",
-      "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"
-    },
-    {
-      "label": "Audi – Supervisory Board unanimously backs plans for Audi-owned US plant (7 Dec)",
-      "url": "https://www.audi.com/en/media-releases/audi-ag-supervisory-board-unanimously-backs-plans-for-audi-owned-us-manufacturing-plant-18588"
-    },
-    {
-      "label": "EVXL – Audi wins board vote for Georgia SUV plant by promising Germany an EV (8 Dec)",
-      "url": "https://evxl.co/2026/12/08/audi-board-backs-georgia-plant-neckarsulm-ev-promise/"
-    },
-    {
-      "label": "Reuters via TimesLive – VW labour chief says Audi US plant must be judged on business merits (8 Dec)",
-      "url": "https://www.timeslive.co.za/motoring/2026-12-08-vw-labour-chief-says-audi-us-plant-must-be-judged-on-business-merits/"
-    },
-    {
-      "label": "Reuters via Investing.com – Volkswagen board split over using Chinese software in Europe (8 Dec)",
-      "url": "https://investing.com/news/stock-market-news/exclusivevolkswagen-board-split-over-using-chinese-software-in-europe-sources-say-5073554"
-    },
-    {
-      "label": "finanzen.ch (AWP) – Schaeffler will use new wage deal for pay cuts (8 Dec)",
-      "url": "https://finanzen.ch/nachrichten/aktien/schaffler-aktie-schwacher-konzern-will-neuen-tarifabschluss-fuer-gehaltskuerzungen-nutzen-1036833410"
-    },
-    {
-      "label": "Google – Create and edit images in Search with Nano Banana 3 (8 Dec)",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-    },
-    {
-      "label": "Engadget – Google's Nano Banana 3 can generate transparent images (8 Dec)",
-      "url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/"
-    },
-    {
-      "label": "Senator Slotkin – AI plan fact sheet (7 Dec)",
-      "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf"
-    },
-    {
-      "label": "The Next Web – Meta's Muse AI agent launches across the EU (7 Dec)",
-      "url": "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch"
-    },
-    {
-      "label": "9to5Mac – Meta's Muse AI agent expands to the EU (7 Dec)",
-      "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/"
-    },
-    {
-      "label": "Interoperable Context – Joint letter (7 Dec)",
-      "url": "https://interoperable-context.org/letter"
-    },
-    {
-      "label": "Analytics India Magazine – OpenAI, Microsoft, NVIDIA back initiative to make AI agents work together (8 Dec)",
-      "url": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together"
-    },
-    {
-      "label": "Anthropic – How Anthropic's engineers turn ideas into AI agents (Dec)",
-      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
-    },
-    {
-      "label": "The Decoder – Anthropic tells companies to check whether simple code will do (8 Dec)",
-      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
-    },
-    {
-      "label": "Cursor – Changelog: multiplayer Cloud Agents (7 Dec)",
-      "url": "https://cursor.com/changelog/multiplayer-slack"
-    },
-    {
-      "label": "Technuter – TCS selected as first systems integrator for Mistral's Crash Dynamics model (8 Dec)",
-      "url": "https://technuter.com/breaking-news/tcs-selected-as-the-first-systems-integrator-to-bring-mistrals-crash-dynamics-model-to-global-auto-makers.html"
-    },
-    {
-      "label": "Mistral – Mistral Crash Dynamics (3 Dec)",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/"
-    },
-    {
-      "label": "Electrek – House votes this week on 15-year ban on Chinese cars (7 Dec)",
-      "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+     "label": "finanzen.net (dpa-AFX)",
+     "url": "https://www.finanzen.net/nachricht/aktien/schaeffler-will-gehaelter-kuerzen-und-arbeitszeit-reduzieren-16108311"
     }
-  ],
-  "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "7–8 Dec",
+   "headline": "Audi's board backs a 4 billion dollar US plant and promises Neckarsulm an EV, if costs come down",
+   "why": "How Volkswagen splits production between the US and Germany under tariff pressure will shape work for European suppliers and engineering partners.",
+   "source": "EVXL · Investing.com (Reuters)",
+   "body": [
+    "Audi's supervisory board on 7 December unanimously backed plans for the brand's first US factory, in Georgia. The plant would cost about 4 billion dollars, create about 4,500 jobs and build Audi's largest SUVs; a US official has named the Q7, Q8 and Q9. Start of production and the exact site will only be disclosed after Volkswagen Group's supervisory board approves the plan, which is expected on Thursday, 10 December.",
+    "To win employee support, Audi promised the Neckarsulm plant a high-volume electric model, on condition that the site reaches competitive costs through deep structural and labour-cost cuts. IG Metall says the car is the Q4 e-tron, which is now built in Zwickau. VW works council chief Daniela Cavallo says job fears alone cannot justify blocking the US plant, but calls the Neckarsulm promise a breach of an earlier commitment to Zwickau and wants an independent legal review.",
+    "For suppliers, the decision means more Audi volume moving to North American sourcing, while German plants compete for models on cost."
+   ],
+   "links": [
+    {
+     "label": "EVXL",
+     "url": "https://evxl.co/2026/12/08/audi-board-backs-georgia-plant-neckarsulm-ev-promise/"
+    },
+    {
+     "label": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/audi-board-unanimously-backs-4-billion-georgia-plant-to-offset-us-tariffs-5071453"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "7 Dec",
+   "headline": "Cohere updates its open speech-recognition model and adds a 450-million-parameter version for devices",
+   "why": "Small, open transcription models that run locally make voice input and meeting notes possible without sending audio to the cloud.",
+   "source": "TechCrunch",
+   "body": [
+    "Cohere has released Transcribe 2, an update to its open-source speech-recognition model, together with a smaller Nano version. The main model still has 2 billion parameters, and Cohere says its word error rate is lower than before. The Nano model has 450 million parameters and is small enough to run on consumer devices.",
+    "New features include word-level timestamps, automatic language detection, and a choice between a verbatim transcript and a cleaned-up version meant for dictation apps. Cohere says training covered background noise, distant microphones and echo. It claims the model is the highest-ranked open model on Hugging Face's OpenASR leaderboard and beats ElevenLabs Scribe v3; these are vendor claims.",
+    "For product teams, an open model that can run on a laptop or phone makes it easier to add voice features where privacy rules or cost make cloud transcription hard, for example in workshop, test-lab or field-service tools."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    }
+   ]
+  },
+  {
+   "cat": "ux",
+   "top": false,
+   "date": "8 Dec",
+   "headline": "Google's Nano Banana 3 brings step-by-step image editing and transparent backgrounds to Search and Gemini",
+   "why": "Transparent output and step-wise edits turn AI images into assets designers can drop into layouts, not just finished pictures.",
+   "source": "Google · The Verge",
+   "body": [
+    "Google released Nano Banana 3, the next version of its image generation and editing model, on 8 December. In Google Search, people can now create and edit images step by step and produce images with transparent backgrounds. In the Gemini app, users can define custom styles to keep a consistent look across images.",
+    "Transparent backgrounds matter more than they sound. Until now, most AI image tools produced flat pictures that had to be cut out by hand before use in a layout, slide or interface. Step-by-step editing also lets people refine one part of an image without regenerating the whole thing.",
+    "For designers and product teams, image models are moving from one-off picture generators towards tools that produce editable assets. Expect pressure on design tools to match, and more AI-generated assets arriving in design files from people outside the design team."
+   ],
+   "links": [
+    {
+     "label": "Google",
+     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    },
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "7 Dec",
+   "headline": "Meta launches its Muse personal AI agent across the EU, free for adults",
+   "why": "When a free agent books trips and handles email for millions of Europeans, consumer products must also work when an agent, not a person, is the user.",
+   "source": "Reuters via StreetInsider",
+   "body": [
+    "Meta has made Muse, its personal AI agent, available in the European Union. Adults can use it on iOS, Android and the web. Basic access is free, with optional paid subscriptions. Meta presents it as an agent that carries out tasks such as booking travel and handling email, rather than only answering questions.",
+    "The EU launch is notable because many US AI features have reached Europe late or in cut-down form because of the Digital Markets Act, the GDPR and the AI Act. Meta's move puts a free, task-doing agent in front of a very large European audience.",
+    "For product managers, the practical question is how their own service behaves when an agent arrives instead of a person: whether booking and checkout flows can be completed by software, how consent and payment confirmation work, and how to keep the customer relationship when an intermediary does the clicking."
+   ],
+   "links": [
+    {
+     "label": "StreetInsider (Reuters)",
+     "url": "https://new.streetinsider.com/Reuters/Meta%2Blaunches%2BMuse%2BAI%2Bagent%2Bin%2BEU/27443266.html"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "7 Dec",
+   "headline": "OpenAI, Microsoft, Nvidia and Notion pledge shared standards so AI agents can reuse the same context",
+   "why": "If instructions, skills and documents can move between agents, companies are less locked into one vendor's agent platform.",
+   "source": "Interoperable Context",
+   "body": [
+    "OpenAI, Microsoft, Nvidia and Notion have signed a public letter committing to shared standards for the context that AI agents use, such as instructions and reusable skills. The aim is that the same setup could work across different agents and products. The signers say people's conversation histories would stay private and are not part of what gets shared.",
+    "This is a commitment, not a finished specification. No technical format or timeline has been published yet.",
+    "For teams building with AI, today much of the effort goes into writing instructions, tool definitions and company knowledge for one specific agent platform. A common format would make that work portable, and make it easier to switch vendors or run several agents side by side. It is worth watching which other vendors sign up and whether a draft standard follows."
+   ],
+   "links": [
+    {
+     "label": "Interoperable Context letter",
+     "url": "https://interoperable-context.org/letter"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "8 Dec",
+   "headline": "Anthropic's advice to companies: check whether plain code will do before building an AI agent",
+   "why": "It is a practical checklist for product teams deciding whether an agent is worth building at all.",
+   "source": "The Decoder",
+   "body": [
+    "Anthropic has published guidance on how its own engineers turn ideas into AI agents. The first step it recommends is to check whether ordinary code, without an AI model, would solve the problem. Agents make sense where tasks are open-ended and steps cannot be scripted in advance.",
+    "The guide also says that most of the effort in getting an agent into production goes into access, security reviews and approvals, not into the model itself. Teams should plan for that slower path from the start.",
+    "For product managers and engineering leads, the message matches what many teams have learned the hard way: an agent prototype can be built in days, but connecting it to real systems with the right permissions takes far longer. Scoping that work early makes estimates more honest."
+   ],
+   "links": [
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "7 Dec",
+   "headline": "The New York Times sues SpaceX's AI unit, claiming Grok was trained on its articles",
+   "why": "Each new training-data lawsuit raises the legal risk for companies that build on models with unclear data sources.",
+   "source": "The Verge",
+   "body": [
+    "The New York Times has sued the AI unit of SpaceX, which now owns xAI and the Grok chatbot, in federal court in San Francisco. The newspaper claims Grok was trained on its articles without permission and that this infringes its copyright.",
+    "The Times already has a long-running case against OpenAI and Microsoft over the same question. Publishers in that case are separately challenging the two companies' fair-use defence.",
+    "For companies choosing which AI models to build on, the question of where training data came from is becoming part of supplier risk. Large customers increasingly ask vendors about data sources and legal indemnities, and these cases will shape what answers are acceptable."
+   ],
+   "links": [
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "8 Dec",
+   "headline": "Volvo's electric trucks pass 500,000 kilometres in South African customer service",
+   "why": "Real fleet mileage from hot, long-haul conditions is useful evidence for durability and duty-cycle assumptions in heavy EV development.",
+   "source": "Wisevoter (Business Day, Volvo Trucks)",
+   "body": [
+    "Volvo Trucks South Africa says 16 customer-owned battery-electric trucks have together covered 500,000 kilometres in commercial service since they entered operation in 2023. They are used in city delivery, regional distribution and heavier tractor work.",
+    "Volvo estimates the fleet has avoided about 201,700 litres of diesel and about 541 tonnes of tailpipe CO2, based on a conservative fuel use of 2.5 kilometres per litre. These are company estimates. The first demonstration units of Volvo's new generation of electric trucks are now arriving in the country.",
+    "For drivetrain and validation engineers, data from mixed duty cycles in a warm climate with long distances adds to the evidence base for e-axle, bearing and battery durability outside Europe's test routes."
+   ],
+   "links": [
+    {
+     "label": "Wisevoter",
+     "url": "https://wisevoter.com/world/za/2026/12/08/volvo-electric-trucks-500000-km-south-africa"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "8 Dec",
+   "headline": "Ford's BlueCruise has logged 1.6 billion hands-free kilometres, and trailer towing is coming",
+   "why": "Fleet mileage at this scale is the kind of field evidence regulators and engineers use to judge hands-off driving systems.",
+   "source": "Latest EV News",
+   "body": [
+    "Ford says drivers have covered 1.6 billion kilometres with its BlueCruise hands-free driving system over five years. Ford also plans to add support for driving hands-free while towing a trailer, starting with the 2027 F-150.",
+    "BlueCruise is a Level 2 system: the car steers, brakes and accelerates on approved roads, but the driver must keep watching the road, checked by a driver-monitoring camera. Towing support adds new load cases for the system, such as longer braking distances and trailer sway.",
+    "For ADAS and validation teams in Europe, where hands-off systems are now arriving under the UN DCAS rule, Ford's numbers show how much field data a large fleet can produce. They also show how each new use case, like towing, needs its own validation."
+   ],
+   "links": [
+    {
+     "label": "Latest EV News",
+     "url": "https://www.latestevnews.com/articles/ford-bluecruise-16-billion-kilometers-without-hands-on-the-wheel"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "VW board vote on Audi's US plant",
+   "text": "Volkswagen's supervisory board is expected to vote on Thursday, 10 December. The Zwickau–Neckarsulm dispute over the Q4 e-tron may shape the outcome.",
+   "link": {
+    "label": "EVXL",
+    "url": "https://evxl.co/2026/12/08/audi-board-backs-georgia-plant-neckarsulm-ev-promise/"
+   }
+  },
+  {
+   "title": "EU car CO2 compromise",
+   "text": "EU climate ministers meet on 11 December to seek a preliminary deal that keeps the 90% cut for 2035 but drops the offset requirement. Sweden, Denmark and others oppose weakening.",
+   "link": {
+    "label": "Euronews",
+    "url": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push"
+   }
+  },
+  {
+   "title": "Anthropic and the Nasdaq-100",
+   "text": "Nasdaq is expected to confirm index changes after the close on 11 December, with Anthropic due to join on 21 December.",
+   "link": {
+    "label": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "StockAnalysis – Microsoft asks Congress for AI safety law (8 Dec)",
+   "url": "https://stockanalysis.com/news/microsoft-asks-congress-ai-safety-law/"
+  },
+  {
+   "label": "CASRAI – Microsoft asks Congress for a 2027 AI release-halt law (8 Dec)",
+   "url": "https://casrai.org/news/microsoft-asks-congress-frontier-ai-safety-law-2027"
+  },
+  {
+   "label": "Unite.AI – AMD acquires Robotec.ai (7 Dec)",
+   "url": "https://www.unite.ai/amd-acquires-robotec-ai-to-link-robotics-simulation-with-its-hardware/"
+  },
+  {
+   "label": "24/7 Wall St. – AMD bets on robots and self-driving cars with Robotec.ai (8 Dec)",
+   "url": "https://247wallst.com/investing/2026/12/08/amd-is-betting-on-robots-and-self-driving-cars-with-robotec-ai-its-second-physical-ai-deal/"
+  },
+  {
+   "label": "Automobil Industrie – Schaeffler plant Gehaltskürzungen und weniger Arbeitszeit (8 Dec)",
+   "url": "https://www.automobil-industrie.vogel.de/schaeffler-arbeitszeit-gehalt-tarifvertrag-a-a817933da2715f0ffb76d31970d9b92e/"
+  },
+  {
+   "label": "finanzen.net – Schaeffler will Gehälter kürzen und Arbeitszeit reduzieren (8 Dec)",
+   "url": "https://www.finanzen.net/nachricht/aktien/schaeffler-will-gehaelter-kuerzen-und-arbeitszeit-reduzieren-16108311"
+  },
+  {
+   "label": "EVXL – Audi wins board vote for Georgia SUV plant (8 Dec)",
+   "url": "https://evxl.co/2026/12/08/audi-board-backs-georgia-plant-neckarsulm-ev-promise/"
+  },
+  {
+   "label": "Investing.com – Audi board unanimously backs 4 billion dollar Georgia plant (7 Dec)",
+   "url": "https://www.investing.com/news/stock-market-news/audi-board-unanimously-backs-4-billion-georgia-plant-to-offset-us-tariffs-5071453"
+  },
+  {
+   "label": "TechCrunch – Cohere updates its open-source transcription model (7 Dec)",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+  },
+  {
+   "label": "Google – Nano Banana 3 in Search (8 Dec)",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  },
+  {
+   "label": "The Verge – Google Gemini Nano Banana 3 (8 Dec)",
+   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+  },
+  {
+   "label": "Reuters via StreetInsider – Meta launches Muse AI agent in EU (7 Dec)",
+   "url": "https://new.streetinsider.com/Reuters/Meta%2Blaunches%2BMuse%2BAI%2Bagent%2Bin%2BEU/27443266.html"
+  },
+  {
+   "label": "Interoperable Context – Open letter (7 Dec)",
+   "url": "https://interoperable-context.org/letter"
+  },
+  {
+   "label": "The Decoder – Anthropic: check whether simple code will do (8 Dec)",
+   "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
+  },
+  {
+   "label": "The Verge – NYT sues SpaceX over Grok (7 Dec)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+  },
+  {
+   "label": "Wisevoter – Volvo electric trucks pass 500,000 km in South Africa (8 Dec)",
+   "url": "https://wisevoter.com/world/za/2026/12/08/volvo-electric-trucks-500000-km-south-africa"
+  },
+  {
+   "label": "Latest EV News – Ford BlueCruise 1.6 billion kilometres (8 Dec)",
+   "url": "https://www.latestevnews.com/articles/ford-bluecruise-16-billion-kilometers-without-hands-on-the-wheel"
+  },
+  {
+   "label": "Euronews – EU moves to water down car emissions rules (7 Dec)",
+   "url": "https://www.euronews.com/2026/12/07/eu-moves-to-water-down-car-emissions-rules-after-franco-german-push"
+  },
+  {
+   "label": "StockAnalysis – Anthropic on track to join the Nasdaq 100 on 21 December (17 Nov)",
+   "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/"
+  }
+ ],
+ "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
 }
