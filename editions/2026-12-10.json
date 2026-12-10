@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-10",
+ "weekday": "Thursday",
+ "covers": "Tue 8 – Wed 9 Dec",
+ "glance": "EU governments again failed to agree on softer car CO2 targets and 'Made in Europe' rules, leaving 2035 planning open until at least 16 December. Google put its Gemini agent and new 'minis' into Workspace, while Nvidia's late filing confirmed federal probes and Nscale paused Anthropic's West Virginia data centre for lack of financing. Japan's regulator opened an in-depth review of the NSK–NTN bearing merger.",
+ "brief": "Good morning. Here is Vertical News for Thursday, the tenth of December. EU governments again failed to agree on softer car CO2 targets and on which countries count as Made in Europe. Ireland's compromise keeps a ninety percent cut for 2035, and ambassadors will try again on the sixteenth. Google is rolling out its Gemini agent across Workspace, together with minis: small agents that can have their own work email, calendar and Drive. Nvidia filed its late quarterly report and confirmed investigations by the SEC, the Justice Department and the Commerce Department, and warned that export-control fines could be material. In other AI news, Nscale paused building Anthropic's West Virginia data centre while it looks for financing, and dropped its Anyscale deal. The UK competition authority opened a case against Meta for blocking rival AI agents on WhatsApp. Adobe expects flat creative revenue next year, while its AI products grow fast. Hercules raised forty-one million dollars to replace business software with AI-built apps. And Claude helped a PhD student find a dwarf planet candidate in public telescope data. In engineering, Niantic Spatial's Vega turns short videos into searchable 3D site maps, and Rapidus showed a digital-twin platform for chip production. On the road, Rivian launched hands-free point-to-point driving and showed a robotaxi for Uber. Finally, Japan's competition regulator opened an in-depth review of the NSK and NTN bearing merger.",
+ "stories": [
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "9 Dec",
+   "headline": "EU governments fail again to agree on softer car CO2 targets and 'Made in Europe' rules",
+   "why": "OEMs and suppliers still do not know the 2035 target they must engineer for, or whether parts from Japan, Korea and the UK will count as European.",
+   "source": "Reuters (via WHTC) · Agence Europe · MLex",
+   "body": [
+    "EU ambassadors met on Wednesday 9 December but could not agree on two linked files: a softer CO2 target for new cars and vans, and the local-content rules in the planned Industrial Accelerator Act. Ireland, which holds the EU presidency, will try again at a meeting on 16 December.",
+    "Ireland's compromise would set a 90% CO2 cut for 2035 with no extra offsetting measures, and would count cars built in the UK, Norway, Iceland, Liechtenstein and Switzerland, plus components from Japan and South Korea, as 'Made in Europe'. France objects to widening the definition beyond Europe. Italy and Poland want more room for cars that run only on qualifying renewable fuels. The European Parliament agreed its own position on 8 December: an 87.5% cut, plus a 7.5-point credit for using EU-made low-carbon steel, for 95% in total.",
+    "For engineering teams, the two questions now travel together. The 2035 number decides how much combustion and hybrid work survives, and the origin rules decide which suppliers qualify for public incentives. Sourcing plans for 2028–2030 platforms may hinge on the 16 December meeting."
+   ],
+   "links": [
+    {
+     "label": "Reuters via WHTC",
+     "url": "https://whtc.com/2026/12/09/eu-members-fail-to-agree-on-car-co2-targets-made-in-europe-rules/"
+    },
+    {
+     "label": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/14000/9/industrial-accelerator-act-eu27-to-try-again-on-16-december-to-agree-on-negotiating-mandate"
+    },
+    {
+     "label": "MLex",
+     "url": "https://www.mlex.com/mlex/trade/articles/2564816"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": true,
+   "date": "9 Dec",
+   "headline": "Google puts its Gemini agent into Workspace and adds 'minis', AI agents with their own work email",
+   "why": "Agents that hold their own accounts, calendars and Drive storage turn 'AI coworker' from a slogan into an admin and UX problem every product team will meet.",
+   "source": "Google Workspace blog · The Verge · 9to5Google",
+   "body": [
+    "Google has started rolling out its Gemini agent inside Gmail, Docs, Sheets, Slides and other Workspace apps, and as a standalone web and mobile app. Users give it a goal rather than step-by-step instructions: for example, turn a month of supplier emails into a budget tracker in Sheets. It can run scheduled jobs in the cloud with the laptop closed, save team processes as reusable skills, and connect to Jira, Microsoft 365, Salesforce, ServiceNow and Slack through MCP.",
+    "The new 'minis' are narrow agents for one role or project. Personal minis act under the user's identity with only the files they are given. Team minis get their own Workspace account, an email address on an agents subdomain, Drive storage, a calendar and a cloud computer, and start with no access to private data. Team minis are in preview first. New Business Standard and Business Plus customers get the agent now, while existing Business and Enterprise customers follow over the coming weeks. Education and Enterprise Starter are excluded. Google did not publish a price.",
+    "Admins get a separate console with human-approval rules and sensitive-data detection. For designers, the confirmation step before an agent sends an email or invite is a pattern worth studying."
+   ],
+   "links": [
+    {
+     "label": "Google Workspace blog",
+     "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    },
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    },
+    {
+     "label": "9to5Google",
+     "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "9 Dec",
+   "headline": "Nvidia files its late quarterly report and reveals SEC, Justice Department and Commerce investigations",
+   "why": "The main supplier of AI computing now warns that probes, export-control checks and customer audits could cut or delay sales.",
+   "source": "CNBC · TechCrunch · Wired",
+   "body": [
+    "Nvidia filed its delayed 10-Q on 9 December, using a five-day extension after missing the normal deadline. It was the company's first late quarterly filing since 2006. The report confirms investigations by the SEC, the Justice Department, the Commerce Department and several US states. They cover ties to some customers, export-control compliance, chief executive Jensen Huang's relationships and actions, and board decisions. A firm called Megaspeed is named.",
+    "Nvidia says the material weaknesses in its internal controls did not cause a misstatement of past results, but investors can no longer rely on the auditor's opinion in the annual report. It is reviewing deliveries of its most powerful chips to Taiwan, says it would self-report any export violations, and calls possible fines material. It cannot yet estimate the losses. Extra customer checks could lead to suspended or cancelled sales. A separate filing cuts Huang's salary to one dollar through fiscal 2028. The filing also shows a 12.7 billion dollar unrealised gain on Nvidia's Anthropic stake.",
+    "For teams that rely on GPU capacity, the risk is supply delays rather than a sudden shortage. The shares rose about 1% after hours."
+   ],
+   "links": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+    },
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    },
+    {
+     "label": "Wired",
+     "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "9 Dec",
+   "headline": "Nscale pauses work on Anthropic's West Virginia data centre and drops its Anyscale purchase",
+   "why": "Europe's best-funded AI cloud start-up is short of financing, a sign that the data-centre boom is meeting harder money.",
+   "source": "Bloomberg · Investing Live · The Energy Mag",
+   "body": [
+    "London-based Nscale is preparing to pause construction of its Monarch Compute Campus in West Virginia while it looks for project financing. The site is meant to serve Anthropic under a six-year contract worth about 45 billion dollars. Nscale expects to restart in the first quarter of 2027. According to the Financial Times, it has until February to arrange money for construction and GPUs, and Anthropic can end the contract if capacity is not delivered on time.",
+    "On the same day Nscale and Anyscale ended their 1.65 billion dollar all-stock merger, agreed in July. The two will instead offer a joint inference service through OpenRouter, using Anyscale's software on Nscale's hardware. Nscale has already pushed its stock market listing into 2027.",
+    "For European buyers of AI capacity, the lesson is to check the financing behind a provider, not just its prices. Anthropic has not commented on any effect on its own capacity."
+   ],
+   "links": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+    },
+    {
+     "label": "Investing Live",
+     "url": "https://investinglive.com/stock-market-update/nscale-pauses-monarch-build-drops-1-65bn-anyscale-deal-as-ai-cash-crunch-bites/"
+    },
+    {
+     "label": "The Energy Mag",
+     "url": "https://www.theenergymag.com/news/market-news/nscale-pause-monarch-drop-anyscale-acquisition"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "9 Dec",
+   "headline": "UK competition watchdog opens a case against Meta for shutting rival AI agents out of WhatsApp",
+   "why": "How assistants reach users through messaging apps is now a competition question in both the UK and the EU.",
+   "source": "CMA (GOV.UK) · Euronews",
+   "body": [
+    "The UK Competition and Markets Authority opened a formal investigation into Meta on 9 December under the Competition Act. It suspects Meta abused a dominant position by giving its own Muse agent prominent access for millions of WhatsApp users after the UK launch on 23 November, while cutting off or banning some competing AI agents.",
+    "The CMA says it is minded to impose interim measures. These would force Meta to restore the earlier terms and let other agents run on WhatsApp while the case continues. Meta can respond first, and the CMA stresses that it has not decided whether the law was broken. The European Commission is looking at similar concerns and has already imposed its own interim measures.",
+    "For product teams building assistants, distribution through messaging platforms is a real channel but depends on the platform owner. Regulators on both sides of the Channel now appear willing to keep it open."
+   ],
+   "links": [
+    {
+     "label": "CMA (GOV.UK)",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+    },
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
+    }
+   ]
+  },
+  {
+   "cat": "ux",
+   "top": false,
+   "date": "9 Dec",
+   "headline": "Adobe forecasts flat creative revenue for 2027 as AI tools compete for designers' budgets",
+   "why": "The biggest maker of design software expects no growth in its core creative subscriptions, while its AI-first products grow fast.",
+   "source": "StockAnalysis · Constellation Research",
+   "body": [
+    "Adobe reported fourth-quarter revenue of 6.87 billion dollars on 9 December, up 11% and slightly above estimates. But its outlook for fiscal 2027 was 27.9 to 28.1 billion dollars, about one billion below what analysts expected. Annual recurring revenue grew 9.5% in 2026, short of the 10.2% target, and Adobe expects Creativity subscription revenue to be roughly flat next year. The shares fell about 6% after hours and are down more than 40% this year.",
+    "Revenue from AI-first products tripled to more than 450 million dollars in 2026, and Adobe expects over 850 million in 2027. New chief executive Anil Chakravarthy, in the job since 1 December, said customers now want proof of value before they buy, and that competition for their spending has grown.",
+    "For design teams, this suggests price and packaging pressure on creative tools as AI image and layout tools mature. Expect more credit-based AI pricing and bundling as Adobe tries to defend its seats."
+   ],
+   "links": [
+    {
+     "label": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
+    },
+    {
+     "label": "Constellation Research",
+     "url": "https://www.constellationr.com/insights/news/adobe-delivers-strong-q4-ai-worries-persist"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "9 Dec",
+   "headline": "Hercules raises 41 million dollars to let companies replace CRM and ERP software with AI-built apps",
+   "why": "Vibe coding is moving from prototypes into core business systems in manufacturing, logistics and construction.",
+   "source": "TechCrunch",
+   "body": [
+    "Hercules, founded in 2025 by Brendan Falk, who sold the developer tool Fig to Amazon, has raised a 41 million dollar Series A led by General Catalyst with Andreessen Horowitz. The platform builds custom business applications from prompts and hosts them with built-in login, payments, email, file storage and security checks. Customers can export the code.",
+    "It targets manufacturing, construction, logistics and wholesale. Company examples include a UK and Ireland equipment dealer that moved its CRM off Salesforce, and a freight firm that built an ERP system in two months instead of the eight months and 230,000 dollars an agency had quoted. Hercules says its revenue run rate grew from about one million dollars in January to tens of millions in November. These figures are the company's own.",
+    "For product strategists at software vendors, this is a direct threat to seat-based business software. For engineering firms, it is an option for in-house tools, though long-term maintenance and audit remain open questions."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "9 Dec",
+   "headline": "Rivian launches point-to-point hands-free driving and shows a robotaxi for Uber",
+   "why": "A second Western carmaker now offers city-street, hands-off assistance using cameras plus radar, and plans to put Claude in the car.",
+   "source": "CNBC · The Verge",
+   "body": [
+    "At its Autonomy and AI Day on 9 December, Rivian launched a hands-free system that steers, accelerates and handles traffic lights and junctions on the way to a destination, with the driver still supervising. Select owners get it next week, and it reaches the R2 and second-generation R1 by mid-2027. It is part of the Autonomy+ package at 2,500 dollars once or 49.99 dollars a month. Unlike Tesla's camera-only system, it uses cameras and radar, and runs on Rivian's own chips, now in mass production.",
+    "Rivian also showed the D2, a driverless ride-hailing SUV based on the R2, for Uber's network from 2028. It is the second milestone in Uber's investment deal of up to 1.25 billion dollars. Anthropic's Claude will power Rivian's voice assistant next year.",
+    "For ADAS engineers, this is another example of a supplier-light, in-house stack covering chips, software and fleet learning. Investors were not impressed: the shares fell 8.7%."
+   ],
+   "links": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+    },
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+    }
+   ]
+  },
+  {
+   "cat": "bear",
+   "top": false,
+   "date": "9 Dec",
+   "headline": "Japan's competition regulator opens an in-depth review of the NSK–NTN bearing merger",
+   "why": "The deal that would create one of the world's largest bearing groups now faces a longer antitrust test.",
+   "source": "MLex · MarkLines · JFTC",
+   "body": [
+    "The Japan Fair Trade Commission said on 9 December that it has moved the planned combination of NSK and NTN into a secondary, in-depth review and asked the companies for more information and documents. It is also asking third parties for comments on competition. MLex gives 15 January 2027 as the comment deadline. Reports differ, so check the Japanese notice for the exact date.",
+    "The two companies announced plans in May 2026 to merge under a joint holding company, and signed a definitive agreement in November. They target 50 to 60 billion yen of operating profit synergies and plan to complete the deal in 2027. A second-phase review lets the regulator look more closely at market definition, concentration and supply relationships.",
+    "Car and industrial buyers in Europe should watch for remedies, such as product-line sales, in segments where both firms are strong. Other regulators, including Brussels, may follow the Japanese lead."
+   ],
+   "links": [
+    {
+     "label": "MLex",
+     "url": "https://www.mlex.com/mlex/mergers-acquisitions/articles/2564633"
+    },
+    {
+     "label": "MarkLines",
+     "url": "https://www.marklines.com/en/news/355635"
+    },
+    {
+     "label": "JFTC",
+     "url": "https://www.jftc.go.jp/en/"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "8 Dec",
+   "headline": "Niantic Spatial's Vega turns phone and drone video into searchable 3D maps of factories and sites",
+   "why": "Fast, updatable site models lower the cost of digital twins for plants and of training robots in simulation.",
+   "source": "MIT Technology Review",
+   "body": [
+    "Niantic Spatial, spun out of the company behind Pokémon Go, has launched Vega, an AI model that builds 3D 'neural maps' of real places from photos, drone footage and sensor data. It rebuilds a scene from a minute of 360-degree video about 25 times faster than its previous system, so a factory walk-through filmed with an ordinary 360-degree camera can become a model in minutes.",
+    "Once a map exists, Vega can place a new photo within about 17 cm on average, even years later or in different weather. Users can search scans in plain language, for example for a pressure valve that nobody labelled. Repeat scans show what changed. In a pilot with Flexion, a robot navigation model trained on Niantic data succeeded 98% of the time, against 94% for one trained on synthetic data.",
+    "Vega is available to early-access customers through an API, with wider rollout in January. For plant and test-facility teams, it offers a cheap way to keep layout twins current."
+   ],
+   "links": [
+    {
+     "label": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "8 Dec",
+   "headline": "Rapidus unveils DREAM, a digital-twin platform for testing chip production before it happens",
+   "why": "A 'twin-first' approach to running a factory is the same virtual validation idea automotive plants are chasing.",
+   "source": "Rapidus (PR Newswire) · TrendForce",
+   "body": [
+    "Japanese chipmaker Rapidus presented DREAM at SEMICON Japan on 8 December. It combines manufacturing simulation with a digital-twin framework of advanced logic chip production. AI and twin models are updated continuously with data from the factory floor, in a learning loop now being built at its IIM-1 plant in Chitose, Hokkaido.",
+    "The aim is to optimise customer chip designs and manufacturing settings together, and to check fab operations virtually before changing anything on the line, which shortens development cycles. Rapidus calls this a step towards an 'autonomous foundry'. TrendForce reports that Rapidus is using Nvidia AI tools to recreate the fab virtually. Rapidus itself gave no performance figures.",
+    "For automotive engineers, the pattern is familiar: simulation models updated with live process data, used to approve changes before they reach production. It is also relevant to supply security, because Rapidus is Japan's bid to make leading-edge chips outside Taiwan."
+   ],
+   "links": [
+    {
+     "label": "PR Newswire",
+     "url": "https://prnewswire.com/news-releases/rapidus-unveils-digital-twin-integration-platform-302961028.html"
+    },
+    {
+     "label": "TrendForce",
+     "url": "https://trendforce.com/news/2026/12/09/news-rapidus-teams-up-with-nvidia-to-accelerate-chip-production-eyes-autonomous-fabs-with-digital-twins"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "8 Dec",
+   "headline": "Claude helps a PhD student find a dwarf planet candidate in public telescope data",
+   "why": "It is a concrete example of an AI model writing and running a full scientific search pipeline, checked by an independent team.",
+   "source": "Anthropic",
+   "body": [
+    "Anthropic has published an account by Nolan Koblischke, an astrophysics PhD student at the University of Toronto, of how Claude found a likely dwarf planet beyond Neptune. Claude wrote its own 'shift-and-stack' software, which lines up images along possible orbits and adds them together, and tested up to 25,000 paths per patch of sky. It found the candidate in under five hours, in a crowded and little-searched part of the Milky Way.",
+    "The object is estimated at 700–900 km across, about a third of Pluto's diameter. An MIT team found the same object independently in TESS data, and combining both datasets made the orbit about four times more precise. It is a candidate, not a confirmed dwarf planet, and not the hypothetical Planet Nine that Claude had been asked to look for. The account comes from Anthropic itself.",
+    "For engineering and research teams, the takeaway is the method: let the model build and test the pipeline on fake data first, then confirm results against independent sources."
+   ],
+   "links": [
+    {
+     "label": "Anthropic",
+     "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "EU car CO2 and 'Made in Europe' vote",
+   "text": "EU ambassadors try again on 16 December. The outcome sets the Council's position for talks with Parliament, which wants 87.5% plus a green-steel credit.",
+   "link": {
+    "label": "Agence Europe",
+    "url": "https://agenceurope.eu/en/bulletin/article/14000/9/industrial-accelerator-act-eu27-to-try-again-on-16-december-to-agree-on-negotiating-mandate"
+   }
+  },
+  {
+   "title": "VW board vote on Audi's US plant",
+   "text": "Volkswagen's supervisory board was due to decide on Audi's 4 billion dollar Georgia plant on 10 December. Labour representatives hold half the seats.",
+   "link": {
+    "label": "TT News",
+    "url": "https://www.ttnews.com/articles/vw-board-meet-audi-plant"
+   }
+  },
+  {
+   "title": "Nscale's February financing deadline",
+   "text": "Nscale must secure money for construction and GPUs by February, or Anthropic could end the Monarch contract.",
+   "link": {
+    "label": "Investing Live",
+    "url": "https://investinglive.com/stock-market-update/nscale-pauses-monarch-build-drops-1-65bn-anyscale-deal-as-ai-cash-crunch-bites/"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "Reuters via WHTC – EU governments fail again to agree on softer car CO2 targets and 'Made in Europe' rules (9 Dec)",
+   "url": "https://whtc.com/2026/12/09/eu-members-fail-to-agree-on-car-co2-targets-made-in-europe-rules/"
+  },
+  {
+   "label": "Agence Europe – EU governments fail again to agree on softer car CO2 targets and 'Made in Europe' rules (9 Dec)",
+   "url": "https://agenceurope.eu/en/bulletin/article/14000/9/industrial-accelerator-act-eu27-to-try-again-on-16-december-to-agree-on-negotiating-mandate"
+  },
+  {
+   "label": "MLex – EU governments fail again to agree on softer car CO2 targets and 'Made in Europe' rules (9 Dec)",
+   "url": "https://www.mlex.com/mlex/trade/articles/2564816"
+  },
+  {
+   "label": "Google Workspace blog – Google puts its Gemini agent into Workspace and adds 'minis', AI agents with their own work email (9 Dec)",
+   "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+  },
+  {
+   "label": "The Verge – Google puts its Gemini agent into Workspace and adds 'minis', AI agents with their own work email (9 Dec)",
+   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+  },
+  {
+   "label": "9to5Google – Google puts its Gemini agent into Workspace and adds 'minis', AI agents with their own work email (9 Dec)",
+   "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+  },
+  {
+   "label": "CNBC – Nvidia files its late quarterly report and reveals SEC, Justice Department and Commerce investigations (9 Dec)",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "label": "TechCrunch – Nvidia files its late quarterly report and reveals SEC, Justice Department and Commerce investigations (9 Dec)",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+  },
+  {
+   "label": "Wired – Nvidia files its late quarterly report and reveals SEC, Justice Department and Commerce investigations (9 Dec)",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+  },
+  {
+   "label": "Bloomberg – Nscale pauses work on Anthropic's West Virginia data centre and drops its Anyscale purchase (9 Dec)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+  },
+  {
+   "label": "Investing Live – Nscale pauses work on Anthropic's West Virginia data centre and drops its Anyscale purchase (9 Dec)",
+   "url": "https://investinglive.com/stock-market-update/nscale-pauses-monarch-build-drops-1-65bn-anyscale-deal-as-ai-cash-crunch-bites/"
+  },
+  {
+   "label": "The Energy Mag – Nscale pauses work on Anthropic's West Virginia data centre and drops its Anyscale purchase (9 Dec)",
+   "url": "https://www.theenergymag.com/news/market-news/nscale-pause-monarch-drop-anyscale-acquisition"
+  },
+  {
+   "label": "CMA (GOV.UK) – UK competition watchdog opens a case against Meta for shutting rival AI agents out of WhatsApp (9 Dec)",
+   "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+  },
+  {
+   "label": "Euronews – UK competition watchdog opens a case against Meta for shutting rival AI agents out of WhatsApp (9 Dec)",
+   "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp"
+  },
+  {
+   "label": "StockAnalysis – Adobe forecasts flat creative revenue for 2027 as AI tools compete for designers' budgets (9 Dec)",
+   "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
+  },
+  {
+   "label": "Constellation Research – Adobe forecasts flat creative revenue for 2027 as AI tools compete for designers' budgets (9 Dec)",
+   "url": "https://www.constellationr.com/insights/news/adobe-delivers-strong-q4-ai-worries-persist"
+  },
+  {
+   "label": "TechCrunch – Hercules raises 41 million dollars to let companies replace CRM and ERP software with AI-built apps (9 Dec)",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+  },
+  {
+   "label": "CNBC – Rivian launches point-to-point hands-free driving and shows a robotaxi for Uber (9 Dec)",
+   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+  },
+  {
+   "label": "The Verge – Rivian launches point-to-point hands-free driving and shows a robotaxi for Uber (9 Dec)",
+   "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+  },
+  {
+   "label": "MLex – Japan's competition regulator opens an in-depth review of the NSK–NTN bearing merger (9 Dec)",
+   "url": "https://www.mlex.com/mlex/mergers-acquisitions/articles/2564633"
+  },
+  {
+   "label": "MarkLines – Japan's competition regulator opens an in-depth review of the NSK–NTN bearing merger (9 Dec)",
+   "url": "https://www.marklines.com/en/news/355635"
+  },
+  {
+   "label": "JFTC – Japan's competition regulator opens an in-depth review of the NSK–NTN bearing merger (9 Dec)",
+   "url": "https://www.jftc.go.jp/en/"
+  },
+  {
+   "label": "MIT Technology Review – Niantic Spatial's Vega turns phone and drone video into searchable 3D maps of factories and sites (8 Dec)",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+  },
+  {
+   "label": "PR Newswire – Rapidus unveils DREAM, a digital-twin platform for testing chip production before it happens (8 Dec)",
+   "url": "https://prnewswire.com/news-releases/rapidus-unveils-digital-twin-integration-platform-302961028.html"
+  },
+  {
+   "label": "TrendForce – Rapidus unveils DREAM, a digital-twin platform for testing chip production before it happens (8 Dec)",
+   "url": "https://trendforce.com/news/2026/12/09/news-rapidus-teams-up-with-nvidia-to-accelerate-chip-production-eyes-autonomous-fabs-with-digital-twins"
+  },
+  {
+   "label": "Anthropic – Claude helps a PhD student find a dwarf planet candidate in public telescope data (8 Dec)",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+  }
+ ],
+ "note": "All summaries are paraphrased. Benchmark and revenue figures are vendor-reported."
+}
