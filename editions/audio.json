@@ -304,5 +304,11 @@
     "sha": "1a634c361eaa",
     "duration": 119.1,
     "voice": "bf_emma"
+  },
+  "2026-12-11": {
+    "file": "2026-12-11.mp3",
+    "sha": "b650160705e0",
+    "duration": 269.2,
+    "voice": "bf_emma"
   }
 }
