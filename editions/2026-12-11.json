@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-11",
+ "weekday": "Friday",
+ "covers": "Wed 9 – Thu 10 Dec",
+ "glance": "Mazda and OpenAI published a detailed test of AI agents running real crash and CFD tools, including a nose redesign that looked good locally but raised total drag. The US House voted to keep Chinese-made cars out until 2042, and a UK appeal court ruled that a model trained on Getty photos is not itself an infringing copy. Germany outlined a faster path to commercial driverless services, Volkswagen postponed the Audi US plant decision, and BMW opened up on how it tests Gen6 batteries.",
+ "stories": [
+  {
+   "cat": "eng",
+   "top": true,
+   "date": "9–10 Dec",
+   "headline": "Mazda lets OpenAI agents run its own crash and CFD tools, and a whole-car check exposes a false win",
+   "why": "It is one of the first detailed accounts of AI agents working inside a real OEM's CAE chain, including where the results did not hold up.",
+   "source": "OpenAI",
+   "body": [
+    "OpenAI engineers worked with Mazda's crash-safety and aerodynamics teams to see whether AI agents could operate inside existing tools. Mazda's design and simulation rules were packaged as reusable instructions, and an agent then shaped crash cans in Siemens NX, meshed them in HyperMesh and ran crash simulations. After dozens of iterations it found a lighter shape that absorbed nearly twice the energy of the rectangular starting design at the same peak force.",
+    "On aerodynamics, the agent reshaped the panel between grille and bonnet and cut a local pressure-loss measure by 12.8% in OpenFOAM in about a day. But Mazda's own full-vehicle STAR-CCM+ runs showed total drag got worse, because the changed flow disturbed the rear wake. Four teams of agents working on a 2017 CX-5 later reached an estimated 9.3% drag cut, and a surrogate trained on the open DrivAerML dataset let one agent try more than 1,200 designs in four hours.",
+    "All results are simulation-only. The lesson for virtual validation teams is that agents can now drive commercial tools, but deciding when to trust a fast surrogate versus a high-fidelity run is still the hard part."
+   ],
+   "links": [
+    {
+     "label": "OpenAI – Mazda case study",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "9–10 Dec",
+   "headline": "US House votes to keep Chinese-made cars out of the US until 2042, with a likely exemption for Volvo",
+   "why": "Turning today's tariffs and connected-vehicle rules into law would lock in US market access rules for any OEM or supplier with Chinese ownership.",
+   "source": "Electrek · electrive",
+   "body": [
+    "The US House of Representatives passed the Connected Vehicle Security Act by unanimous voice vote. The bipartisan bill would bar Chinese-made vehicles from the US for 15 years, including cars driven in over the Canadian or Mexican borders, and would cover any company with more than 20% Chinese ownership.",
+    "Today these limits rest on tariffs and a Commerce Department rule on connected-vehicle software and hardware, which a future administration could change. Writing them into law would mean only Congress could lift them. The bill exempts companies that have run US factories for five years and sold cars there for 20 years, which appears to cover Geely-owned Volvo Cars with its South Carolina plant.",
+    "The Senate route is uncertain. Fast-track approval needs unanimous consent before the session ends, and Senator Rand Paul is reported to oppose it. The text could still travel inside the annual defence bill. For European suppliers in Chinese-linked supply chains, the 20% ownership threshold is the detail to check."
+   ],
+   "links": [
+    {
+     "label": "Electrek",
+     "url": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/"
+    },
+    {
+     "label": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "10 Dec",
+   "headline": "UK appeal court rules that an AI model trained on Getty photos is not itself an infringing copy",
+   "why": "Creative teams and AI tool buyers get a clearer, if narrow, UK answer on whether a trained model carries copyright risk.",
+   "source": "The Decoder",
+   "body": [
+    "The Court of Appeal of England and Wales unanimously rejected Getty Images' appeal against Stability AI. Getty argued that the Stable Diffusion model weights, trained in the US partly on its photos, became an infringing copy when brought into the UK.",
+    "The court gave two reasons. UK rules on importing and distributing infringing copies mainly concern physical objects, not downloads. And because Getty had accepted an earlier finding that the model holds no copies of its photos, the weights cannot be an infringing copy, even if copying happened during training. The judges left room for different outcomes if a model can be shown to store works, or ships preinstalled on a device.",
+    "The ruling sits uneasily with a Munich court decision in GEMA's case against OpenAI, which found that memorised song lyrics in model parameters count as reproduction; that ruling is not yet final. Unlike the EU AI Act, UK law does not make models trained abroad follow local copyright rules. For companies using generative tools in Europe, the legal picture still depends on country."
+   ],
+   "links": [
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "10 Dec",
+   "headline": "Nvidia says it will keep ownership of systems it ships to cloud firms, as a stalled Nscale campus for Anthropic shows financing strain",
+   "why": "Changes in how Nvidia sells and finances compute affect GPU access and pricing for every company building on cloud AI.",
+   "source": "TechCrunch",
+   "body": [
+    "In a statement to the House Intelligence Committee, Nvidia chief Jensen Huang said the company will move to an end-to-end compliance model. Nvidia would sell complete systems rather than parts, keep ownership of them, require cloud providers to disclose all end users, inspect installations and make non-US neoclouds run its Fleet Intelligence tracking software. He said this would have stopped suspected chip diversion through Singapore's Megaspeed.",
+    "The same day, UK-based Nscale paused construction of its Monarch campus in West Virginia while it seeks financing. The site's first 1.38 gigawatts were partly meant for Anthropic, which has said it would spend up to 45 billion dollars on Nvidia chips hosted there. Nscale hopes to close new financing in early 2027 and has delayed its IPO.",
+    "Both items follow Nvidia's late quarterly filing, which warned that neocloud partners may struggle to raise money and secure power. For product teams the practical effect is slower new capacity and tighter controls on who gets it."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch – Huang's plan",
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+     "label": "TechCrunch – Nscale pause",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "10 Dec",
+   "headline": "Anthropic opens its Claude Duet work agent in more than 150 countries, but not yet in the EU, UK or Switzerland",
+   "why": "European teams evaluating always-on work agents can use Meta's and OpenAI's locally today, but must wait for Anthropic's.",
+   "source": "The Decoder",
+   "body": [
+    "Anthropic ended the preview of Claude Duet and removed the waitlist. Duet is an agent with its own cloud browser and computer that watches connected email, calendars and chats, sends a morning briefing, flags urgent requests and drafts replies for approval. It asks for explicit approval before risky actions such as payments or deletions.",
+    "It is available on iOS, Android, Mac and the web for Pro, Max, Ultra and Team subscribers, with a private beta for Enterprise. Usage counts against the same limits as Claude and Claude Code, and heavy tasks use noticeably more. Anthropic says it now checks in about a third less often than in the preview, which started in late October.",
+    "The European Economic Area, the UK and Switzerland are excluded for now, with no timeline. Meta's Muse and OpenAI's Dots are already live in the EU, so regional rollout order is becoming a competitive factor in agent products."
+   ],
+   "links": [
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+    }
+   ]
+  },
+  {
+   "cat": "ux",
+   "top": false,
+   "date": "10 Dec",
+   "headline": "Gemini in Chrome can now apply saved 'skills' on its own when a page matches",
+   "why": "Reusable, auto-triggered instructions in the browser are a new interaction pattern designers will need to plan around.",
+   "source": "TechCrunch",
+   "body": [
+    "Google is rolling out an update that lets Gemini in Chrome apply a saved skill automatically when it fits the page and task. Skills are reusable instruction sets, for example drafting email in your own tone, checking a draft against a style guide or turning open tabs into a brief using your template.",
+    "Users can now create a skill by describing it in chat, with Gemini asking follow-up questions before saving it. Files can be attached to a skill as reference material, so the context does not have to be pasted into each prompt. Automatic use can be switched on or off per skill, and any skill can still be run by hand. The update is reaching Chrome desktop users wherever Gemini in Chrome is offered.",
+    "For UX teams, this moves AI from a chat box to behaviour that triggers on context. That raises design questions about how users notice, trust and correct actions they did not explicitly start."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "10 Dec",
+   "headline": "Meta's Muse agent connects to Adobe, HubSpot and Zendesk, and moves into paid Meta One plans",
+   "why": "It shows how platforms plan to charge for agents: free entry, then bundles with team seats and higher limits.",
+   "source": "TechCrunch",
+   "body": [
+    "Meta added new integrations to Muse, its AI agent for businesses: Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk join existing links such as Shopify and Slack. Muse can pull data from connected tools and run multistep workflows, and Meta says nothing is published, sent or paid for without user approval.",
+    "Muse stays free to start. Meta will begin testing it inside its Meta One professional plans, from 14.99 dollars a month, which already bundle a verified badge, a customer-service agent and analytics. Paid tiers add higher usage limits, a business workspace and team access for up to 20 people, at no extra cost for existing subscribers.",
+    "The pitch is that an agent with context across a company's tools beats a standalone chatbot. For product managers, the model is worth watching: the agent itself is a loss leader, and revenue comes from the subscription bundle around it."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "10 Dec",
+   "headline": "London's Conduct raises 100 million dollars to map enterprise systems before AI writes the code",
+   "why": "Customers such as Daimler Truck and Continental suggest the bottleneck in AI-assisted change is understanding legacy systems, not writing code.",
+   "source": "TechCrunch",
+   "body": [
+    "Conduct, founded in London in 2024 by former Palantir staff, raised 100 million dollars led by ICONIQ, with Index Ventures and Creandum also investing. The round values it at 1.35 billion dollars, up from 300 million less than six months ago.",
+    "Its platform connects to systems such as SAP, Oracle and Salesforce and analyses code, configuration and documentation to map how a business actually runs. When a change is needed, such as a new pricing rule, a new production line or a post-merger integration, it shows which systems must change and what else could break. It can generate code and tests, but the company says the planning step is what sets it apart.",
+    "Customers include Rio Tinto, DHL, Daimler Truck and Continental, and SAP has named it a strategic AI partner for cloud upgrades. Revenue was not disclosed, but contracts are often worth millions a year."
+   ],
+   "links": [
+    {
+     "label": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "10 Dec",
+   "headline": "Black Forest Labs buys Zurich's mimic robotics and starts a factory robotics unit, with Audi as a user",
+   "why": "A leading European generative-AI lab is betting that robot control for production lines is a bigger market than images.",
+   "source": "The Decoder",
+   "body": [
+    "Black Forest Labs, the Freiburg-based maker of the FLUX image and video models, is acquiring mimic robotics, a Zurich start-up it already worked with on the FLUX-mimic model for controlling robots. Terms were not disclosed. More than 60 people, including specialists from ETH Zurich, Google DeepMind and Tesla's Optimus programme, will form a new unit called Black Forest Labs Robotics, taking the company past 175 staff.",
+    "Audi is testing and deploying robots controlled by FLUX-mimic. Black Forest Labs plans to put complete robot systems, with hardware it builds itself, on factory floors, and to release robot-control models as open weights, through an API and as a closed enterprise product.",
+    "The move reflects falling prices in image generation and a wider shift of AI labs into physical AI. For manufacturing engineers in Europe it adds a local supplier of learned robot control alongside US and Chinese players."
+   ],
+   "links": [
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "9 Dec",
+   "headline": "WeRide's GENESIS 2.0 generates controllable driving scenarios to validate robotaxis and ADAS",
+   "why": "Generative scenario tools are becoming the core of virtual validation for automated driving, and vendors are now quoting cycle-time savings.",
+   "source": "WeRide",
+   "body": [
+    "Chinese autonomous-driving company WeRide released GENESIS 2.0, an upgrade of its world model that generates simulated driving scenarios rather than only replaying recorded ones. A control system lets engineers vary road layout, other road users, weather, time of day and the test vehicle's driving policy, alone or in batches.",
+    "New features include building scenario assets from a photo or text description, running several possible futures from one starting scene, closed-loop runs of up to two minutes, and synthetic output for up to 11 cameras and four lidars. A validation module compares simulated behaviour with real data, and an adversarial mode creates scenarios of graded difficulty.",
+    "WeRide claims new-city adaptation for its L4 robotaxis drops from 8–10 months to 3–4, and validation cycles shrink by 90%. These figures are company-reported without a published method. The approach mirrors what European OEMs are building for UN R157 and DCAS-style approvals, where scenario coverage must be shown."
+   ],
+   "links": [
+    {
+     "label": "WeRide",
+     "url": "https://www.weride.ai/posts/nuowgwezmoda8nt8phubcvn2"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "9–10 Dec",
+   "headline": "Germany plans a 'supervised' stage to move driverless vehicles from trials to commercial service",
+   "why": "A single KBA approval and company-run control centres would lower the cost of launching L4 shuttles and logistics in Europe's biggest car market.",
+   "source": "electrive",
+   "body": [
+    "The German cabinet received the transport ministry's evaluation of the Autonomous Driving Act and a paper with proposed reforms. The core idea is a new stage of supervised regular operation: vehicles that do not yet meet every requirement for fully driverless use could run commercially, including passenger transport, with on-site supervisory staff and without a separate approval for each operating area.",
+    "The Federal Motor Transport Authority (KBA) would approve operating areas together with the vehicle, replacing separate parallel processes with road and motorway authorities. Companies, not just individuals, could act as technical supervisors, giving legal certainty to professional control centres running larger fleets. Safety and reliability requirements stay unchanged.",
+    "No date has been set; the points will form the basis of a draft law. Suggested uses include public transport, logistics, fleet services and rural on-demand mobility. The plan follows the UNECE framework for automated vehicles adopted in July."
+   ],
+   "links": [
+    {
+     "label": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/german-government-aims-to-simplify-autonomous-driving-for-regular-operations/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "10 Dec",
+   "headline": "Volkswagen's board postpones its decision on Audi's 4 billion dollar US plant",
+   "why": "The delay keeps Audi's US tariff strategy, and the knock-on promises to German plants, unresolved.",
+   "source": "Wise Voter (citing Reuters and The Atlanta Journal-Constitution)",
+   "body": [
+    "Volkswagen's supervisory board on Thursday put off a decision on Audi's proposed plant in Peach County, Georgia. Audi's own board backed the project unanimously on Monday, but the parent group must also approve it. No new date was given, and further talks are expected.",
+    "The plant would be Audi's first in the US, cost about 4 billion dollars and employ roughly 4,500 people on a 1,474-acre site. Local authorities say grading could start in 2027 and construction in 2028.",
+    "The project is tied to a wider bargain in Germany. Audi has linked an EV for Neckarsulm to cost cuts, and there is a separate dispute over commitments to Zwickau and Neckarsulm for the Q4 successor. For suppliers, a US plant would shift sourcing for some Audi models to North America, so the timing matters for 2027–2028 quoting."
+   ],
+   "links": [
+    {
+     "label": "Wise Voter",
+     "url": "https://wisevoter.com/world/us/ga/2026/12/11/volkswagen-postpones-audi-georgia-plant-decision"
+    },
+    {
+     "label": "electrive – Audi Q4 successor dispute",
+     "url": "https://www.electrive.com/2026/12/10/audi-q4-successor-dispute-over-commitments-for-zwickau-and-neckarsulm/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "10 Dec",
+   "headline": "BMW details how it develops and tests its Gen6 round-cell batteries, including a 'Mega-CT' scanner",
+   "why": "It is a rare look at an OEM's battery validation chain, from cell lab to whole-pack CT and durability rigs.",
+   "source": "electrive",
+   "body": [
+    "BMW gave new detail on the batteries for its sixth-generation eDrive, the first time it has switched from prismatic to in-house-designed round cells. The cells are 46 mm in diameter and 95 or 120 mm tall, use an NMC chemistry and reach up to 765 Wh/l. They sit in a cell-to-pack design without modules, held together by structural foam that bonds cells, cooling and contacts into a self-supporting block.",
+    "Development began in 2019 at BMW's cell competence centre in Munich, which also works on solid-state cells and dry electrode coating; series cells are industrialised with suppliers. BMW says it filed more than 500 patent applications during the change.",
+    "For testing, a large CT scanner examines complete high-voltage packs without opening them, to trace the causes of irregularities. Cells, components and packs also go through mechanical, thermal, electrical, vibration, shock and lifetime tests in Munich and Wackersdorf. Gen6 packs are now built in Hungary, Bavaria, China and, since November, South Carolina."
+   ],
+   "links": [
+    {
+     "label": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/bmw-shares-insights-into-gen6-battery-development/"
+    }
+   ]
+  },
+  {
+   "cat": "bear",
+   "top": false,
+   "date": "9 Dec",
+   "headline": "NSK's annual report sets an 8% ROE target and a shift from bearings to motion 'units'",
+   "why": "It frames what NSK brings into the planned NSK–NTN holding company: a push for returns and system-level products.",
+   "source": "Bearing News",
+   "body": [
+    "NSK published its 2026 integrated report, which lays out its Vision 2036 and the first mid-term plan towards it, covering the 2026–2028 financial years. The vision, first announced in May, is built around tribology: NSK wants to grow from its core bearing business into combined units and solutions that join rotation, control and actuation.",
+    "The plan rests on three themes: changing the business portfolio, continuing structural reform and tighter capital control. Targets include a return on equity of 8% by the 2028 financial year, with 10% as a longer-term goal, and reducing cross-shareholdings to zero. The report also reviews the industrial machinery and automotive businesses.",
+    "The report comes as Japan's competition regulator runs an in-depth review of NSK's planned combination with NTN. For automotive buyers, the move towards integrated units points to more system-level offers, such as bearing-plus-actuator modules, rather than individual components."
+   ],
+   "links": [
+    {
+     "label": "Bearing News",
+     "url": "https://www.bearing-news.com/nsk-report-2026-presents-vision-2036-and-new-mid-term-plan/"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Chinese car ban in the Senate",
+   "text": "The House bill needs unanimous Senate consent before the session ends; if Rand Paul blocks it, watch whether the text is added to the defence bill.",
+   "link": {
+    "label": "Electrek",
+    "url": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/"
+   }
+  },
+  {
+   "title": "VW decision on Audi's US plant",
+   "text": "No new date has been set for Volkswagen's board to decide on the Georgia plant, which is linked to commitments for Neckarsulm and Zwickau.",
+   "link": {
+    "label": "Wise Voter",
+    "url": "https://wisevoter.com/world/us/ga/2026/12/11/volkswagen-postpones-audi-georgia-plant-decision"
+   }
+  },
+  {
+   "title": "Huang called back to Congress",
+   "text": "Senator Mark Warner wants Nvidia's CEO to testify again in January on chip diversion, as Nvidia rolls out its new ownership and monitoring model.",
+   "link": {
+    "label": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "OpenAI – How Mazda and OpenAI used AI agents in automotive design (9 Dec)",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+  },
+  {
+   "label": "Electrek – House passes bill banning Chinese cars (10 Dec)",
+   "url": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/"
+  },
+  {
+   "label": "electrive – US House votes for sweeping ban on Chinese cars (10 Dec)",
+   "url": "https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/"
+  },
+  {
+   "label": "The Decoder – UK court rules AI model weights aren't an infringing copy (10 Dec)",
+   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+  },
+  {
+   "label": "TechCrunch – Jensen Huang's plan to stop Nvidia chip diversion (10 Dec)",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+  },
+  {
+   "label": "TechCrunch – Nscale's Anthropic data center on hold (10 Dec)",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  },
+  {
+   "label": "The Decoder – Anthropic launches Claude Duet in 150+ countries (10 Dec)",
+   "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+  },
+  {
+   "label": "TechCrunch – Gemini in Chrome can automatically apply saved skills (10 Dec)",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+  },
+  {
+   "label": "TechCrunch – Muse integrates with Adobe, HubSpot and more (10 Dec)",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+  },
+  {
+   "label": "TechCrunch – Palantir alums hit $1.35B valuation (10 Dec)",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+  },
+  {
+   "label": "The Decoder – Black Forest Labs acquires mimic robotics (10 Dec)",
+   "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/"
+  },
+  {
+   "label": "WeRide – GENESIS 2.0 release (9 Dec)",
+   "url": "https://www.weride.ai/posts/nuowgwezmoda8nt8phubcvn2"
+  },
+  {
+   "label": "electrive – German government aims to simplify autonomous driving (10 Dec)",
+   "url": "https://www.electrive.com/2026/12/10/german-government-aims-to-simplify-autonomous-driving-for-regular-operations/"
+  },
+  {
+   "label": "Wise Voter – Volkswagen postpones Audi Georgia plant decision (11 Dec)",
+   "url": "https://wisevoter.com/world/us/ga/2026/12/11/volkswagen-postpones-audi-georgia-plant-decision"
+  },
+  {
+   "label": "electrive – Audi Q4 successor: dispute over Zwickau and Neckarsulm (10 Dec)",
+   "url": "https://www.electrive.com/2026/12/10/audi-q4-successor-dispute-over-commitments-for-zwickau-and-neckarsulm/"
+  },
+  {
+   "label": "electrive – BMW shares insights into Gen6 battery development (10 Dec)",
+   "url": "https://www.electrive.com/2026/12/10/bmw-shares-insights-into-gen6-battery-development/"
+  },
+  {
+   "label": "Bearing News – NSK Report 2026 presents Vision 2036 (9 Dec)",
+   "url": "https://www.bearing-news.com/nsk-report-2026-presents-vision-2036-and-new-mid-term-plan/"
+  }
+ ],
+ "note": "All summaries are paraphrased. Benchmark and performance figures are vendor-reported, and the Mazda results are simulation-only."
+}
