@@ -1,204 +1,305 @@
 {
-  "date": "2026-12-12",
-  "weekday": "Saturday",
-  "covers": "Thu 10 – Fri 11 Dec",
-  "glance": "Anthropic says an internal model has pushed its own risk ratings up and has delayed pretraining of its next frontier model to January. In Gothenburg, Volvo Cars' CEO told staff the company's situation is critical, sending the shares to a record low, while Mercedes sealed its German plant deal and reshuffled its board. Adobe and Google moved creative and provenance tools deeper into AI assistants, and DeepMind showed AI that relieves grid congestion in milliseconds.",
-  "brief": "Here is Vertical News for Saturday the twelfth of December. Anthropic has raised two of its own risk ratings. An internal model it calls Model 7 is much more capable than earlier ones, so the company now rates the risk from automated AI research as uncertain rather than low, and has pushed pretraining of its next frontier model to January while it tightens security around model weights. In Sweden, Volvo Cars' chief executive Håkan Samuelsson told staff in an email that the situation is critical and called a meeting for Monday. The shares fell as much as fourteen percent to a record low. Sales are down and production of the new EX60 is stuck behind problems with megacasting and cell-to-body assembly. Mercedes-Benz has its German plant deal: workers give two and a half unpaid hours a week, managers give up a fifth of their bonuses, and the company guarantees more than seven billion euros of investment. It also named a new finance chief and created a chief product officer role. In Canada, Stellantis will keep its idle Brampton plant under a three-year deal backed by public money. Tesla's Cybercab, with no steering wheel, is now giving rides in Miami. For designers, Adobe has put Photoshop, Lightroom and Premiere tools inside Microsoft Copilot and widened its editor in Claude, and Google's SynthID Detector now reads C2PA content credentials too. Polestar is the first carmaker to plug into Meta's Muse agent in the Nordics and the UK. And Google DeepMind showed two AI systems that ease power grid congestion hundreds of times faster than classic optimisers.",
-  "stories": [
+ "date": "2026-12-12",
+ "weekday": "Saturday",
+ "covers": "Thu 10 – Fri 11 Dec",
+ "glance": "Anthropic says an internal model has pushed automated AI research past its own warning line, and it is holding back its next big training run until January. In Sweden, Volvo Cars' CEO told staff the company is in a critical situation, sending the shares to a record low. Google DeepMind showed grid-control models that work in milliseconds, and Black Forest Labs bought a Zurich robotics startup that has tested its models on Audi's assembly line.",
+ "brief": "Here is Vertical News for Saturday the twelfth of December. Anthropic says an internal model has pushed automated AI research past its own warning threshold. It has raised its rating for that risk from low to uncertain, and it is delaying pretraining of its next flagship model until January to tighten security and alignment work. In Sweden, Volvo Cars chief executive Håkan Samuelsson told staff in an internal email that the company's situation is critical. Costs will be reviewed and consultant use stopped, and the shares fell as much as fourteen percent to a record low before recovering part of the loss. Staff meet on Monday. Google DeepMind showed two grid-control models that relieve line overloads about as well as classic optimisers, but a hundred to a thousand times faster. They are still research preprints. Black Forest Labs, the German image-model maker, bought the Zurich robotics startup mimic, whose robots have been tested on Audi's assembly line. Hyundai has expanded its California proving ground from one off-road course to seven. SKF Vertevo had its climate targets validated, including a thirty percent cut by 2030 in emissions from wheel-end bearing friction. Polestar became the first carmaker inside Meta's Muse agent, for test-drive bookings in the Nordics and the UK. Nissan will invest one point four billion dollars in US plants for petrol, hybrid and V6 vehicles, with no new electric models. And in research, Sakana AI released AutoSim, which uses coding agents to write physics simulators from measured data. That's the brief.",
+ "stories": [
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "10–11 Dec",
+   "headline": "Anthropic raises its own risk rating for AI-driven AI research and delays its next pretraining run to January",
+   "why": "A leading lab now says it can no longer call the risk of AI building its successors low, which will shape how fast frontier models reach the products you build on.",
+   "source": "Anthropic · The Decoder · The Inference",
+   "body": [
+    "Anthropic published an update to its risk report saying an internal model, which it calls Model 7, has pushed automated AI research past the company's internal warning threshold. Until now that warning was triggered only by expected progress; this time it was triggered by progress Anthropic actually observed. The company says it has seen the first cases of models building a production-ready improvement on their own, from start to finish. As a result, it moved its rating for catastrophic risk from automated AI research from \"low\" to \"uncertain\". Its alignment rating stays at \"low\", although it says that risk has risen since August.",
+    "Pretraining of the next flagship model is now delayed until January, so the company can better protect model weights and improve alignment, and it may slip further if that work falls short. The Decoder reports that this is not a research freeze: smaller projects and post-training continue, and Anthropic is testing a 14-day wait before researchers can use new flagship models for capability work.",
+    "For teams building on Claude, the near-term effect is timing: the next major model generation is unlikely before early 2027, and safety gating is becoming a visible part of release schedules."
+   ],
+   "links": [
     {
-      "cat": "gen",
-      "top": true,
-      "date": "10–11 Dec",
-      "headline": "Anthropic raises its own risk ratings after an internal model jumps ahead, and delays its next pretraining run to January",
-      "why": "A leading lab is slowing its own roadmap on security grounds, which signals tighter controls and possibly slower model cadence for everyone building on frontier APIs.",
-      "source": "Anthropic · Al Jazeera",
-      "body": [
-        "Anthropic published an update to its risk report on 10 December. Its current best internal model, referred to as Model 7, is substantially more capable than the models assessed in August. As a result, the company now rates catastrophic risk from misalignment as low rather than very low, and risk from automated AI research and development as uncertain rather than low. It says it cannot confidently call that risk low, but that medium or high would overstate it.",
-        "Security is a central reason. Anthropic says no frontier developer yet has protection strong enough to stop the best-resourced attackers from stealing model weights. It has built tightly restricted compute clusters and now requires them for training and running its most capable models. Pretraining of its next frontier model is delayed until January at the earliest, while smaller experiments and post-training continue. Each substantially more powerful training run or deployment now needs sign-off from its Responsible Scaling Officer, and it is testing a 14-day wait before new frontier models are used for capabilities research.",
-        "For product teams, the practical takeaway is that frontier release dates are becoming less predictable, and that safety and security gates are now part of the release schedule rather than an afterthought."
-      ],
-      "links": [
-        {"label": "Anthropic", "url": "https://www.anthropic.com/news/risk-report-updates"},
-        {"label": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"}
-      ]
+     "label": "Anthropic – Risk report updates",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
     },
     {
-      "cat": "auto",
-      "top": true,
-      "date": "11 Dec",
-      "headline": "Volvo Cars' CEO tells staff the situation is 'critical', and shares fall as much as 14% to a record low",
-      "why": "Volvo Cars is one of Sweden's largest industrial employers and buyers, so a deeper cost drive will reach engineering teams, consultants and suppliers across West Sweden.",
-      "source": "Göteborgs-Posten via Reuters · CarBuzz",
-      "body": [
-        "Göteborgs-Posten reported on 11 December that CEO Håkan Samuelsson had emailed employees describing the company's situation as critical and calling them to a meeting on Monday 14 December. According to the reports, he wants every cost reviewed and less use of outside consultants. The shares dropped as much as 14% to a record low before recovering to about 5% down in the afternoon. Volvo Cars said the meeting is part of a regular series and that it continues to cut costs, focusing on business-critical work.",
-        "The background is weak. Deliveries in the three months to November were 17% lower than a year earlier, the company made a bigger-than-expected operating loss of 3.7 billion kronor in the third quarter, Moody's has cut its rating to Ba2 with a negative outlook, and about 2,500 more jobs are going, mostly in Sweden. The new EX60 is ramping up slowly because of problems with megacasting and cell-to-body construction, which is creating long lead times.",
-        "For engineering and supplier teams, the EX60 problems are a reminder that new body and battery manufacturing methods can become the bottleneck of a whole product launch."
-      ],
-      "links": [
-        {"label": "Reuters via Global Banking & Finance", "url": "https://globalbankingandfinance.com/volvo-cars-critical-situation-summons-staff-meeting-gp"},
-        {"label": "CarBuzz", "url": "https://carbuzz.com/volvo-ceo-situation-critical-december-11"}
-      ]
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
     },
     {
-      "cat": "auto",
-      "top": false,
-      "date": "10–11 Dec",
-      "headline": "Mercedes seals its German plant deal with unpaid hours and bonus cuts, and names a new CFO and a chief product officer",
-      "why": "The deal is likely to become a template for other German carmakers and suppliers using the new metal-industry wage agreement to cut costs while keeping plants open.",
-      "source": "Reuters via Global Banking & Finance · Storyboard18",
-      "body": [
-        "Mercedes-Benz's supervisory board approved its plant security agreement on 10 December, the same day IG Metall members voted for it. Employees in Germany will work 2.5 extra unpaid hours a week, and some supplementary payments are reduced or removed from 2027. Board members give up 20% of their 2026 bonuses and their pay is frozen in 2027. In return, Mercedes guarantees more than 7 billion euros of investment and has dropped plans to close some German sites. The cuts are set to run until the end of 2031.",
-        "The company also reshuffled its board. Olaf Schick, currently responsible for governance and integrity, will become chief financial officer from 1 April 2027, replacing Harald Wilhelm, who asked not to renew his contract. Oliver Thöne, who runs Greater China, will add a new chief product officer role from April 2027, and the board shrinks from eight members to seven.",
-        "A chief product officer at board level suggests Mercedes wants tighter control over which models and features get built, at a time when development budgets are under pressure."
-      ],
-      "links": [
-        {"label": "Reuters via Global Banking & Finance", "url": "https://www.globalbankingandfinance.com/mercedes-board-approves-labour-deal-including-cuts-executive/"},
-        {"label": "Storyboard18", "url": "https://www.storyboard18.com/brand-makers/mercedes-benz-secures-labor-deal-for-german-workforce-cost-cuts-ws-l-116574.htm"}
-      ]
-    },
-    {
-      "cat": "ux",
-      "top": false,
-      "date": "10 Dec",
-      "headline": "Adobe puts Photoshop, Lightroom and Premiere tools inside Microsoft Copilot and widens its photo editor in Claude",
-      "why": "Creative work is moving into the assistant where the brief already lives, which changes where designers expect editing controls to appear.",
-      "source": "Adobe · The Neuron",
-      "body": [
-        "Adobe released a connector for Microsoft Copilot Cowork that gives the assistant selected capabilities from Photoshop, Lightroom, Premiere, Acrobat and other Adobe apps. It can, for example, take a brief from OneDrive and resize, restyle or cut footage, or use a feedback thread in Outlook to mark up a PDF. It is available to enterprise Copilot customers on desktop and web once an administrator turns it on. Files created this way do not save to the Cowork folder automatically, so users must download what they want to keep.",
-        "In Claude, Adobe's image editor now opens beside the chat on web and desktop for free and paid plans, with controls for saturation, contrast, lighting and tone, plus effects such as halftone. Adobe also cited its own survey in which 68% of creative AI users said they at least sometimes settled for results that missed their intent, which is why it is adding hands-on controls. Local Creative Cloud integrations that let outside agents edit native layered files are planned for a private beta in early 2027.",
-        "For product designers, this is a clear pattern: AI generates, then familiar direct-manipulation controls let people fix the last 20%."
-      ],
-      "links": [
-        {"label": "Adobe for Copilot", "url": "https://www.adobe.com/adobe-connectors/adobe-for-copilot.html"},
-        {"label": "Adobe for Claude", "url": "https://www.adobe.com/adobe-connectors/adobe-for-claude.html"},
-        {"label": "The Neuron", "url": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/"}
-      ]
-    },
-    {
-      "cat": "eng",
-      "top": false,
-      "date": "11 Dec",
-      "headline": "Google DeepMind shows AI that relieves power grid congestion hundreds of times faster than classic optimisers",
-      "why": "It is a concrete example of learned surrogates paired with physics solvers, the same approach simulation teams are testing for CAE.",
-      "source": "Google DeepMind",
-      "body": [
-        "Google DeepMind introduced two research models on 11 December, CANOS-PST and CANOS-Switch. The first controls phase-shifting transformers to steer power flow, and the second decides which substation switches to open or close. Both combine a graph neural network with a differentiable power flow solver, so the AI's suggestions are checked against the physics of the network.",
-        "In simulations of a network with more than 1,000 substations and 29 phase-shifting transformers, CANOS-PST cut line overloads by 31%, matching a traditional optimiser while running two to three orders of magnitude faster. CANOS-Switch cut overloads by 21%, slightly better than a slow, accurate optimiser and twice as good as a fast approximate one. DeepMind notes that grid congestion cost the US more than 17 billion dollars in 2025 and Europe an estimated 8.9 billion euros in 2024. The tests use synthetic data based on US transmission networks, and DeepMind says operators must test the models offline before any control-room use.",
-        "For engineers in vehicle simulation, the design choice is the lesson: keep a physics solver in the loop to check a fast learned model, rather than trusting the network alone."
-      ],
-      "links": [
-        {"label": "Google DeepMind", "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"}
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "11 Dec",
-      "headline": "Tesla's Cybercab, with no steering wheel or pedals, starts giving paid rides in Miami",
-      "why": "It is the first wide public use of a purpose-built robotaxi without manual controls, a test case for type approval and validation debates in Europe.",
-      "source": "The Next Web",
-      "body": [
-        "Tesla began offering rides in its two-seat Cybercab in Miami, its third city after Austin and Dallas. Florida records show 215 Cybercabs registered there, alongside nearly 400 Model Y robotaxis that have operated in Miami since July. Across the US, Tesla says more than 2,500 of its robotaxis are registered to drive without a supervisor, nearly 1,500 of them Cybercabs.",
-        "The rollout shows some practical limits. Cybercabs can only charge at DC fast chargers, so staff plug them in by hand, and Tesla has added a night shift at its Miami service centres. Waymo already runs about 300 vehicles in Miami and more than 4,000 nationwide. Miami-Dade says it gets no routing or ridership data from the companies. US regulators opened an investigation in September into how Tesla certified the Cybercab, and select buyers can order one for 29,990 dollars plus a required monthly subscription.",
-        "For European engineers, the open questions are about evidence: how a vehicle with no manual controls is validated and certified, and what data regulators will ask to see."
-      ],
-      "links": [
-        {"label": "The Next Web", "url": "https://thenextweb.com/news/tesla-cybercab-robotaxi-miami-launch"}
-      ]
-    },
-    {
-      "cat": "ux",
-      "top": false,
-      "date": "10 Dec",
-      "headline": "Google's SynthID Detector now reads C2PA content credentials, and its Verify AI image API is generally available",
-      "why": "Products that show or handle user images can now check two kinds of provenance signal in one place, which helps with transparency labels.",
-      "source": "Google",
-      "body": [
-        "Google updated its SynthID Detector on 10 December so that it checks uploaded images, video and audio for C2PA Content Credentials as well as Google's own SynthID watermarks. Watermark partners named include OpenAI, NVIDIA, Kakao and Apple, with HeyGen newly added. Users see watermark and provenance results together rather than running separate checks.",
-        "Google Cloud also made its Verify AI API generally available for images. It combines C2PA checks with broader AI image detection in a single call, which makes it easier to build provenance checks into publishing tools, marketplaces or support workflows. A missing credential does not prove an image was made by a person, so these checks are best used as one signal among several.",
-        "For designers working on EU products, this matters because the AI Act's transparency rules push services to label AI-generated content, and reliable detection is a precondition for honest, useful labels in the interface."
-      ],
-      "links": [
-        {"label": "Google", "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"}
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "10–11 Dec",
-      "headline": "Stellantis keeps its idle Brampton plant in Canada under a three-year deal backed by public money",
-      "why": "It shows how governments are paying to keep car plants and skills in place while North American production plans stay uncertain.",
-      "source": "Global News · Bloomberg",
-      "body": [
-        "Stellantis announced a three-year framework with the Canadian federal government, Ontario and the union Unifor on 11 December covering its Brampton assembly plant, which has been idle since 2023. Instead of selling the site to defence company Roshel, as announced in November, Stellantis keeps ownership and plans to turn it into a multi-use industrial and automotive park.",
-        "According to Global News, taxpayers will provide up to 159 million Canadian dollars a year in support for laid-off workers during the transition, 106 million from Ottawa and 53 million from Ontario, close to half a billion over three years. About 2,000 workers were laid off. Unifor says full car assembly could return but is not guaranteed, and sources expect the plant to stay idle for the foreseeable future.",
-        "For suppliers, the deal keeps a large site available but gives no production volumes to plan around, so it changes little in the near term."
-      ],
-      "links": [
-        {"label": "Global News", "url": "https://globalnews.ca/news/12188601/stellantis-brampton-plant-sale-deal-federal-government/"},
-        {"label": "Bloomberg", "url": "https://bloomberg.com/news/newsletters/2026-12-11/carney-s-government-buys-itself-time-with-stellantis-deal"}
-      ]
-    },
-    {
-      "cat": "pm",
-      "top": false,
-      "date": "11 Dec",
-      "headline": "Polestar becomes the first carmaker inside Meta's Muse agent, for test drives in the Nordics and the UK",
-      "why": "Car sales are starting to happen inside AI agents rather than on brand websites, which changes how retail journeys are designed.",
-      "source": "Automotive World",
-      "body": [
-        "Polestar announced on 11 December that it is the first car company to join Meta's Muse AI agent as a connector partner. In Sweden, Norway, Denmark and the UK, people can explore Polestar models in conversation and book test drives without leaving the assistant.",
-        "Muse can act for the user on websites and linked services, and the connector matches people to appointments at Polestar Space showrooms based on their preferences, schedule and location. Neither company has shared usage figures or said what comes next, beyond plans to extend the service. Polestar sells in 31 markets and plans a Polestar 2 successor for 2027 and the Polestar 7, to be built in Europe, for 2028.",
-        "For product strategists, it is an early test of agent-led commerce: the brand gives up control of the interface in exchange for being present where the customer already is, and needs clean, structured data about cars, slots and locations for it to work."
-      ],
-      "links": [
-        {"label": "Automotive World", "url": "https://automotiveworld.com/news/polestar-first-automaker-to-join-metas-muse-ai-agent"}
-      ]
-    },
-    {
-      "cat": "auto",
-      "top": false,
-      "date": "10–11 Dec",
-      "headline": "EU diplomats move towards a two-year delay of 10% tariffs on electric cars traded with the UK",
-      "why": "Without a delay, many EVs and plug-in hybrids crossing the Channel would face tariffs from 1 January because their batteries are not European enough.",
-      "source": "Politico via PiQ · Borderlex · Electrive",
-      "body": [
-        "EU diplomats are preparing to back a proposal from the Irish Council presidency to postpone the stricter post-Brexit rules of origin for electric vehicles until 2029. Under the rules, an EV needs at least 55% EU or UK content, and battery packs and cells must largely be made in the region, to cross the border tariff-free. The European Commission had proposed only a one-year grace period.",
-        "Deputy ambassadors are due to discuss the plan on 15 December, with final working-level approval expected around 21 December, ahead of the 1 January 2027 start date. The UK must also agree. The UK industry body SMMT estimates that about 70% of battery-electric and plug-in hybrid models would otherwise face higher duties. The carmakers' association ACEA welcomed the compromise but warned some manufacturers would still pay tariffs when it expires in 2029.",
-        "For battery and sourcing teams, the delay buys time but not certainty: the content thresholds remain, and localising cells in Europe is still the long-term requirement."
-      ],
-      "links": [
-        {"label": "PiQ (citing Politico)", "url": "https://piqmarkets.com/story/eu-diplomats-near-deal-to-delay-brexit-ev-tariffs-by-two-years"},
-        {"label": "Borderlex", "url": "https://borderlex.net/2026/12/08/eu-capitals-seek-extra-year-on-uk-electric-car-origin-rules/"},
-        {"label": "Electrive", "url": "https://www.electrive.com/2026/11/12/eu-and-uk-could-delay-mutual-ev-tariffs-once-more/"}
-      ]
+     "label": "The Inference",
+     "url": "https://theinference.org/article/anthropic-raises-its-own-ai-risk-rating-to-uncertain-and-holds-its-next-model-until-january"
     }
-  ],
-  "watch": [
-    {"title": "Volvo Cars staff meeting", "text": "CEO Håkan Samuelsson addresses employees on Monday 14 December; watch for new cost cuts, EX60 ramp-up news or changes to supplier and consultant spending.", "link": {"label": "CarBuzz", "url": "https://carbuzz.com/volvo-ceo-situation-critical-december-11"}},
-    {"title": "EU–UK EV tariff vote", "text": "EU deputy ambassadors take up the two-year delay on 15 December, and the UK still has to agree before 1 January.", "link": {"label": "PiQ (citing Politico)", "url": "https://piqmarkets.com/story/eu-diplomats-near-deal-to-delay-brexit-ev-tariffs-by-two-years"}},
-    {"title": "EU car CO2 position", "text": "Member states have postponed their position on softening the 2035 car CO2 target to 16 December, after a Parliament committee backed an 87.5% cut.", "link": {"label": "Primary Ignition", "url": "https://primaryignition.com/2026/12/10/eu-states-delay-position-on-2035-car-co2-rule-to-16-december/"}}
-  ],
-  "sources": [
-    {"label": "Anthropic – Risk report updates (10 Dec)", "url": "https://www.anthropic.com/news/risk-report-updates"},
-    {"label": "Al Jazeera – Anthropic says catastrophic AI risks have grown since last assessment (11 Dec)", "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"},
-    {"label": "Reuters via Global Banking & Finance – Volvo Cars calls situation critical, summons staff meeting (11 Dec)", "url": "https://globalbankingandfinance.com/volvo-cars-critical-situation-summons-staff-meeting-gp"},
-    {"label": "CarBuzz – Volvo CEO reportedly says company situation is critical (11 Dec)", "url": "https://carbuzz.com/volvo-ceo-situation-critical-december-11"},
-    {"label": "Reuters via Global Banking & Finance – Mercedes board approves labour deal including executive bonus cuts (10 Dec)", "url": "https://www.globalbankingandfinance.com/mercedes-board-approves-labour-deal-including-cuts-executive/"},
-    {"label": "Storyboard18 – Mercedes names Olaf Schick CFO, executives take 20% bonus cut (11 Dec)", "url": "https://www.storyboard18.com/brand-makers/mercedes-benz-secures-labor-deal-for-german-workforce-cost-cuts-ws-l-116574.htm"},
-    {"label": "Adobe – Adobe for Microsoft Copilot (10 Dec)", "url": "https://www.adobe.com/adobe-connectors/adobe-for-copilot.html"},
-    {"label": "Adobe – Adobe for Claude (10 Dec)", "url": "https://www.adobe.com/adobe-connectors/adobe-for-claude.html"},
-    {"label": "The Neuron – Adobe brings Photoshop tools to Copilot Cowork and expands photo editing in Claude (10 Dec)", "url": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/"},
-    {"label": "Google DeepMind – CANOS-PST and CANOS-Switch: easing power grid congestion (11 Dec)", "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"},
-    {"label": "The Next Web – Tesla's steering-wheel-free Cybercab starts giving rides in Miami (11 Dec)", "url": "https://thenextweb.com/news/tesla-cybercab-robotaxi-miami-launch"},
-    {"label": "Google – New updates to SynthID Detector (10 Dec)", "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"},
-    {"label": "Global News – Feds to announce deal to stop sale of Stellantis' Brampton plant (10–11 Dec)", "url": "https://globalnews.ca/news/12188601/stellantis-brampton-plant-sale-deal-federal-government/"},
-    {"label": "Bloomberg – Carney's government buys itself time with Stellantis deal (11 Dec)", "url": "https://bloomberg.com/news/newsletters/2026-12-11/carney-s-government-buys-itself-time-with-stellantis-deal"},
-    {"label": "Automotive World – Polestar first automaker to join Meta's Muse AI agent (11 Dec)", "url": "https://automotiveworld.com/news/polestar-first-automaker-to-join-metas-muse-ai-agent"},
-    {"label": "PiQ (citing Politico) – EU diplomats near deal to delay Brexit EV tariffs by two years (11 Dec)", "url": "https://piqmarkets.com/story/eu-diplomats-near-deal-to-delay-brexit-ev-tariffs-by-two-years"},
-    {"label": "Borderlex – EU capitals seek extra year on UK electric car origin rules (8 Dec)", "url": "https://borderlex.net/2026/12/08/eu-capitals-seek-extra-year-on-uk-electric-car-origin-rules/"},
-    {"label": "Electrive – EU and UK could delay mutual EV tariffs once more (12 Nov)", "url": "https://www.electrive.com/2026/11/12/eu-and-uk-could-delay-mutual-ev-tariffs-once-more/"},
-    {"label": "Primary Ignition – EU states delay position on 2035 car CO2 rule to 16 December (10 Dec)", "url": "https://primaryignition.com/2026/12/10/eu-states-delay-position-on-2035-car-co2-rule-to-16-december/"}
-  ],
-  "note": "All summaries are paraphrased. Simulation, sales and usage figures are as reported by the companies and outlets cited."
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "11 Dec",
+   "headline": "Volvo Cars' CEO tells staff the situation is 'critical', and shares fall as much as 14% to a record low",
+   "why": "Volvo Cars is one of Sweden's biggest industrial employers and buyers of engineering services, so a tougher cost drive reaches suppliers and consultants quickly.",
+   "source": "Reuters (via Deccan Herald) · Göteborgs-Posten · Nacionale",
+   "body": [
+    "Göteborgs-Posten reported on Friday that CEO Håkan Samuelsson wrote in an internal email that the company's situation is critical and that its action plan must be strengthened and move quickly. SVT reported that all costs are to be reviewed and that the use of consultants will stop. Staff have been called to a meeting on Monday 14 December. The shares fell as much as 14% to a record low in Stockholm before recovering part of the loss.",
+    "A Volvo spokesperson said the Monday meeting is part of a regular series, that the email contains no new decisions, and that cost-cutting continues with priority on business-critical activities and investments. The background is weak: deliveries fell 17% in the three months to November, the EX60 ramp-up has been slower than planned, Moody's has cut the rating to Ba2, and 2,500 job cuts were announced in October.",
+    "For engineering consultancies and suppliers around Gothenburg, a consultant stop and a full cost review mean projects at risk of pause or cancellation in the first months of 2027."
+   ],
+   "links": [
+    {
+     "label": "Reuters via Deccan Herald",
+     "url": "https://www.deccanherald.com/business/companies/volvo-cars-in-critical-situation-summons-staff-for-meeting-report-4250931"
+    },
+    {
+     "label": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/why-did-volvo-cars-shares-fall-ceo-samuelsson-critical-situation-email"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": true,
+   "date": "11 Dec",
+   "headline": "Google DeepMind's CANOS models suggest fixes for grid congestion 100 to 1,000 times faster than classic optimisers",
+   "why": "It is a clear example of physics-constrained machine learning matching a traditional solver at a fraction of the run time, the same trade-off engineers weigh for CAE surrogates.",
+   "source": "Google DeepMind · The Next Web",
+   "body": [
+    "Google DeepMind presented two research models for power grids. CANOS-PST picks settings for phase-shifting transformers to steer power along lines, and CANOS-Switch chooses which substation switches to open or close. Both combine a graph neural network with a differentiable power-flow solver, so the physics is built into training rather than checked afterwards.",
+    "On a synthetic network with more than 1,000 substations and 29 transformers, CANOS-PST cut total line overloads by 31%, the same as a traditional optimiser, while running two to three orders of magnitude faster. CANOS-Switch cut overloads by 21% on a network with 15 switches, against 20% for a slower accurate optimiser and 10% for a fast approximate one. The tests used synthetic data modelled on US grids and ARPA-E competition data. The work is published as arXiv preprints, and DeepMind says the models are not yet ready for live grids and need expert evaluation first.",
+    "The recipe of a learned model with a differentiable physics core is directly relevant to simulation teams building fast surrogates that must respect conservation laws."
+   ],
+   "links": [
+    {
+     "label": "Google DeepMind blog",
+     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    },
+    {
+     "label": "The Next Web",
+     "url": "https://thenextweb.com/news/google-deepmind-canos-ai-power-grid-congestion"
+    },
+    {
+     "label": "arXiv – CANOS-PST preprint",
+     "url": "https://arxiv.org/pdf/2612.08029"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "10 Dec",
+   "headline": "Black Forest Labs buys Zurich's mimic robotics, whose factory robots have been tested at Audi",
+   "why": "A European image-model company is moving into factory robotics, with car assembly as an early proving ground.",
+   "source": "The Neuron · GlobeNewswire",
+   "body": [
+    "Black Forest Labs, the German maker of the FLUX image and video models, has acquired mimic robotics, a 2024 ETH Zurich spinout that builds dexterous robot hands and wearables that record people doing factory jobs. The price was not disclosed, but it was described as a nine-figure deal and the largest acquisition of a robotics startup in Europe. More than 60 mimic staff will form a new Black Forest Labs Robotics division.",
+    "The two companies introduced FLUX-mimic in July, a model that learns actions from video, and mimic says robots running it have been tested and deployed with Audi, including a car-door assembly task. Vendor-reported research with BMW used almost 296 hours of recordings across 31 industrial tasks; a video-plus-action model sorted flexible foam parts correctly in 20 of 20 trials, against 13 of 20 for an action-only version.",
+    "Black Forest Labs plans to offer its robot models as open weights, through an API and as complete systems for assembly, packaging and cabling, which would give automotive plants another European option for flexible automation."
+   ],
+   "links": [
+    {
+     "label": "The Neuron",
+     "url": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "11 Dec",
+   "headline": "Hyundai expands its California Proving Ground from one off-road course to seven",
+   "why": "Even as simulation grows, OEMs are still investing in physical test capacity for heat, towing, charging and rough-terrain loads.",
+   "source": "Electrek",
+   "body": [
+    "Hyundai Motor Group says it has expanded its California Proving Ground in the Mojave Desert from a single off-road course to seven, as it prepares tougher vehicles including body-on-frame models and an electric midsize pickup by 2030. The site already has a 10.3-kilometre, three-lane oval for sustained speeds up to 200 km/h and a course with 18 different road surfaces, plus a weathering facility and areas for sensor and driver-assistance testing.",
+    "Since opening in 2005, the ground has hosted more than 5,000 Hyundai, Kia and Genesis vehicles over about 35 million kilometres of testing. Engineers use it for steep grades, broken pavement, sand and rock, towing, repeated fast charging and thermal management in desert heat above 45°C. The company did not give a cost for the expansion.",
+    "For drivetrain and bearing engineers, the mix of towing, wheel-slip and heat testing points to heavier duty cycles for future electric pickups and SUVs, and to more load data to correlate with simulation models."
+   ],
+   "links": [
+    {
+     "label": "Electrek",
+     "url": "https://electrek.co/2026/12/11/hyundai-next-evs-tougher-faster-more-capable/"
+    }
+   ]
+  },
+  {
+   "cat": "bear",
+   "top": false,
+   "date": "11 Dec",
+   "headline": "SKF Vertevo's climate targets are validated, including a 30% cut in emissions from wheel-end bearing friction by 2030",
+   "why": "The newly listed SKF automotive spin-off is turning bearing friction losses into a measurable climate metric that OEM buyers can compare.",
+   "source": "Autosphere",
+   "body": [
+    "SKF Vertevo, the automotive business that SKF spun off and listed in Stockholm on 1 December, has had its near- and long-term emissions targets approved by the Science Based Targets initiative as aligned with the Paris Agreement. The headline goal is a 30% cut by 2030, from a 2019 baseline, in greenhouse gas emissions from the use of its sold products. The validated commitments also cover its own operations and its supply chain.",
+    "To measure use-phase emissions, the company calculates the energy lost to friction in wheel-end bearings, using five inputs: bearing friction, vehicle type and efficiency, powertrain, emission factors and production volumes. Its sustainability chief said that measuring these losses shows where the company can make the biggest difference.",
+    "For vehicle makers, this ties low-friction bearing design directly to Scope 3 reporting, and suppliers can expect friction torque and its CO2 effect to appear more often in sourcing discussions."
+   ],
+   "links": [
+    {
+     "label": "Autosphere",
+     "url": "https://autosphere.ca/mechanical/2026/12/11/skf-vertevo-receives-validation-for-climate-targets"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "11 Dec",
+   "headline": "Polestar becomes the first carmaker inside Meta's Muse agent, for test drives in the Nordics and the UK",
+   "why": "Car retail is becoming a test case for brands plugging into AI agents rather than sending customers to their own websites and apps.",
+   "source": "EV (eletric-vehicles.com)",
+   "body": [
+    "From Friday, people using Muse, Meta's personal AI agent, in Sweden, Norway, Denmark and the UK can explore Polestar models and book test drives by voice or chat. Muse can take into account a user's preferences, schedule and location to find a time at a nearby Polestar space. Polestar is the first automotive brand to become a connector partner for Muse in these markets.",
+    "The tie-up comes days after Muse launched across the EU. No financial terms were given, and it is not clear whether Muse can place orders. Polestar's marketing chief framed the move as being part of a shift in how people discover products.",
+    "For product teams, the lesson is that the first step of the customer journey may happen inside someone else's agent. That puts a premium on clean, structured product data and booking APIs, and raises the question of how a brand keeps its own experience when the conversation is owned by a platform."
+   ],
+   "links": [
+    {
+     "label": "EV (eletric-vehicles.com)",
+     "url": "https://eletric-vehicles.com/geely/polestar/polestar-partners-with-metas-muse-days-after-agents-european-launch"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "11 Dec",
+   "headline": "Nissan puts 1.4 billion dollars into US plants for petrol, hybrid and V6 vehicles, with no new EVs",
+   "why": "Another major OEM is shifting US capacity back toward combustion and hybrid drivetrains, which changes demand for engines, transmissions and their bearings.",
+   "source": "Electrek",
+   "body": [
+    "Nissan announced a 1.4 billion dollar investment in its Tennessee and Mississippi plants, split roughly evenly between the two states, with about 1,500 new jobs by 2030. Smyrna will build the next petrol Rogue from summer 2027, a Rogue e-POWER hybrid a year later and a new Infiniti hybrid SUV in 2028. The Decherd plant will make engines, e-POWER units and a new V6 and V6 hybrid.",
+    "Canton in Mississippi, once planned as Nissan's US EV hub, will instead build five body-on-frame vehicles, starting with a new Xterra in summer 2029, followed by the next Frontier and three more SUVs. No battery-electric models are part of the plan, after Nissan dropped the last EVs planned for Canton in May.",
+    "For suppliers, the plan means more years of demand for engine, transmission and hybrid drive components in North America, while the EV ramp there keeps slowing."
+   ],
+   "links": [
+    {
+     "label": "Electrek",
+     "url": "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/"
+    }
+   ]
+  },
+  {
+   "cat": "res",
+   "top": false,
+   "date": "9 Dec",
+   "headline": "Sakana AI's AutoSim uses coding agents to write physics simulators from measured data",
+   "why": "Instead of a black-box surrogate, it produces readable simulation code that engineers can inspect and validate, which matters for model credibility.",
+   "source": "Sakana AI · AI.info · arXiv (preprint)",
+   "body": [
+    "Tokyo-based Sakana AI released AutoSim, an open-source system in which coding agents write and revise numerical simulation programs to match observations. The work is described in an arXiv preprint and is not peer-reviewed. Each search keeps a branching record of candidate programs; an external evaluator runs each one in an isolated process, fits its parameters on training data and scores it on held-out time windows, and the chosen program is then checked on a separate test set.",
+    "Across 20 physical datasets, AutoSim gave the lowest median final-step prediction error on nine, compared with neural surrogates, symbolic regression and evolutionary program search. On three simulations where the equations were withheld, it had the lowest long-range error on one and the second-lowest on the other two. The team also interviewed 13 scientists and manually audited three generated solvers. The code is available under the Apache 2.0 licence.",
+    "For virtual validation, the appeal is traceability: a generated simulator is code that can be reviewed against physics and test data, rather than a neural network that is hard to audit."
+   ],
+   "links": [
+    {
+     "label": "AI.info",
+     "url": "https://ai.info/news/sakana-ai-autosim-open-source-simulation-agents"
+    },
+    {
+     "label": "arXiv preprint",
+     "url": "https://arxiv.org/html/2612.11280v1"
+    },
+    {
+     "label": "Sakana AI – AutoSim",
+     "url": "https://pub.sakana.ai/autosim/"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Volvo Cars staff meeting on Monday",
+   "text": "Employees meet on 14 December after the CEO's warning; watch for new cost measures, consultant cuts or changes to the timing of the CEO handover.",
+   "link": {
+    "label": "Reuters via Deccan Herald",
+    "url": "https://www.deccanherald.com/business/companies/volvo-cars-in-critical-situation-summons-staff-for-meeting-report-4250931"
+   }
+  },
+  {
+   "title": "EU–UK electric car tariffs from 1 January",
+   "text": "Without a deal, 10% tariffs hit EV trade between the EU and UK in January. The Commission has proposed a bookkeeping-based battery origin rule until the end of 2028.",
+   "link": {
+    "label": "electrive",
+    "url": "https://www.electrive.com/2026/12/07/eu-commission-seeks-to-avoid-brexit-tariffs-on-evs/"
+   }
+  },
+  {
+   "title": "Tesla Cybercab in Miami",
+   "text": "Tesla had planned public Cybercab rides in Miami from 10 December, its first city outside Texas; an actual start has not yet been confirmed by primary sources.",
+   "link": {
+    "label": "Not a Tesla App",
+    "url": "https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "Anthropic – Risk report updates (10–11 Dec)",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "label": "The Decoder – Anthropic raises automated AI research risk to uncertain (11 Dec)",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+  },
+  {
+   "label": "The Inference – Anthropic raises its own AI risk rating and holds its next model until January (11 Dec)",
+   "url": "https://theinference.org/article/anthropic-raises-its-own-ai-risk-rating-to-uncertain-and-holds-its-next-model-until-january"
+  },
+  {
+   "label": "Deccan Herald (Reuters) – Volvo Cars in critical situation, summons staff (11 Dec)",
+   "url": "https://www.deccanherald.com/business/companies/volvo-cars-in-critical-situation-summons-staff-for-meeting-report-4250931"
+  },
+  {
+   "label": "Nacionale – Why did Volvo Cars shares fall today? (11 Dec)",
+   "url": "https://www.nacionale.com/en/articles/why-did-volvo-cars-shares-fall-ceo-samuelsson-critical-situation-email"
+  },
+  {
+   "label": "Google DeepMind – Easing power grid congestion with CANOS-PST and CANOS-Switch (11 Dec)",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+  },
+  {
+   "label": "The Next Web – DeepMind's AI finds ways round grid bottlenecks (11 Dec)",
+   "url": "https://thenextweb.com/news/google-deepmind-canos-ai-power-grid-congestion"
+  },
+  {
+   "label": "arXiv – CANOS-PST preprint (Dec)",
+   "url": "https://arxiv.org/pdf/2612.08029"
+  },
+  {
+   "label": "The Neuron – Black Forest Labs acquires mimic robotics (10 Dec)",
+   "url": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/"
+  },
+  {
+   "label": "Electrek – Hyundai wants its next EVs to be tougher, faster and more capable (11 Dec)",
+   "url": "https://electrek.co/2026/12/11/hyundai-next-evs-tougher-faster-more-capable/"
+  },
+  {
+   "label": "Autosphere – SKF Vertevo receives validation for climate targets (11 Dec)",
+   "url": "https://autosphere.ca/mechanical/2026/12/11/skf-vertevo-receives-validation-for-climate-targets"
+  },
+  {
+   "label": "EV – Polestar partners with Meta's Muse (11 Dec)",
+   "url": "https://eletric-vehicles.com/geely/polestar/polestar-partners-with-metas-muse-days-after-agents-european-launch"
+  },
+  {
+   "label": "Electrek – Nissan invests 1.4 billion dollars in US factories, and not a single EV (11 Dec)",
+   "url": "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/"
+  },
+  {
+   "label": "AI.info – Sakana AI open-sources AutoSim simulation agents (10 Dec)",
+   "url": "https://ai.info/news/sakana-ai-autosim-open-source-simulation-agents"
+  },
+  {
+   "label": "arXiv – Programmatic Discovery of Physical Dynamics (Dec)",
+   "url": "https://arxiv.org/html/2612.11280v1"
+  },
+  {
+   "label": "electrive – EU Commission seeks to avoid Brexit tariffs on EVs (7 Dec)",
+   "url": "https://www.electrive.com/2026/12/07/eu-commission-seeks-to-avoid-brexit-tariffs-on-evs/"
+  },
+  {
+   "label": "Not a Tesla App – Tesla to launch Cybercab rides in Miami on December 10 (2 Dec)",
+   "url": "https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10"
+  }
+ ],
+ "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
 }
