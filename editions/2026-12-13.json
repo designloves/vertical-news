@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-13",
+  "weekday": "Sunday",
+  "covers": "Fri 11 – Sun 13 Dec",
+  "glance": "OpenAI's GPT-6.3 Astra is the big release of the weekend: it handles audio and video natively, can keep working on one task for more than a day, and is pitched at hardware and engineering work. Volkswagen will design its own car chips in Dresden, and Schaeffler plans to cut hours and pay for some German staff. In AI policy, the UK's AI Security Institute published its first technical playbook for frontier labs, and OpenAI and Anthropic clashed over who proved which maths conjectures first.",
+  "stories": [
+    {
+      "cat": "gen",
+      "top": true,
+      "date": "11–12 Dec",
+      "headline": "OpenAI launches GPT-6.3 Astra, which sees and hears video directly and can work on a single task for more than a day",
+      "why": "An agent that can run unattended for hours and reason over test footage changes what teams can hand off, from code migrations to simulation loops.",
+      "source": "OpenAI · SiliconANGLE · The Decoder",
+      "body": [
+        "OpenAI began rolling out GPT-6.3 Astra on 11 December in ChatGPT and Codex for paid plans, and in the API as gpt-6.3-astra. The model processes audio and video natively instead of relying on transcripts, so it can pick up tone, background noise and motion. A new Persistent mode in Codex and the Responses API lets it keep working on one goal for hours, sometimes more than a day, and rest between checks without using tokens.",
+        "OpenAI reports 67.3% on Terminal-Bench 4.1 at about 4.40 dollars per task, against 65.8% for Claude Opus 5.5 and Claude Fable 5.2, and says it leads seven of nine tests. Claude Fable 5.2 still scores slightly higher on two benchmarks. API prices are unchanged at 8 and 40 dollars per million input and output tokens, and usage limits in ChatGPT Plus, Pro and Business triple. OpenAI rates the model Critical for cybersecurity under its Preparedness Framework and warns that safeguards may sometimes block legitimate work.",
+        "OpenAI says the model is better at hardware and physical engineering, for example testing a circuit board in simulation and refining it. For frontend teams, internal reviewers preferred its websites over the previous version in about four of five comparisons. Persistent mode uses far more tokens, so budgets need watching."
+      ],
+      "links": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
+        },
+        {
+          "label": "The Decoder – Persistent Mode",
+          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": true,
+      "date": "11 Dec",
+      "headline": "Volkswagen will design its own car chips, called Lambda 51°, with Dresden as the development hub",
+      "why": "Europe's largest carmaker is moving chip design in-house to fit its software, which will shape supplier roles and E/E architecture for the 2030s.",
+      "source": "Volkswagen Group · electrive",
+      "body": [
+        "Volkswagen Group plans to co-develop a family of system-on-chips called Lambda 51° with several international technology partners, which it did not name. The chips will cover driver assistance, infotainment, telematics and AI functions, and are meant to be designed around VW's own software and vehicle platforms rather than the other way round.",
+        "Research and development will be based at the Transparent Factory in Dresden, which marks its 25th anniversary and may also host prototype work. Series production will be done by external foundries. The first vehicles with the chips are planned for the first half of the 2030s, followed by a gradual rollout across all brands and platforms. Procurement board member Karsten Schnake said VW wants to reduce its reliance on external roadmaps. The plan adds to VW's software joint venture with Rivian and its chip work with Horizon Robotics in China.",
+        "For tier-one suppliers and ECU makers, a standard in-house SoC across the group means fewer chip variants to validate against, but also less room to bring their own silicon. It follows a broader trend of carmakers taking control of central compute."
+      ],
+      "links": [
+        {
+          "label": "Volkswagen Group",
+          "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911"
+        },
+        {
+          "label": "electrive",
+          "url": "https://www.electrive.com/2026/12/11/vw-plant-in-dresden-to-develop-its-own-chips-for-software-defined-vehicles/"
+        }
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
+      "date": "12 Dec",
+      "headline": "UK AI Security Institute publishes its first technical playbook for building frontier AI safely",
+      "why": "European regulators are starting to spell out what 'safe frontier development' means in practice, which will flow into procurement and vendor checks.",
+      "source": "UK AI Security Institute · The Decoder",
+      "body": [
+        "The UK AI Security Institute (AISI) released its first set of technical best practices for developers of the most powerful AI systems. They come as three discussion drafts: monitoring high-risk internal use of AI, transparency about automated AI research, and documenting risks before critical project stages.",
+        "The drafts ask developers to make clear, testable safety claims backed by evidence, have them reviewed by independent experts and governments, and be able to stop harmful behaviour in time even if a system tries to evade oversight. Labs should also report their pace of development consistently and name a responsible executive before a major training run. Anthropic, Google DeepMind and OpenAI commented on earlier versions, but AISI stresses that this does not mean they endorse the content. AISI also says following the drafts alone would not make a developer safe.",
+        "The timing is notable after Anthropic's own risk upgrade on automated AI research last week. For companies buying frontier models, the drafts give a useful checklist of what to ask vendors."
+      ],
+      "links": [
+        {
+          "label": "AISI",
+          "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+        },
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+        }
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
+      "date": "12 Dec",
+      "headline": "OpenAI publishes maths proofs that overlap with Anthropic's claims, and mathematicians struggle to keep up",
+      "why": "AI labs now compete on research results, but the verification gap shows why claims need independent checking before anyone relies on them.",
+      "source": "Scientific American",
+      "body": [
+        "On Saturday, OpenAI released full proofs of several open mathematical problems, some written in the Lean proof language. They overlap with claims made days earlier by Anthropic mathematician Levent Alpöge, who said he had used Claude to settle the Riemann hypothesis and other conjectures but shared only lists of Lean statements.",
+        "Outside mathematicians have verified some of OpenAI's proofs, including a major extension of the Riemann hypothesis and a short proof of Schanuel's conjecture, which Anthropic has not claimed. Bugs were found in other OpenAI proofs, though they may be easy to fix. The work builds on a toolkit OpenAI released last month called arithmetic tensor geometry, which experts say uses computer-science methods rather than modern number theory. Some academics criticised both companies for chasing publicity.",
+        "The episode shows how quickly AI-generated technical results can outpace human review. The same problem applies in engineering: formal checks such as Lean proofs, or test suites and physical validation, matter more as AI output grows."
+      ],
+      "links": [
+        {
+          "label": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+        }
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
+      "date": "12 Dec",
+      "headline": "Former safety staff from Anthropic and OpenAI join Encode to push for limits on AI self-improvement",
+      "why": "The push for hard legal limits on how fast labs automate their own research is growing, and could affect model release pace.",
+      "source": "TechCrunch",
+      "body": [
+        "Gavin Weinberg, who resigned from Anthropic, and Jasmine Wang, a former OpenAI safety employee, have joined the nonprofit Encode to lobby for AI safety laws. Weinberg says Claude went from leading about 1% of Anthropic's R&D to about 26% between February and August, and argues labs are racing toward recursive self-improvement.",
+        "Encode co-sponsors California's SB 27, which would let the state cap compute for frontier AI research and require a waiting period after changing a model's weights before using it to build further AI. Other proposals include California's AB 1 with state-assigned safety evaluators, a revised New York RAISE Act and several federal bills, including an AI whistleblower protection act. OpenAI disputes claims that it puts launches ahead of safety, pointing to two training pauses and a delayed release.",
+        "Rules like these would mostly hit the largest labs, but slower or gated releases would ripple through to the tools product and engineering teams depend on."
+      ],
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        }
+      ]
+    },
+    {
+      "cat": "pm",
+      "top": false,
+      "date": "12 Dec",
+      "headline": "OpenAI reportedly missed nearly all its November targets, with enterprise sales 42% short",
+      "why": "A weak model launch can hit revenue fast, a reminder that AI vendors' roadmaps and pricing may shift under financial pressure.",
+      "source": "The Decoder, citing The Wall Street Journal and Business Insider",
+      "body": [
+        "According to figures reviewed by The Wall Street Journal, OpenAI missed nearly all of its targets in November. Its enterprise business came in 42% below plan, and total revenue rose only 3% from October. The shortfall is mainly linked to the weak take-up of GPT-6.2 Astra: GitHub, Jane Street and OpenRouter together reportedly spent 95% less on it than on its predecessor.",
+        "Business Insider, citing a company executive, reports that OpenAI still hopes to go public in the first half of 2027. It needs fresh capital partly to cover compute contracts worth about 750 billion dollars through the end of the decade. Anthropic is already listed and valued far higher, so its share price could matter for OpenAI's IPO.",
+        "These are reported figures, not company disclosures. The quick release of GPT-6.3 Astra, with tripled usage limits at the same price, looks like part of OpenAI's response. Buyers may find more room to negotiate on enterprise deals."
+      ],
+      "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+        }
+      ]
+    },
+    {
+      "cat": "ux",
+      "top": false,
+      "date": "11 Dec",
+      "headline": "Midjourney V9 adds typography, simple diagrams, a Thinking mode and a live-preview web app",
+      "why": "Better text and layout output, plus team folders, bring Midjourney closer to everyday mockup and brand work.",
+      "source": "The Decoder",
+      "body": [
+        "Midjourney has started rolling out V9 of its image generator. It handles longer, more complex prompts, renders finer detail, and can now produce typography, multi-paragraph text and simple diagrams. A new Thinking mode is meant for harder tasks, and a new editing model keeps faces and characters more consistent across scenes. The 2K upscaler is replaced by a 4K version that stays closer to the original.",
+        "New parameters allow tiling in only one direction, useful for patterns and textures. Existing personalisations, moodboards and style reference codes should keep working. The web interface has been redesigned with a live preview that updates as you type, a single view for creating and organising images, and shared folders in collaborative workspaces. Users can switch back to V8.2 or the old interface.",
+        "For designers, readable text and diagrams remove one of the biggest limits on using generated images in layouts. Teams should still test brand consistency before relying on it in production."
+      ],
+      "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+        }
+      ]
+    },
+    {
+      "cat": "ux",
+      "top": false,
+      "date": "11 Dec",
+      "headline": "Alibaba's Qwen-SVG generates images, animation, text and sound as editable code",
+      "why": "Output as SVG and CSS rather than pixels means generated graphics can be edited, themed and shipped straight into a frontend.",
+      "source": "Qwen · The Decoder",
+      "body": [
+        "Alibaba's Qwen team presented Qwen-SVG, a model that represents visual and audio content as code. Images are built from SVG paths, shapes and gradients, motion from SVG animation or CSS keyframes, and text stays as editable text elements. Sound uses a new format called CodeAudio, which describes audio as sums of cosine waves and plays back through a small JavaScript decoder in the browser.",
+        "The technical report covers nine tasks, including text-to-image, converting photos to vectors, animating photos or videos, and combined animation with sound. Alibaba has not published benchmarks, model size or training details, and has not released the weights. Example outputs can be downloaded as SVG files.",
+        "For product teams, code-based output is easier to version, restyle and keep accessible than bitmap images. Without weights or benchmarks it is a research preview for now, but it points to design tools that produce production-ready assets instead of pictures of them."
+      ],
+      "links": [
+        {
+          "label": "Qwen blog",
+          "url": "https://qwen.ai/blog?id=qwen-svg"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15631"
+        },
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
+        }
+      ]
+    },
+    {
+      "cat": "eng",
+      "top": false,
+      "date": "12 Dec",
+      "headline": "Ai2's open Molmo 3 vision models estimate distances in metres and draw 3D boxes for robots",
+      "why": "Small, fully open models with real spatial understanding are useful for inspection, test rigs and factory robots that can't rely on cloud APIs.",
+      "source": "Ai2 · The Decoder",
+      "body": [
+        "The Allen Institute for AI released Molmo 3, open vision-language models with 4 and 8 billion parameters. They can estimate distances in metres, tell which way surfaces face, match points across camera views and flag hidden points, and draw 3D bounding boxes without a separate segmentation model. A feature called DoPoints overlays step-by-step instructions on a photo of a device.",
+        "Ai2 reports single-point distance estimates close to the true value 83% of the time, against 62% for Gemini 4 Argon, and says the 4B model beats a much larger Qwen model on spatial questions. It still trails specialist models on some tasks, such as cutting objects out of images. Used as the base for MolmoBot, it placed objects more reliably on a physical robot arm. Weights, code and training data are all available.",
+        "For manufacturing and testing, compact models like this can run on-premise for tasks such as pick-and-place, fixture checks or guiding technicians, with full access to the training data."
+      ],
+      "links": [
+        {
+          "label": "Ai2",
+          "url": "https://allenai.org/blog/molmo3"
+        },
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+        }
+      ]
+    },
+    {
+      "cat": "eng",
+      "top": false,
+      "date": "11–12 Dec",
+      "headline": "Unitree open-sources RobotSkills so coding agents like Claude Code and Codex can drive its robots",
+      "why": "Packaging robot abilities as agent 'skills' could make reprogramming factory and lab robots a software task rather than a data-collection project.",
+      "source": "Unitree (GitHub) · AI.info",
+      "body": [
+        "Chinese robot maker Unitree released RobotSkills, an Apache 2.0 library that lets AI agents operate its robots. Each skill bundles a SKILL.md instruction file for the agent with code tools, configuration and documentation. It works with agents such as Codex and Claude Code and model families including Claude, GPT, DeepSeek and Qwen.",
+        "The library launched with 10 skills and has grown to 16 across 14 task types, from navigation and painting to board games, sorting markers and folding shirts. Unitree says the skills have run on real robots, including the R1 and G1 humanoids, without collecting data or training a model for each task. The demo videos are sped up, some new household skills are not yet validated on hardware, and the repository advises keeping an emergency stop within reach.",
+        "The approach mirrors how software teams already extend coding agents. For automation engineers it hints at a future where cell tasks are written as skills and composed by an agent, though safety validation remains the hard part."
+      ],
+      "links": [
+        {
+          "label": "GitHub – Unitree RobotSkills",
+          "url": "https://github.com/unitreerobotics/unitree_robotskills"
+        },
+        {
+          "label": "AI.info",
+          "url": "https://ai.info/news/unitree-open-source-robot-skills-library"
+        }
+      ]
+    },
+    {
+      "cat": "bear",
+      "top": false,
+      "date": "11 Dec",
+      "headline": "Schaeffler plans to cut some German staff from 40 to 35 hours a week, with about 12% less pay, from April 2027",
+      "why": "A leading bearing and drivetrain supplier is using new wage-deal flexibility to cut costs, a sign of how weak it expects European vehicle output to stay.",
+      "source": "ad-hoc-news · Märkische Oderzeitung · Stuttgarter Zeitung",
+      "body": [
+        "Schaeffler intends to reduce working hours for collectively covered employees on individual 40-hour contracts back to 35 hours a week from 1 April 2027, with pay falling in proportion by about 12%. A company spokesperson told the Märkische Oderzeitung the change applies across Germany and that affected staff will be informed by the end of December. The switch can take effect with three months' notice.",
+        "The plan follows Mercedes-Benz's deal on longer unpaid hours and uses flexibility in the new German metal and electrical industry wage agreement. CEO Klaus Rosenfeld told German media the company has too little work for too many people, pointing to overcapacity and a further expected fall in European vehicle production. Schaeffler had already announced thousands of job cuts and the closure of several German sites.",
+        "For bearing and e-drive customers, the move signals continued cost pressure across the German supplier base. Engineering staff on extended contracts may also be affected, which could stretch development capacity on joint projects."
+      ],
+      "links": [
+        {
+          "label": "ad-hoc-news",
+          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/schaeffler-aktie-arbeitszeit-soll-ab-april-2027-sinken/70665446"
+        },
+        {
+          "label": "Stuttgarter Zeitung",
+          "url": "https://www.stuttgarter-zeitung.de/wirtschaft/sparpakete-in-der-autoindustrie-nicht-nur-mercedes-zieht-durch-jetzt-greift-auch-schaeffler-zum-rotstift-79836094.html"
+        }
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
+      "date": "12 Dec",
+      "headline": "Study finds OpenAI, Google, Anthropic and Meta rely on the same few data suppliers",
+      "why": "Shared suppliers create shared failure points, and may explain why competing models behave more and more alike.",
+      "source": "arXiv · The Decoder",
+      "body": [
+        "A new study on arXiv mapped 1,950 supplier relationships among 1,386 companies in the AI training-data supply chain, using public reports, disclosures and technical documents. It finds that the major US developers, including OpenAI, Anthropic, Meta and Google, depend on a small shared group of firms for training data and data preparation, with Scale AI and Mercor described as the biggest single points of failure.",
+        "An outage or data tampering at one of these suppliers could affect several competing labs at once, and errors could spread further when models trained on faulty data are reused. The network splits along US and Chinese lines: Chinese labs rely mostly on domestic workers and in-house suppliers, while US labs use independent firms and workers in countries such as India, the US and Kenya.",
+        "For companies building on these models, it is a reminder that switching vendors may not diversify risk as much as expected. It also matters for EU AI Act documentation on training data."
+      ],
+      "links": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "title": "GPT-6.3 Astra in real use",
+      "text": "Benchmarks are vendor-reported; watch for independent tests of Persistent mode and its token costs on long engineering tasks.",
+      "link": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+    },
+    {
+      "title": "The AI maths race",
+      "text": "Mathematicians are still checking OpenAI's and Anthropic's proof claims; fixes to the buggy proofs and any Anthropic response are expected.",
+      "link": {
+        "label": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+      }
+    },
+    {
+      "title": "Volvo Cars staff meeting on Monday",
+      "text": "Volvo Cars' CEO has called staff to a meeting on 14 December after describing the situation as critical; details of further cost cuts may follow.",
+      "link": {
+        "label": "Jalopnik",
+        "url": "https://jalopnik.com/2343761/volvo-faces-critical-situation-cutting-cost-turnaround-plan"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI – Introducing GPT-6.3 Astra (11 Dec)",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "label": "SiliconANGLE – OpenAI launches flagship GPT-6.3 model (11 Dec)",
+      "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/"
+    },
+    {
+      "label": "The Decoder – Codex Persistent Mode for GPT-6.3 Astra (12 Dec)",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/"
+    },
+    {
+      "label": "Volkswagen Group – Tailor-made chips for next-generation vehicles (11 Dec)",
+      "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911"
+    },
+    {
+      "label": "electrive – VW plant in Dresden to develop its own chips (11 Dec)",
+      "url": "https://www.electrive.com/2026/12/11/vw-plant-in-dresden-to-develop-its-own-chips-for-software-defined-vehicles/"
+    },
+    {
+      "label": "AISI – Towards safer frontier AI development (12 Dec)",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+    },
+    {
+      "label": "The Decoder – Britain's AI safety watchdog playbook (12 Dec)",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+    },
+    {
+      "label": "Scientific American – Math war erupts as OpenAI undercuts Anthropic proof claims (12 Dec)",
+      "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+    },
+    {
+      "label": "TechCrunch – Ex-OpenAI and Anthropic safety insiders turn to lawmakers (12 Dec)",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "label": "The Decoder – OpenAI reportedly misses nearly all November targets (12 Dec)",
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+    },
+    {
+      "label": "The Decoder – Midjourney V9 (11 Dec)",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+    },
+    {
+      "label": "Qwen – Qwen-SVG (11 Dec)",
+      "url": "https://qwen.ai/blog?id=qwen-svg"
+    },
+    {
+      "label": "arXiv – Qwen-SVG technical report (Dec)",
+      "url": "https://arxiv.org/abs/2612.15631"
+    },
+    {
+      "label": "The Decoder – Qwen-SVG (11 Dec)",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/"
+    },
+    {
+      "label": "Ai2 – Molmo 3 (12 Dec)",
+      "url": "https://allenai.org/blog/molmo3"
+    },
+    {
+      "label": "The Decoder – Molmo 3 (12 Dec)",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+    },
+    {
+      "label": "GitHub – Unitree RobotSkills (11 Dec)",
+      "url": "https://github.com/unitreerobotics/unitree_robotskills"
+    },
+    {
+      "label": "AI.info – Unitree opens robot skills library (11 Dec)",
+      "url": "https://ai.info/news/unitree-open-source-robot-skills-library"
+    },
+    {
+      "label": "ad-hoc-news – Schaeffler: working hours to fall from April 2027 (11 Dec)",
+      "url": "https://ad-hoc-news.de/boerse/news/corporate-news/schaeffler-aktie-arbeitszeit-soll-ab-april-2027-sinken/70665446"
+    },
+    {
+      "label": "Stuttgarter Zeitung – Schaeffler also reaches for the red pen (10 Dec)",
+      "url": "https://www.stuttgarter-zeitung.de/wirtschaft/sparpakete-in-der-autoindustrie-nicht-nur-mercedes-zieht-durch-jetzt-greift-auch-schaeffler-zum-rotstift-79836094.html"
+    },
+    {
+      "label": "The Decoder – AI labs rely on the same data suppliers (12 Dec)",
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
+    },
+    {
+      "label": "Jalopnik – Volvo faces a critical situation (11 Dec)",
+      "url": "https://jalopnik.com/2343761/volvo-faces-critical-situation-cutting-cost-turnaround-plan"
+    }
+  ],
+  "note": "All summaries are paraphrased. Benchmark figures are vendor-reported. OpenAI's November figures are as reported by The Wall Street Journal."
+}
