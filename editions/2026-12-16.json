@@ -1,20 +1,21 @@
 {
   "date": "2026-12-16",
   "weekday": "Wednesday",
-  "covers": "Tue 15 – Wed 16 Dec",
-  "glance": "Brussels moved twice on cars in one day: the European Parliament voted to soften the 2035 CO2 target, and member states cleared Tesla's supervised driver-assist for EU-wide approval. Volvo Cars confirmed talks to share its Ghent and Chengdu plants with Geely companies, and SKF sold its automotive seals business. On the AI side, Anthropic published hard numbers on running 43,000 agents at once, OpenAI posted a claimed proof of a famous maths problem, and Cloudflare signed an 8.6 billion dollar CPU deal built on agent demand.",
+  "covers": "Mon 14 – Tue 15 Dec",
+  "glance": "Brussels moved twice on cars: Parliament voted to soften the 2035 CO2 target, and member states cleared Tesla's supervised driver-assist for EU-wide approval. Volvo Cars confirmed plant talks with Geely and SKF sold its automotive seals unit. In AI, Anthropic shared data on running 43,000 agents at once, three labs jointly exposed a Russian recruiting scam, and Cloudflare signed an 8.6 billion dollar CPU deal driven by agent demand.",
+  "brief": "This is Vertical News for Wednesday the sixteenth of December. The European Parliament has voted to soften the 2035 car CO2 target. Instead of a full cut, carmakers would need ninety-five percent, or as little as eighty-seven and a half percent with credits for European green steel, and cars running only on e-fuels could count as zero-emission. Member states still have to agree. Volvo Cars has confirmed it is negotiating with its owner Geely about deals for its Ghent and Chengdu plants, which could open the Belgian factory to other Geely brands. Anthropic has published data showing about forty-three thousand AI agents running at once inside the company, roughly eight per employee, and found that reviewing their output is a bottleneck. EU member states backed Tesla's supervised driver-assist for approval across the bloc. SKF is selling its automotive seals business to ECCO Group for about zero point six billion kronor. A Fraunhofer study finds ninety-four percent of battery cells in Europe's EVs come from Korean and Chinese suppliers. Anthropic, OpenAI and Meta jointly exposed a Russian firm that used AI to lure young men into the war in Ukraine. OpenAI posted a claimed proof of Beal's conjecture that has not yet been verified. Cloudflare signed an eight point six billion dollar compute deal with an unnamed AI company. Google released Gemini Decision 2, which scores choices, and Lyria 4, which edits parts of a song. Claude can now build home-screen widgets, and simulator maker CAE adopted CoLab's AI platform for engineering decisions.",
   "stories": [
     {
       "cat": "auto",
       "top": true,
       "date": "15 Dec",
-      "headline": "European Parliament votes to cut the 2035 car CO2 target to 95%, or 87.5% with green-steel credits",
-      "why": "Powertrain roadmaps for after 2035 now have room for combustion engines on certified fuels, which changes what OEMs and suppliers plan to develop and validate.",
+      "headline": "European Parliament votes to soften the 2035 car CO2 target to a 95% cut, or 87.5% with green-steel credits",
+      "why": "Post-2035 powertrain plans now have room for combustion engines on certified fuels, which changes what OEMs and suppliers develop and validate.",
       "source": "Eunews · electrive",
       "body": [
-        "The European Parliament adopted its negotiating position on the revised CO2 rules for new cars and vans on 15 December, by 363 votes to 189 with 102 abstentions. The majority came from the EPP, Socialists and Liberals; the Left and Greens voted against. Earlier this month a committee vote set the direction; this is the full-house position that will go into talks with member states.",
-        "For cars, the 2035 target falls from a 100% cut to 95% against 2021. Carmakers can earn up to 7.5 points of credit for using low-emission steel made in the EU, so the floor is 87.5%. Vans get 35% by 2030 and 80% by 2035. From 2030, vehicles that run only on eligible fuels such as biofuels and e-fuels could count as zero-emission. EU-built small EVs under 4.2 metres would count as 1.4 vehicles, and highly efficient EVs as 1.2. Binding EV quotas for company fleets were dropped in favour of national targets.",
-        "The text can still change in negotiations with the Council, which needs a qualified majority. For engineering teams, the message is that a slice of combustion and hybrid work, plus fuel-compatibility testing, is likely to continue past 2035."
+        "On 15 December the European Parliament adopted its position on the revised CO2 rules for new cars and vans, by 363 votes to 189 with 102 abstentions. The EPP, Socialists and Liberals carried the vote, while the Left and Greens opposed it. The position now goes into negotiations with member states.",
+        "The 2035 car target drops from a 100% cut to 95% against 2021 levels. Carmakers can earn up to 7.5 points of credit for using low-emission steel made in the EU, which puts the effective floor at 87.5%. Vans face 35% by 2030 and 80% by 2035. From 2030, vehicles running only on eligible fuels such as e-fuels and biofuels could count as zero-emission. Small EVs built in the EU and under 4.2 metres long would count as 1.4 vehicles, and very efficient EVs as 1.2. Binding EV quotas for company fleets were replaced by national targets.",
+        "The Council still needs a qualified majority, so details can change. For engineering teams, the signal is that some combustion and hybrid development, and fuel-compatibility testing, will likely continue beyond 2035."
       ],
       "links": [
         {
@@ -32,12 +33,12 @@
       "top": true,
       "date": "15 Dec",
       "headline": "Volvo Cars confirms talks with Geely about deals for its Ghent and Chengdu plants",
-      "why": "Sharing Volvo's European plant with other Geely brands would change production volumes, platforms and supplier contracts at one of Europe's largest car factories.",
+      "why": "Opening Volvo's Belgian plant to other Geely brands would bring new platforms, volumes and supplier contracts to one of Europe's largest car factories.",
       "source": "Dagens Industri via Placera · TT News",
       "body": [
-        "Dagens Industri reported on 15 December that Volvo Cars is in advanced talks to sell parts of its Ghent plant in Belgium to other Geely companies, set up as a joint venture, with a similar arrangement planned for Chengdu in China. The paper's sources said it could bring in several billion kronor. Volvo then confirmed in a regulatory statement that it is negotiating with parent Geely Holding about possible transactions involving both plants, and said no final agreement has been reached.",
-        "Ghent employs about 6,500 people and can build around 270,000 cars a year, but is heavily underused. In September Volvo said it would build its own models in five dedicated plants and open Ghent and Chengdu to other Geely brands. The company reported a third-quarter operating loss of 5.6 billion kronor, and net cash fell from 26.9 billion to 1 billion kronor during the first nine months.",
-        "Management has said no plant closures are planned. For suppliers to Ghent, a multi-brand plant would likely mean new platforms and part numbers alongside Volvo's own."
+        "Dagens Industri reported on 15 December that Volvo Cars is in advanced talks to sell parts of its Ghent plant in Belgium to other Geely companies through a joint venture, with a similar plan for Chengdu in China. Its sources put the value at several billion kronor. Volvo then confirmed in a regulatory statement that it is negotiating with parent Geely Holding about possible deals for both plants, adding that nothing has been agreed.",
+        "Ghent has about 6,500 employees and capacity for around 270,000 cars a year, but runs well below that. In September Volvo said it would build its own models in five dedicated plants and open Ghent and Chengdu to other Geely brands. Volvo posted a third-quarter operating loss of 5.6 billion kronor, and its net cash fell from 26.9 billion to 1 billion kronor over the first nine months.",
+        "Management says no plant closures are planned. Suppliers to Ghent should expect new platforms and part numbers alongside Volvo's own if the deal goes through."
       ],
       "links": [
         {
@@ -55,12 +56,12 @@
       "top": true,
       "date": "15 Dec",
       "headline": "Anthropic reports running 43,000 AI agents at once internally, about eight per employee",
-      "why": "It is rare hard data on what agent-heavy work looks like, and it points to review, permissions and coordination as the new design and management problems.",
+      "why": "It is rare hard data on agent-heavy work, and it points to review, permissions and coordination as the next design and management problems.",
       "source": "Anthropic Institute",
       "body": [
-        "The Anthropic Institute published a report on 15 December on how the company uses AI agents internally. In October about 43,000 agents ran at the same time on its main internal platform, up from about 30,000 in August, against roughly 5,300 staff. The median research employee had about 10 agents running at peak, up from 3 in March. Agents working in teams of ten or more rose from 1% to 72% of all agents.",
-        "The report also lists limits. Adding agents made work finish faster but not more cheaply, and the gain depended on how well a task splits into parts. A shared physical resource, such as one microscope, capped the benefit. Anthropic estimates a person would need more than ten workweeks to read one workweek of agent output, and one team triggered more than 61,000 approval requests in a day.",
-        "For product and UX teams building agent features, the findings make a practical checklist: batch approvals, show what a team of agents is doing, make every action traceable, and measure results rather than activity. The figures are self-reported by the vendor."
+        "The Anthropic Institute published a report on 15 December on how the company uses AI agents internally. In October about 43,000 agents ran at the same time on its main internal platform, up from roughly 30,000 in August, with around 5,300 staff. The median research employee had about ten agents running at peak, compared with three in March. The share of agents working in teams of ten or more rose from 1% to 72%.",
+        "The report is frank about limits. More agents made work finish sooner but not more cheaply, and the gain depended on how well a task splits into parts. A shared physical resource, such as a single microscope, capped the benefit. Anthropic estimates a person would need more than ten workweeks to read one workweek of agent output, and one team generated over 61,000 approval requests in a single day.",
+        "For teams designing agent features, this reads like a checklist: batch approvals, show what a group of agents is doing, make every action traceable, and measure outcomes rather than activity. The figures are self-reported."
       ],
       "links": [
         {
@@ -74,12 +75,12 @@
       "top": false,
       "date": "15 Dec",
       "headline": "EU member states back Tesla's supervised driver-assist for approval across the bloc",
-      "why": "It would be the first hands-free Level 2 system allowed EU-wide on all road types, which sets a reference for how other OEMs' ADAS gets type-approved.",
+      "why": "It would be the first hands-free Level 2 system approved EU-wide on all road types, a reference case for how other OEMs' ADAS gets type-approved.",
       "source": "The Next Web · electrive",
       "body": [
-        "On 15 December the EU's Technical Committee on Motor Vehicles backed a draft Commission decision that lets the Dutch authority RDW grant EU-wide type approval for Tesla Assisted Driving, the European name for Tesla's supervised FSD software. The vote needed a qualified majority of at least 15 countries representing 65% of the EU population. A Commission spokesperson said that threshold was met. The formal decision is expected in January, and Tesla says rollout starts once it is published.",
-        "RDW gave provisional approval in April under the exemption route in the EU type-approval regulation, and eleven more countries had recognised it nationally. To win over Germany and France, Tesla renamed the system, capped speed tolerance at 10% above the limit, tightened driver monitoring and requires hands on the wheel above 130 km/h. Only cars with the newer HW4 computer are covered.",
-        "It remains a Level 2 system, and RDW stresses that the driver stays responsible. The European Transport Safety Council had urged states to vote no. The case shows that the Article 39 exemption can lead to EU-wide approval for camera-only, AI-based driver assistance."
+        "On 15 December the EU's Technical Committee on Motor Vehicles backed a draft Commission decision allowing the Dutch authority RDW to grant EU-wide type approval for Tesla Assisted Driving, the European name for its supervised FSD software. A qualified majority of at least 15 countries with 65% of the EU population was needed, and a Commission spokesperson said it was reached. The formal decision is expected in January.",
+        "RDW granted provisional approval in April through the exemption route in the EU type-approval regulation, and eleven countries had already recognised it nationally. To win over Germany and France, Tesla renamed the system, capped speed tolerance at 10% over the limit, tightened driver monitoring and requires hands on the wheel above 130 km/h. Only cars with the newer HW4 computer qualify.",
+        "It remains Level 2, with the driver responsible. The European Transport Safety Council had urged a no vote. The case shows the exemption route can lead to EU-wide approval for camera-only, AI-based assistance."
       ],
       "links": [
         {
@@ -97,12 +98,12 @@
       "top": false,
       "date": "15 Dec",
       "headline": "SKF sells its automotive seals business to ECCO Group for about 0.6 billion kronor",
-      "why": "After spinning off Vertevo, SKF is clearing its remaining automotive units, and seal buyers at OEMs and tier-1s get a new owner to deal with.",
+      "why": "After spinning off Vertevo, SKF is clearing out its remaining automotive units, and seal buyers at OEMs and tier-1s get a new supplier owner.",
       "source": "SKF press release",
       "body": [
-        "SKF announced on 15 December that it has agreed to sell its Automotive Seals business to ECCO Group, at an estimated enterprise value of about 0.6 billion kronor. The unit sits in SKF's Specialized Industrial Solutions segment and has annual sales of about 2.3 billion kronor, about 1,700 employees and five plants worldwide. SKF is booking an impairment of about 0.5 billion kronor and expects the deal to close in the first half of 2027, subject to regulatory clearance and employee consultation.",
-        "The sale follows the separation of SKF Vertevo, the automotive bearing business, which began trading in Stockholm on 1 December. SKF says industrial seals remain a core business. ECCO said its priority is continuity for customers.",
-        "For automotive engineers, the practical point is that seal supply, quality contacts and development work for this unit will move to a new owner during 2027. The low price relative to sales also shows how weak margins in automotive components remain."
+        "SKF said on 15 December it has agreed to sell its Automotive Seals business to ECCO Group at an estimated enterprise value of about 0.6 billion kronor. The unit has annual sales of about 2.3 billion kronor, around 1,700 employees and five plants worldwide. SKF is taking an impairment of about 0.5 billion kronor and expects closing in the first half of 2027, subject to regulatory approval and employee consultation.",
+        "The deal follows the separation of SKF Vertevo, the automotive bearing business, which listed in Stockholm on 1 December. SKF says industrial seals stay a core business, and ECCO says continuity for customers is its priority.",
+        "For automotive engineers, seal supply, quality contacts and joint development for this unit will move to a new owner during 2027. A price of roughly a quarter of annual sales also shows how thin margins in automotive components remain."
       ],
       "links": [
         {
@@ -116,12 +117,12 @@
       "top": false,
       "date": "15 Dec",
       "headline": "Fraunhofer study: 94% of battery cells in Europe's EVs come from Korean and Chinese suppliers",
-      "why": "As 'Made in Europe' rules for subsidies take shape, battery sourcing becomes a compliance issue as well as a cost and technology one.",
+      "why": "As 'Made in Europe' rules for subsidies take shape, battery sourcing becomes a compliance question as well as a cost and technology one.",
       "source": "Fraunhofer ISI via electrive",
       "body": [
-        "Fraunhofer ISI traced the origin of battery cells in EVs from 20 brands in nine car groups, together about 1.8 million registrations in 2025, or roughly 70% of Europe's EV market. South Korean suppliers provided 57% of cells and Chinese suppliers 37%, with Japan and Europe just under 2% each. Volkswagen and Ford rely mainly on Korean cells, while Stellantis, Volvo Cars including Polestar, and Mercedes-Benz use mainly Chinese cells. About 58% of the cells were made in European plants.",
-        "On the same day, three European Parliament committees adopted a position on the 'Made in Europe' rules in the Industrial Accelerator Act, by 106 votes to 54. EU and EFTA firms qualify automatically, the UK is included for vehicles, and Japan and South Korea for components other than batteries.",
-        "Because the rules focus on where things are made rather than who owns the plant, Fraunhofer expects them to help fill European cell plants but not to reduce dependence on Asian technology. That depends on PowerCo, ACC and Verkor ramping up."
+        "Fraunhofer ISI traced the battery cells in EVs from 20 brands in nine car groups, about 1.8 million registrations in 2025 and roughly 70% of Europe's EV market. South Korean suppliers delivered 57% of cells and Chinese suppliers 37%, with Japan and Europe at just under 2% each. Volkswagen and Ford rely mostly on Korean cells, while Stellantis, Volvo Cars with Polestar, and Mercedes-Benz use mostly Chinese cells. About 58% of the cells were produced in European plants.",
+        "The same day, three European Parliament committees adopted a position on the 'Made in Europe' rules in the Industrial Accelerator Act, by 106 votes to 54. EU and EFTA companies qualify automatically, the UK is included for vehicles, and Japan and South Korea for components other than batteries.",
+        "Because the rules look at where things are made rather than who owns the plant, Fraunhofer expects them to fill European cell factories without reducing reliance on Asian technology. That depends on PowerCo, ACC and Verkor scaling up."
       ],
       "links": [
         {
@@ -137,14 +138,33 @@
     {
       "cat": "gen",
       "top": false,
+      "date": "15 Dec",
+      "headline": "Anthropic, OpenAI and Meta jointly expose a Russian firm that used AI to lure men into the war in Ukraine",
+      "why": "It is the first joint takedown report from the three labs, a sign that abuse detection is becoming a cross-platform effort rather than each company working alone.",
+      "source": "AFP via Jamaica Observer",
+      "body": [
+        "Anthropic, OpenAI and Meta said on 15 December that, for the first time, they were jointly exposing a Russian company. According to the three firms, it used AI tools to run a scam that tricked young men into going to fight in Russia's war against Ukraine. The AFP report did not give victim numbers or describe what each company found on its own platform.",
+        "Anthropic said it shared the findings so other platforms can spot similar activity, so governments and civil society get a clearer picture of how such networks work, and to support a coordinated effort to catch future operations early. Several governments, including Jamaica's in November, have warned citizens about job offers linked to the war.",
+        "For product teams, the lesson is that misuse rarely stays on one service. Shared threat reporting between AI providers is starting to look like the information-sharing that security teams have used for years."
+      ],
+      "links": [
+        {
+          "label": "Jamaica Observer (AFP)",
+          "url": "https://www.jamaicaobserver.com/2026/12/15/openai-anthropic-meta-jointly-disrupt-russian-military-recruiting-scam/"
+        }
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
       "date": "14–15 Dec",
-      "headline": "OpenAI posts papers claiming an internal model proved Beal's conjecture, unverified so far",
-      "why": "If it holds up, AI will have settled a famous open maths problem, but the episode is also a lesson in how to read AI research claims.",
+      "headline": "OpenAI posts papers claiming an internal model proved Beal's conjecture, not yet verified",
+      "why": "If it holds, AI will have settled a famous open maths problem, but it is also a lesson in reading AI research claims carefully.",
       "source": "OpenAI on GitHub · i10x",
       "body": [
-        "OpenAI added four manuscripts to its public maths repository on GitHub, dated 14 December, that claim a proof of Beal's conjecture, a number-theory problem posed in 1993 that generalises Fermat's Last Theorem. The work builds on a framework OpenAI calls arithmetic tensor geometry, published days earlier, and also claims to settle a related conjecture on consecutive powerful numbers. Coverage says the proof came from an unreleased internal model, and a Lean formal proof was also posted.",
-        "There was no formal announcement, and the claim has not been peer reviewed. Reports on independent checks of the Lean proof conflict, and OpenAI's own notes say the formal proof differs from the written one, so both need checking. The 1 million dollar Beal Prize requires a peer-reviewed proof.",
-        "For engineering readers, the interesting part is the method: formal verification tools like Lean are becoming the way to trust AI-generated reasoning. The same approach is starting to appear in software and protocol verification."
+        "OpenAI added four manuscripts dated 14 December to its public maths repository on GitHub, claiming a proof of Beal's conjecture, a 1993 number-theory problem that generalises Fermat's Last Theorem. The work builds on a framework OpenAI calls arithmetic tensor geometry and also claims to settle a related conjecture on consecutive powerful numbers. Coverage says the proof came from an unreleased internal model, and a formal proof in the Lean language was posted too.",
+        "There was no formal announcement and no peer review. Reports on independent checks of the Lean proof conflict, and OpenAI's own notes say the formal and written proofs differ, so both need checking. The 1 million dollar Beal Prize requires a peer-reviewed proof.",
+        "For engineers, the method matters more than the headline: formal verification tools like Lean are becoming the way to trust AI-generated reasoning, and the same approach is spreading to software and protocol verification."
       ],
       "links": [
         {
@@ -162,12 +182,12 @@
       "top": false,
       "date": "14 Dec",
       "headline": "Cloudflare signs an 8.6 billion dollar, seven-year CPU deal with an unnamed US AI company",
-      "why": "It shows agent workloads driving demand for ordinary CPUs, not just GPUs, which affects where and how agent-based products will run.",
+      "why": "Agent workloads are driving demand for ordinary CPUs as well as GPUs, which affects where and how agent-based products will run.",
       "source": "Cloudflare SEC filing",
       "body": [
-        "Cloudflare disclosed on 14 December a seven-year agreement worth more than 8.6 billion dollars with what it calls a leading US-based AI company. It consists of a 7.9 billion dollar contract for CPU compute infrastructure plus more than 750 million dollars in cloud services. It is Cloudflare's first deal reserving hardware for a single customer.",
-        "Cloudflare expects about 45% of the capacity to be online by the end of Q2 2027 and all of it by the end of 2027, with around 2.3 billion dollars in extra capital spending funded from its balance sheet. The company argues that AI agents will soon outnumber people online and that running agent workflows needs large amounts of CPU. CEO Matthew Prince said its server design suits some of the densest compute available.",
-        "For product strategists, the deal follows similar CPU-heavy contracts between AI labs and Akamai. Compute for agents is spreading to edge networks, which could lower latency for agent features in web products."
+        "Cloudflare disclosed on 14 December a seven-year agreement worth more than 8.6 billion dollars with what it calls a leading US-based AI company. It combines a 7.9 billion dollar contract for CPU compute with more than 750 million dollars of cloud services, and it is Cloudflare's first hardware reservation for a single customer. The company also raised its 2026 revenue guidance slightly.",
+        "Cloudflare expects about 45% of the capacity online by the end of the second quarter of 2027 and all of it by year-end, with about 2.3 billion dollars of extra capital spending from its own balance sheet. It argues that AI agents will soon outnumber people online and that running agent workflows needs a lot of CPU.",
+        "For product strategists, the deal follows similar CPU-heavy contracts between AI labs and Akamai. Agent compute is moving out to edge networks, which could cut latency for agent features in web products."
       ],
       "links": [
         {
@@ -181,12 +201,12 @@
       "top": false,
       "date": "15 Dec",
       "headline": "Google releases Gemini Decision 2, a model that scores choices instead of writing text",
-      "why": "Cheap, fast classification and routing models let product teams add AI judgments to everyday flows without paying for full text generation.",
+      "why": "Cheap, fast classification and routing lets product teams add AI judgements to everyday flows without paying for full text generation.",
       "source": "Google",
       "body": [
-        "Google released Gemini Decision 2 on 15 December. Instead of generating text, the model takes text, images, audio, video or PDFs plus a fixed set of questions, and returns a probability score for each option in one step. Google reports end-to-end latency of 120 to 170 milliseconds and pricing of 0.10 dollars per million input tokens, with no charge for output.",
-        "It is available in Google AI Studio through the Gemini Decisions API and in public preview for Gemini business customers on Google Cloud, with support for LangChain, Vercel and LiteLLM. Requests can include up to 256,000 tokens. Google says YouTube uses it for content-quality signals and Google Shopping for picking offers.",
-        "Typical uses are routing user requests, choosing tools in agent flows, grading content, checking screen states in images or video, and ranking products. For PMs, this kind of model makes AI checks cheap enough to run on every interaction. Benchmark claims are vendor-reported."
+        "Google released Gemini Decision 2 on 15 December. Rather than generating text, it takes text, images, audio, video or PDFs plus a fixed set of options and returns a probability for each in a single step. Google reports end-to-end latency of 120 to 170 milliseconds and a price of 0.10 dollars per million input tokens, with output free.",
+        "It is available in Google AI Studio through the Gemini Decisions API and in public preview on Google Cloud, with support for LangChain, Vercel and LiteLLM. Requests can be up to 256,000 tokens. Google says YouTube uses it for content-quality signals and Google Shopping for picking offers.",
+        "Typical uses include routing requests, choosing tools in agent flows, grading content, checking screen states and ranking products. For PMs, it makes an AI check cheap enough to run on every interaction. Performance claims are vendor-reported."
       ],
       "links": [
         {
@@ -200,12 +220,12 @@
       "top": false,
       "date": "14 Dec",
       "headline": "Claude can now build custom home-screen widgets from a plain-language request",
-      "why": "Generated, personal UI on the phone home screen is a new AI-native pattern that designers will want to study and learn from.",
+      "why": "Generated, personal UI on the phone home screen is a new AI-native pattern worth studying for anyone designing mobile products.",
       "source": "Claude",
       "body": [
-        "Anthropic launched a beta that lets users describe a widget in plain language and have Claude build it for the home screen on iPhone, iPad or Android. Widgets can draw on one connected app or approved websites, for example meeting notes or launch tasks, and users can ask Claude to change them later. The feature is available on the Pro, Max and Ultra plans and needs iOS 26.4 or Android 12 or later.",
-        "Widgets refresh roughly every 15 to 60 minutes even when the app is closed, and updates pause if the app is not opened for seven days. Building widgets and their background requests count against plan usage. Android adds scrollable lists, typing into widgets and colours matched to the wallpaper. Widgets cannot be shared yet, and most health and finance connectors are not supported.",
-        "For UX teams, this moves generative UI from inside a chat window to the operating system surface. It raises the same questions as other generated interfaces: consistency, accessibility and how to fix one that is wrong."
+        "Anthropic launched a beta on 14 December that lets users describe a widget in plain language and have Claude build it for the home screen on iPhone, iPad or Android. Widgets can pull from a connected app or approved websites, such as meeting notes or launch tasks, and can be changed later by asking. It is available on Pro, Max and Ultra plans and needs iOS 26.4 or Android 12 or later.",
+        "Widgets refresh roughly every 15 to 60 minutes even with the app closed, and pause if the app is not opened for seven days. Building them and their background requests count against plan usage. Android adds scrollable lists, typing into widgets and wallpaper-matched colours. Sharing is not yet possible, and most health and finance connectors are not supported.",
+        "This moves generative UI from inside a chat window onto the operating system itself, raising familiar questions about consistency, accessibility and how users fix a widget that is wrong."
       ],
       "links": [
         {
@@ -219,12 +239,12 @@
       "top": false,
       "date": "15 Dec",
       "headline": "Google DeepMind's Lyria 4 plans a song before generating it and edits single sections or instruments",
-      "why": "Editable, section-level control is becoming the expected pattern in generative creative tools, replacing one-shot generation.",
+      "why": "Section-level editing is becoming the expected pattern in generative creative tools, replacing one-shot generation.",
       "source": "Google DeepMind",
       "body": [
-        "Google DeepMind released Lyria 4 on 15 December. The music model first drafts a timestamped outline with tempo, instruments and lyrics, then generates tracks from 45 seconds to five minutes at 48 kHz. Users can upload a hummed melody, a single stem or a style clip as reference, edit specific sections or lyrics without regenerating the whole track, swap instruments, switch genre, and translate a song between six languages.",
-        "It is available now in Google Flow Music and through the Gemini API and AI Studio, where uploads are limited to instrumentals for now. It is in early preview in the Gemini app for AI Ultra subscribers and is coming to YouTube Shorts. Every track carries a SynthID audio watermark that can be checked in the Gemini app.",
-        "For product designers, the interaction model is the point: plan, generate, then edit specific parts. That sequence is spreading across image, video and interface tools. Questions about training data and artist pay remain open."
+        "Google DeepMind released Lyria 4 on 15 December. The music model first drafts a timestamped plan with tempo, instruments and lyrics, then generates tracks from 45 seconds to five minutes at 48 kHz. Users can upload a hummed melody, a stem or a style clip as reference, edit specific sections or lyrics without regenerating the whole song, swap instruments, change genre and translate lyrics between six languages.",
+        "It is available in Google Flow Music and through the Gemini API and AI Studio, where uploads are limited to instrumentals for now, and in early preview in the Gemini app for AI Ultra subscribers. Every track carries a SynthID audio watermark.",
+        "For product designers, the interaction model is the story: plan, generate, then edit parts. That sequence is spreading across image, video and interface tools. Questions about training data and artist pay remain open."
       ],
       "links": [
         {
@@ -241,9 +261,9 @@
       "why": "Using AI to keep design rationale and reuse approved parts is a practical step for any hardware team fighting engineering changes and part sprawl.",
       "source": "CoLab via Business Wire",
       "body": [
-        "CoLab, a Canadian company that makes AI software for mechanical engineering teams, said on 15 December that CAE has selected its platform for its hardware engineering teams. CAE builds flight simulators and training systems for aviation and defence. The team will use CoLab to record design feedback, decisions and the reasons behind them in one place.",
-        "The goals are to bring expert knowledge in earlier, cut downstream engineering changes and reuse proven components. The two companies are also exploring AI that suggests previously approved parts during design to reduce component proliferation. The deployment includes access controls for defence data, and CoLab holds ISO/IEC 42001 certification for AI management and a FedRAMP High environment.",
-        "The same problem exists at vehicle OEMs and bearing suppliers: decisions spread across CAD, mail and review meetings, and the same part gets redesigned. Tools that turn review history into searchable data are one of the less flashy but more useful uses of AI in engineering. No performance figures were given."
+        "CoLab, a Canadian maker of AI software for mechanical engineering teams, said on 15 December that CAE has chosen its platform for its hardware engineering teams. CAE builds flight simulators and training systems for aviation and defence. Its engineers will use CoLab to record design feedback, decisions and the reasoning behind them in one place.",
+        "The aims are to bring expert input in earlier, reduce late engineering changes and reuse proven components. The companies are also exploring AI that suggests previously approved parts during design to curb part proliferation. CoLab holds ISO/IEC 42001 certification for AI management and offers a FedRAMP High environment for defence data.",
+        "Vehicle OEMs and bearing suppliers face the same problem: decisions scattered across CAD, email and review meetings, and the same part redesigned twice. Turning review history into searchable data is one of the quieter but more useful uses of AI in engineering. No performance figures were given."
       ],
       "links": [
         {
@@ -321,6 +341,10 @@
       "url": "https://www.electrive.com/2026/12/15/eu-parliament-committees-refine-made-in-europe-rules/"
     },
     {
+      "label": "Jamaica Observer (AFP) – OpenAI, Anthropic and Meta jointly disrupt Russian military recruiting scam (15 Dec)",
+      "url": "https://www.jamaicaobserver.com/2026/12/15/openai-anthropic-meta-jointly-disrupt-russian-military-recruiting-scam/"
+    },
+    {
       "label": "OpenAI – math repository history (14 Dec)",
       "url": "https://github.com/openai/math/blob/main/history.md"
     },
@@ -353,5 +377,5 @@
       "url": "https://www.electrive.com/2026/12/15/uk-government-could-reduce-2030-ev-sales-target-by-30-per-cent/"
     }
   ],
-  "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
+  "note": "All summaries are paraphrased. Benchmark and performance figures are vendor-reported."
 }
