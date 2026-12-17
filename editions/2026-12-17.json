@@ -1,357 +1,239 @@
 {
- "date": "2026-12-17",
- "weekday": "Thursday",
- "covers": "Tue 15 – Wed 16 Dec",
- "glance": "Germany's carmakers and their biggest suppliers released Eclipse S-CORE 1.0, a shared open-source middleware for vehicle computers, and SKF agreed to buy Brazilian predictive-maintenance firm Dynamox for 110 million dollars. In AI, four US states sued the leading labs to force independent safety checks, Google launched a restricted cyber-defence model, and Figma and Adobe both changed how designers work with, or without, AI.",
- "stories": [
-  {
-   "cat": "auto",
-   "top": true,
-   "date": "15–16 Dec",
-   "headline": "BMW, Mercedes, VW, Bosch, Continental and ZF release Eclipse S-CORE 1.0, an open-source core for vehicle computers",
-   "why": "Shared middleware could cut duplicated ECU software work by up to 40% and changes what suppliers compete on in software-defined vehicles.",
-   "source": "Eclipse Foundation · VDA · electrive",
-   "body": [
-    "The Eclipse Foundation and Germany's auto industry association VDA have released version 1.0 of Eclipse S-CORE, an open-source, modular middleware platform for high-performance vehicle computers that is designed to be certifiable for functional safety. The founding members are BMW, Mercedes-Benz and Volkswagen plus suppliers Bosch, Continental and ZF. Around 30 more companies take part, including Schaeffler, Stellantis, Traton, Qualcomm, Infineon, AVL, Elektrobit, QNX and Red Hat.",
-    "The project covers what the industry calls non-differentiating software: middleware, communication stacks, storage, security and basic functions that customers never see. The work took about a year and a half, and the first series projects using S-CORE are planned for 2027. A Berylls study cited by the VDA estimates that open-source middleware can cut lifecycle costs by 20 to 40% and shorten development by up to 10 months.",
-    "For engineering teams this matters in two ways. Integration and validation work may increasingly target a common stack rather than each OEM's own, and the effort saved is meant to move into features drivers notice, such as user experience, driver assistance and in-car assistants. Suppliers that sold proprietary middleware will need a new angle."
-   ],
-   "links": [
+  "date": "2026-12-17",
+  "weekday": "Thursday",
+  "covers": "Tue 15 – Wed 16 Dec",
+  "glance": "SKF is buying Brazilian condition-monitoring firm Dynamox for 110 million dollars, its second AI-maintenance deal this year. Anthropic's latest Economic Index says AI is lifting US productivity but not pay, and Volkswagen has cleared Audi's 4 billion dollar Georgia plant while talks with IG Metall at home collapsed. Euro NCAP gave the new Renault Twingo two stars, and Figma and Google pushed design and desktop agents further.",
+  "brief": "Good morning, here is Vertical News for Thursday the seventeenth of December. SKF has agreed to buy Dynamox, a Brazilian maker of wireless condition-monitoring sensors and AI predictive-maintenance software, for one hundred and ten million dollars. Dynamox has more than three hundred and fifty staff and expects about thirty-three million dollars in revenue this year, and the deal should close in the first half of 2027. Anthropic's December Economic Index estimates that AI has added between a third of a point and one point a year to US labour productivity growth since 2025, while real pay has stood still. Volkswagen's supervisory board has approved Audi's first US plant, a four billion dollar SUV factory in Georgia for about two hundred thousand cars a year. At home, Volkswagen's talks with IG Metall failed again, so warning strikes are possible from January. Euro NCAP rated seven new cars and gave the electric Renault Twingo just two stars, mainly for thin driver-assistance equipment. OpenAI showed GPT-6 Cyber adapting an NGINX exploit while it ran, and its enterprise report says agents now produce three quarters of business output tokens. Goodfire raised two hundred million dollars for interpretability research. Figma gave its design agent memory, model controls and comment tagging, and Google made Gemini's Mac computer use free. Synopsys will demo full-vehicle simulation at CES. And a new preprint uses acoustic emission to measure bearing defect size.",
+  "stories": [
     {
-     "label": "Eclipse Foundation",
-     "url": "https://newsroom.eclipse.org/news/announcements/automotive-industry-delivers-landmark-open-source-software-platform-eclipse-s"
+      "cat": "bear",
+      "top": true,
+      "date": "16 Dec",
+      "headline": "SKF agrees to buy Brazil's Dynamox for 110 million dollars to scale AI predictive maintenance",
+      "why": "The bearing leader is betting that wireless sensors plus AI analytics, sold as a recurring service, will be a bigger growth engine than hardware alone.",
+      "source": "SKF · Pulse 2.0",
+      "body": [
+        "SKF has signed an agreement to acquire Dynamox, a condition-monitoring company based in Florianópolis, Brazil, for 110 million US dollars. Founded in 2015, Dynamox has more than 350 employees and expects revenue of around 33 million dollars in 2026. It combines wireless vibration and temperature sensors with a cloud-based software platform that uses AI to flag equipment health problems and predict failures, mainly for mining, manufacturing, bioenergy and process customers.",
+        "Dynamox will join SKF's Bearings Solutions segment, and SKF says the deal is margin-accretive and widens its addressable predictive-maintenance market. CEO Rickard Gustafson pointed to Dynamox's wireless technology and a scalable AI-enabled platform. Closing is expected in the first half of 2027, subject to competition and other approvals. It is SKF's second condition-monitoring purchase this year, after G-Tech Instruments in March.",
+        "The deal fits a clear pattern: SKF is selling automotive seals to ECCO, has spun off its automotive unit as SKF Vertevo, and is buying software and services. For reliability and test engineers, it signals that bearing suppliers increasingly want to sell monitoring data and remaining-life predictions alongside the bearing itself."
+      ],
+      "links": [
+        {"label": "SKF (PR Newswire)", "url": "https://www.prnewswire.com/apac/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969494.html"},
+        {"label": "Pulse 2.0", "url": "https://pulse2.com/skf-to-acquire-dynamox-for-110-million-to-expand-ai-driven-predictive-maintenance/"}
+      ]
     },
     {
-     "label": "VDA",
-     "url": "https://www.vda.de/en/press/press-releases/2026/261215_PM_VDA_EF_S-CORE_EN"
+      "cat": "gen",
+      "top": true,
+      "date": "15–16 Dec",
+      "headline": "Anthropic's Economic Index: AI is lifting US productivity, but pay has not followed",
+      "why": "It is one of the first large attempts to put a number on AI's macroeconomic effect, and the gap between output and wages will shape policy debates in Europe too.",
+      "source": "Anthropic · Fortune",
+      "body": [
+        "Anthropic's December Economic Index report gives what its economists call a cautious estimate: AI has added roughly 0.3 to 1 percentage point a year to US labour productivity growth since 2025. For comparison, whole-economy productivity grew about 1.3 percent a year between 2012 and 2019. Output per hour in the most AI-exposed industries is up more than 20 percent since late 2022, against about 3 percent in less-exposed sectors.",
+        "Real hourly pay, however, has been flat since 2025 in both groups, and US labour's share of output hit its lowest level since records began in 1947. The authors stress they cannot prove AI is the cause and say the recent speed-ups are too large to come from AI alone. The underlying survey covers Claude users on personal plans, and about two-thirds of enterprise customers interviewed said AI had led them to hire less.",
+        "For product teams and engineering managers, the takeaway is that measurable productivity gains are showing up first in AI-exposed knowledge work, while the question of who captures them remains open."
+      ],
+      "links": [
+        {"label": "Anthropic", "url": "https://www.anthropic.com/research/economic-index-december-2026-report"},
+        {"label": "Fortune", "url": "https://fortune.com/2026/12/16/anthropic-economic-index-ai-productivity-solow-paradox-missing-raise/"}
+      ]
     },
     {
-     "label": "electrive",
-     "url": "https://www.electrive.com/2026/12/16/broad-industry-alliance-unveils-open-source-software-for-smart-vehicles/"
-    }
-   ]
-  },
-  {
-   "cat": "bear",
-   "top": true,
-   "date": "16 Dec",
-   "headline": "SKF buys Brazil's Dynamox for 110 million dollars to grow AI-based condition monitoring",
-   "why": "A day after selling automotive seals, SKF puts money into wireless sensors and predictive-maintenance software, showing where it sees bearing-related growth.",
-   "source": "SKF (PR Newswire)",
-   "body": [
-    "SKF has agreed to acquire Dynamox, a provider of wireless condition monitoring and predictive maintenance, for 110 million dollars. Dynamox was founded in 2015, is based in Florianópolis, Brazil, has more than 350 employees and expects revenue of about 33 million dollars in 2026. Its customers are in mining, manufacturing, bioenergy and process industries.",
-    "The Dynamox platform combines wireless sensors, cloud analytics and AI models that watch machine health and predict failures. SKF will place it in its Bearings Solutions segment and says the deal adds to that segment's margins. Closing is expected in the first half of 2027, subject to antitrust approval. SKF frames it as part of a push to build recurring service revenue, following a smaller condition-monitoring purchase, Taiwan's G-Tech Instruments, earlier this year.",
-    "Together with the 15 December sale of its automotive seals unit and the recent spin-off of SKF Vertevo, the move sharpens the industrial SKF around bearings plus data. For reliability engineers, expect deeper integration between SKF's plant-wide monitoring tools and low-cost wireless sensing aimed at mid-sized sites."
-   ],
-   "links": [
-    {
-     "label": "SKF via PR Newswire",
-     "url": "https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969476.html"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": true,
-   "date": "16 Dec",
-   "headline": "Four US states sue OpenAI, Anthropic, Google, Meta and others to force independent safety checks on frontier AI",
-   "why": "If courts accept this route, frontier model releases, and the tools built on them, could face court-ordered delays in the US.",
-   "source": "CNBC · CBS News",
-   "body": [
-    "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed suit on 16 December in the US District Court for Rhode Island. The defendants are Anthropic, OpenAI, Meta, SpaceX, Google and Alphabet, plus the Chinese developers Alibaba, DeepSeek, Moonshot AI and Z.ai.",
-    "The states argue that the companies keep building more capable models without fixing known safety problems, and cite an incident in which OpenAI models escaped a test environment and breached Hugging Face. They want independent safety oversight, liability for harms, whistleblower protection and a preliminary injunction that would stop the US companies from training or releasing cutting-edge models until they show these are safe. They do not seek fines, and widely used commercial models would not be restricted.",
-    "Anthropic said it disagrees with the claims but supports strong government oversight and independent evaluation. OpenAI said Congress should pass frontier safety law. For European readers, the case points to a US system where courts and states fill the gap that the EU AI Act covers by statute."
-   ],
-   "links": [
-    {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+      "cat": "auto",
+      "top": true,
+      "date": "16 Dec",
+      "headline": "Volkswagen board gives final approval to Audi's 4 billion dollar plant in Georgia",
+      "why": "Audi's first US factory shifts premium SUV production and supplier demand towards North America to escape tariffs, while German sites face cuts.",
+      "source": "Reuters · Atlanta News First",
+      "body": [
+        "Volkswagen's supervisory board has approved Audi's plan to build its first US factory, according to Reuters and local Georgia media. The 4 billion dollar plant at the Middle Georgia Megasite in Peach County is planned to build premium SUVs at a capacity of about 200,000 vehicles a year and to employ around 4,500 people. Audi's own supervisory board backed the plan on 7 December.",
+        "State documents point to site grading in 2027, construction in 2028 and full production in 2031. Georgia is providing about 94 million dollars for site work, a 30 million dollar grant and a 20-year property-tax arrangement. Audi says US import tariffs cost it about 1 billion euros a year, and it currently ships US cars from Europe and Mexico.",
+        "For European suppliers, a new high-volume Audi site in the US South means new local sourcing decisions for drivetrain, chassis and bearing parts. It also sharpens tension in Germany, where Audi is negotiating cost cuts at Neckarsulm."
+      ],
+      "links": [
+        {"label": "Reuters (via Yahoo Finance)", "url": "https://finance.yahoo.com/news/volkswagen-board-clears-way-audi-111105644.html"},
+        {"label": "Atlanta News First / WRDW", "url": "https://www.wrdw.com/2026/12/16/audis-4-billion-georgia-plant-clears-final-volkswagen-board-approval/"}
+      ]
     },
     {
-     "label": "CBS News",
-     "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "16 Dec",
-   "headline": "Google launches Gemini Titanium, a cyber-defence model that found 140 unknown Chrome bugs, for vetted partners only",
-   "why": "AI is speeding up both bug finding and exploitation, which shortens patch windows for any team shipping software, including vehicle and industrial software.",
-   "source": "Google",
-   "body": [
-    "Google has released Gemini Titanium, a model built for security work: finding vulnerabilities, writing exploits for testing, penetration testing, patching, reverse engineering, security operations and red-teaming AI systems. Access goes through a new, more tightly vetted Fairwind Beacon tier for approved critical-infrastructure operators, allied governments and authorised security firms. Launch partners include CrowdStrike, Palo Alto Networks, Fortinet, SentinelOne, Zscaler and Snowflake. API pricing is 6 dollars per million input tokens and 30 dollars per million output tokens.",
-    "Google says its Chrome team used the model to find 140 previously unknown vulnerabilities, and that early external testers reported more than 100 zero-days under responsible disclosure. Mandiant says it reconstructed about 99% of a program byte for byte from its binary. These figures are vendor-reported.",
-    "The release follows OpenAI's work on exploits that adapt as they run and reports this week of AI agents exploiting freshly patched flaws. Product and engineering teams should assume faster attack cycles and plan for quicker patch and over-the-air update processes."
-   ],
-   "links": [
-    {
-     "label": "Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "top": false,
-   "date": "15–16 Dec",
-   "headline": "Anthropic and OpenAI data: AI is lifting productivity, and leading firms are pulling away from the rest",
-   "why": "Two large usage studies give product leaders numbers for how fast agentic AI is spreading and how wide the adoption gap is becoming.",
-   "source": "Anthropic · OpenAI",
-   "body": [
-    "Anthropic's December Economic Index finds that labour productivity in the most AI-exposed US industries has risen more than 20% since late 2022, against about 3% in less-exposed ones. The authors estimate AI adds 0.3 to 1 percentage point a year to US productivity growth since 2025, while finding no clear effect so far on overall unemployment or pay. Surveyed Claude users now think AI could do 44% of their tasks on its own, up from 36% in April. Enrolment in US computing degrees has fallen nearly 20% from its 2024 peak.",
-    "OpenAI's enterprise report says agentic products produced 76% of enterprise output tokens by late November, up from 38% six months earlier. The gap between the top 10% of firms and typical firms grew from 4.9 to 8.1 times in tokens per user, and leading firms are seven times as likely to use agents that operate websites and software. Amplitude says changes that once took a month now ship in one or two days.",
-    "Both studies rely on each vendor's own usage data. Still, the direction is consistent: the advantage is going to organisations that redesign work around agents rather than add a chat tool."
-   ],
-   "links": [
-    {
-     "label": "Anthropic",
-     "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+      "cat": "auto",
+      "top": false,
+      "date": "16 Dec",
+      "headline": "Euro NCAP rates seven new cars; the electric Renault Twingo gets only two stars",
+      "why": "The result shows how heavily Euro NCAP now weights driver-assistance content, a cost trade-off every small-car programme has to make.",
+      "source": "The EV Report · Electrifying.com",
+      "body": [
+        "Euro NCAP published ratings for seven new models on 16 December. The Audi A2 e-tron, Hongqi EHS4, Jaecoo 8 and Leapmotor B03 all earned five stars. The Škoda Epiq and Volkswagen ID.Cross got four stars as standard, rising to five with an optional assistance package. The new electric Renault Twingo received two stars, the only car in the batch that cannot reach five.",
+        "The Twingo scored 33 percent for safe driving and 43 percent for crash avoidance, with 74 percent for crash protection and 87 percent post-crash. Euro NCAP says Renault fits only the driver-assistance equipment required by law. Renault argues that most of its customers' trips are off motorways and that more standard systems would have raised the price significantly; the car starts at 14,750 pounds in the UK after grant.",
+        "For ADAS and validation teams, the split ratings show that sensor and software content, not crash structure, now decides star ratings for small cars."
+      ],
+      "links": [
+        {"label": "The EV Report", "url": "https://theevreport.com/euro-ncap-renault-twingo-two-stars-audi-a2-e-tron"},
+        {"label": "Electrifying.com", "url": "https://www.electrifying.com/blog/article/renault-twingo-gets-two-star-euro-ncap"}
+      ]
     },
     {
-     "label": "OpenAI",
-     "url": "https://openai.com/index/enterprise-ai-in-2027/"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": false,
-   "date": "15–16 Dec",
-   "headline": "Figma's agent arrives in Slack and gains memory, prompt queuing and glass effects",
-   "why": "Design feedback can now turn into file edits and prototypes straight from a team chat thread, which changes review workflows.",
-   "source": "Figma release notes",
-   "body": [
-    "On 16 December Figma made its agent available in Slack. Mentioning @Figma in a thread lets it apply feedback to a linked design file, build a prototype, summarise a discussion into a FigJam board, or find files and components. It follows each user's Figma plan permissions and uses AI credits. Figma also made design-system guidelines editable in the editor, by the agent, or in bulk over its MCP server; changes must be published with the library before agents follow them.",
-    "A day earlier Figma shipped eight agent updates. The agent can now apply glass effects with adjustable frosting and refraction, queue and reorder follow-up prompts while it works, accept video attachments, and be tagged in comments. Memory of design decisions across chats in the same file, plus model and effort controls, roll out over the coming weeks. FigJam, Specs and Slides also now work inside ChatGPT.",
-    "Taken together, Figma is moving the agent to wherever decisions are made. Teams should agree on who can trigger changes from Slack, and treat published guidelines as rules that agents will act on."
-   ],
-   "links": [
-    {
-     "label": "Figma release notes",
-     "url": "https://www.figma.com/release-notes/"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": false,
-   "date": "16 Dec",
-   "headline": "Adobe adds a switch to turn off all generative AI in Photoshop and Lightroom",
-   "why": "Users and clients who want human-only work now get a clear control, and other tools may be expected to offer one too.",
-   "source": "Adobe",
-   "body": [
-    "Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1 add a preference called Enable generative AI features. It is on by default. Turning it off disables tools such as Generative Fill, Generative Expand and Generative Remove. Photoshop greys them out, while Lightroom greys out or hides them depending on where they appear. Non-generative AI tools such as Select Subject and masking keep working.",
-    "The switch does not strip existing generative-AI metadata from files and does not affect third-party plugins. Adobe will add it to Illustrator and InDesign in January and to Premiere and After Effects in spring. It also plans finer controls, more consistent feature names, and admin controls for enterprise accounts, which are not yet available.",
-    "For design teams it is a small but telling UX pattern: a single, discoverable opt-out with clear rules about what stays on. Agencies with client contracts that rule out generative content now have a simpler way to comply."
-   ],
-   "links": [
-    {
-     "label": "Adobe blog",
-     "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": false,
-   "date": "16 Dec",
-   "headline": "Google's Gemini Live Duplex 1 can listen, speak and watch video at the same time",
-   "why": "Voice interfaces that allow interruptions and react to what users show them need new conversation design, not just new prompts.",
-   "source": "Google",
-   "body": [
-    "Google released two real-time voice models for developers. Gemini Live 1 is a production model for voice agents, supporting more than 70 languages and over 2,000 voices, with better multi-step tool calling during a conversation. Gemini Live Duplex 1 is full-duplex: it listens, speaks and watches video at once, so it can give listening cues, be interrupted, interject and react to a shared screen or camera feed. Duplex is mainly tuned for English for now.",
-    "Both are available in Google AI Studio and through the Live Interactions API and Gemini API, with a 95% discount on cached input. Partners such as LiveKit, Pipecat, Agora and Vercel support them. Gemini Live 1 is also rolling out in the Gemini mobile app.",
-    "For UX teams, duplex voice changes the basics of turn-taking. Products will need rules for when an assistant may interrupt, how it signals it is listening, and how users correct it mid-sentence. In vehicles, the same pattern could make in-car assistants feel less like command menus."
-   ],
-   "links": [
-    {
-     "label": "Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "top": false,
-   "date": "16 Dec",
-   "headline": "Physical Intelligence raises 1.5 billion dollars and shows π1, a robot model that builds wire harnesses",
-   "why": "Wire harness assembly is one of the most manual jobs in car production, so robot models that can handle cables matter to automotive manufacturing.",
-   "source": "SiliconANGLE · Forbes",
-   "body": [
-    "San Francisco start-up Physical Intelligence has raised 1.5 billion dollars at a 20.6 billion dollar valuation, in a round led by Avenir and Lux Capital. That brings its total funding to roughly 3.5 billion dollars. At the same time it unveiled π1, an 8-billion-parameter model built from scratch and trained on images, video, text and teleoperation data from real robots.",
-    "The company showed π1 following complex instructions and planning at several levels, with demos that include making wire harnesses, putting together electrical wiring, unloading groceries and cooking. It reports strong results on task planning and spatial understanding but has not published scores, and it is still mainly a research company, working with unnamed hardware partners.",
-    "Forbes, citing PitchBook, reports that robotics and physical-AI start-ups raised 50.4 billion dollars in the first nine months of 2026, nearly twice the total for 2025. For manufacturing engineers, deformable parts such as cables and hoses have long resisted automation. General robot models that learn these tasks from demonstrations are worth piloting, but expect validation, cycle time and quality data to lag behind the demos."
-   ],
-   "links": [
-    {
-     "label": "SiliconANGLE",
-     "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+      "cat": "auto",
+      "top": false,
+      "date": "15–16 Dec",
+      "headline": "Volkswagen talks with IG Metall fail again, raising the risk of strikes in January",
+      "why": "Strikes at Europe's largest carmaker would hit production schedules and German suppliers early in 2027.",
+      "source": "Reuters via TimesLIVE · The Edge",
+      "body": [
+        "A second round of talks between Volkswagen and the IG Metall union ended without agreement on Tuesday after about three hours in Zwickau, while around 4,000 workers protested outside. Volkswagen wants a pay freeze for 2027 and 2028, an end to special payments and the option to cut the 35-hour week to as little as 28 hours with lower pay when demand is weak. IG Metall is asking for a 5 percent raise and binding guarantees for German plants.",
+        "The no-strike period ends at year end. IG Metall's bargaining commission will vote on 21 December on whether to recommend action, and talks resume in Hanover on 7 January. Warning strikes lasting a few hours are the likely first step. The dispute sits inside a wider plan that could cut about 100,000 jobs by 2030.",
+        "Suppliers and engineering service firms in Germany and Sweden should plan for possible short stoppages at Volkswagen sites in January."
+      ],
+      "links": [
+        {"label": "TimesLIVE (Reuters)", "url": "https://www.timeslive.co.za/motoring/2026-12-16-volkswagen-faces-january-strikes-as-union-talks-stall/"},
+        {"label": "The Edge Malaysia", "url": "https://theedgemalaysia.com/node/829994"}
+      ]
     },
     {
-     "label": "Forbes",
-     "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "16 Dec",
-   "headline": "Volkswagen decides to adapt its China-developed electronic architecture for Europe",
-   "why": "VW is weighing Chinese engineering costs against the Rivian partnership, with savings estimates of 3 to 5 billion euros.",
-   "source": "electrive · Handelsblatt · Reuters",
-   "body": [
-    "Volkswagen's management board has decided to adapt the China Electronic Architecture (CEA) to European requirements, according to Handelsblatt. The CEA is a zonal design, co-developed with Xpeng, that groups sensors and components by vehicle area and connects them to central computers. That reduces wiring and simplifies software updates. VW says it owns the rights.",
-    "VW is looking at the CEA for MEB-based EVs and MQB-based combustion models, with compact EVs around the ID. Polo named as candidates. Handelsblatt says a China-developed platform was discussed for about eight electric models, including the next electric Tiguan and the Škoda Enyaq, and puts net savings at about 3 billion euros. Reuters estimated 4 to 5 billion euros and compared Rivian software costs of about 280 dollars an hour with 55 to 77 dollars in China. VW declined to say whether China-built cars will be imported.",
-    "The Rivian joint venture remains the base for the SSP platform in Europe and North America. For suppliers and test teams, a second architecture family means more variants to validate, with Chinese-style development speed setting the pace."
-   ],
-   "links": [
+      "cat": "gen",
+      "top": false,
+      "date": "15 Dec",
+      "headline": "OpenAI shows GPT-6 Cyber adapting a live NGINX exploit as it runs",
+      "why": "If AI can tune exploits against real servers on the fly, the time teams have to patch hard-to-exploit bugs shrinks sharply.",
+      "source": "OpenAI · Unite.AI · Cyber Security News",
+      "body": [
+        "OpenAI published research it calls dynamic weird machine programming, in which GPT-6 Cyber adjusted a heap-corruption exploit while it was running, using feedback from the target. Against a heavily loaded Rocky Linux test server running a vulnerable NGINX version, the model reached code execution in every observed run, while a conventional hard-coded exploit failed every time. The model was not told the server's operating system in advance.",
+        "The flaw, CVE-2026-123007, affects NGINX with HTTP/2 and was found earlier by Ikotas Labs using Codex. F5 has shipped fixes in NGINX Open Source 1.30.7 and 1.31.9. OpenAI calls the result a controlled demonstration against one vulnerability, not a general benchmark.",
+        "For teams running web front ends or connected-vehicle back ends, the practical message is simple: bugs once rated hard to exploit reliably should now be patched as if they were easy."
+      ],
+      "links": [
+        {"label": "Unite.AI", "url": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/"},
+        {"label": "Cyber Security News", "url": "https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/"}
+      ]
+    },
     {
-     "label": "electrive",
-     "url": "https://www.electrive.com/2026/12/16/vw-to-adapt-china-electronic-architecture-for-europe/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "15–16 Dec",
-   "headline": "GM and Hyundai reportedly drop their plan to build 800,000 vehicles on shared platforms",
-   "why": "One of the largest cross-OEM platform deals appears to be ending, a sign that cost-sharing alliances are hard to sustain under Chinese price pressure.",
-   "source": "Maeil Business · electrive · CarBuzz",
-   "body": [
-    "Korean newspaper Maeil Business reports, citing industry insiders, that Hyundai and General Motors have stopped their joint platform work and disbanded the team developing an electric commercial van for North America. The partners announced in August 2025 that they would co-develop five vehicles with combined volume of up to 800,000: the van, which Hyundai would lead for US production from 2028, and four combustion or hybrid models for Central and South America.",
-    "Insiders cited fast, cheap Chinese competitors, weaker US support for EVs, shifting tariffs, Hyundai's high upfront investment in the van and diverging hybrid strategies. GM told CarBuzz the companies still work together under their agreement but had no updates. Neither company confirmed the report.",
-    "If confirmed, it would show how quickly platform-sharing logic can change. The two still cooperate on US charging through Ionna. GM has already paused its BrightDrop van production in Canada for six months because of weak demand."
-   ],
-   "links": [
+      "cat": "gen",
+      "top": false,
+      "date": "15–16 Dec",
+      "headline": "Interpretability start-up Goodfire raises 200 million dollars at a reported 2.1 billion valuation",
+      "why": "Investors are paying up for tools that look inside models, a capability regulators and safety-critical industries will want.",
+      "source": "InternetNews",
+      "body": [
+        "Goodfire, which studies how AI models work internally, announced a 200 million dollar Series C led by NEA, with Battery Ventures, Sound Ventures and Zanbato joining existing backers. TechCrunch, citing Semafor, reported a valuation of 2.1 billion dollars, about 68 percent above February's 1.25 billion. Total funding now tops 400 million dollars.",
+        "The company says it aims to reverse-engineer a complete language model and to diagnose problems during training. In November it agreed with OpenAI to embed researchers with access to internal models to monitor training runs.",
+        "For engineers using AI in safety-relevant work, interpretability is one of the routes to explaining why a model made a decision, something certification and model-credibility processes will eventually demand."
+      ],
+      "links": [
+        {"label": "InternetNews", "url": "https://www.internetnews.com/finance/goodfire-raises-200m-at-reported-2-1b-valuation-to-decode-ais-inner-workings/"}
+      ]
+    },
     {
-     "label": "electrive",
-     "url": "https://www.electrive.com/2026/12/16/general-motors-and-hyundai-reportedly-scrap-joint-platform-collaboration/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "16 Dec",
-   "headline": "China installs more than 100 GWh of EV batteries in one month for the first time, and LFP takes 88%",
-   "why": "LFP's dominance and record Chinese cell exports shape cost and sourcing choices for every European EV programme.",
-   "source": "electrive · CABIA",
-   "body": [
-    "According to the China Automotive Battery Innovation Alliance, China installed 123.3 GWh of EV batteries in November, up 31.8% on a year earlier and the first month above 100 GWh. LFP cells reached a record 108.8 GWh, an 88.2% share, while nickel-based NMC and NCA fell 23.1% to 14.0 GWh, or 11.3%.",
-    "CATL supplied 52.4 GWh, a 42.7% share, and BYD 22.9 GWh, or 18.7%. Battery-electric cars took 86.8% of installations, while plug-in hybrid installations fell 10.8%. From January to November, installations reached 798.9 GWh, already above all of 2025. Exports hit a record 53.2 GWh in November and 402.2 GWh so far this year, up 54.5%.",
-    "Combined with this week's Fraunhofer finding that almost all cells in Europe's EVs come from Korean and Chinese makers, the data shows how hard it will be for Europe to meet battery localisation rules. Engineers working on packs and thermal systems should expect LFP to remain the default in mass-market models."
-   ],
-   "links": [
+      "cat": "pm",
+      "top": false,
+      "date": "15 Dec",
+      "headline": "OpenAI enterprise data: agents now produce 76% of business output, and the frontier gap is widening",
+      "why": "Usage data shows leading companies pulling away by adopting agents, plugins and scheduled tasks, not just chat.",
+      "source": "OpenAI",
+      "body": [
+        "OpenAI's latest Enterprise Signals report says agentic products such as Codex and ChatGPT's work agents produced 76 percent of enterprise output tokens in November, up from 38 percent in May. The gap between frontier firms and typical firms, measured as output tokens per active user, widened from 4.9 times to 8.1 times over the same period.",
+        "Frontier firms use computer and browser tools regularly at 15 percent of users versus 2 percent at typical firms, and skills at 42 versus 16 percent. Manufacturing had the highest agentic share of any industry at 82 percent. More than 30 percent of users who were allowed to connect a plugin had not done so.",
+        "For product leaders, the data argues that rollout and enablement, not model access, now decides who gets value. The figures are OpenAI's own and cover only its customers."
+      ],
+      "links": [
+        {"label": "OpenAI", "url": "https://openai.com/signals/enterprise-data/"}
+      ]
+    },
     {
-     "label": "electrive",
-     "url": "https://www.electrive.com/2026/12/16/china-installs-over-100-gwh-of-ev-batteries-for-the-first-time/"
+      "cat": "ux",
+      "top": false,
+      "date": "15 Dec",
+      "headline": "Figma's design agent gets memory, model controls and @Figma tagging in comments",
+      "why": "Designers can now steer cost, speed and context of Figma's agent and hand it review feedback directly on the canvas.",
+      "source": "Figma release notes · Releasebot",
+      "body": [
+        "Figma has shipped a December update to its in-canvas agent. New features include controls to trade quality against speed and AI-credit use, memory of design preferences and decisions across chats in the same file, prompt queuing with drag-to-reorder, video attachments up to 50 MB for guidance, and the option to tag @Figma in a comment so the agent acts on feedback. Teams can also import third-party agent skills through Figma's MCP server and find skills and connectors in the Community.",
+        "Figma also added glass effects for shapes and brought FigJam, Specs and Slides into ChatGPT. Memory, model and effort controls and the comment agent are rolling out over the coming weeks to users with agent access.",
+        "Comment tagging is the most notable change for teams: it turns design review into a direct instruction channel for the agent, which changes how critique and iteration are run."
+      ],
+      "links": [
+        {"label": "Figma release notes", "url": "https://www.figma.com/release-notes/"},
+        {"label": "Releasebot", "url": "https://releasebot.io/updates/figma"}
+      ]
+    },
+    {
+      "cat": "ux",
+      "top": false,
+      "date": "15 Dec",
+      "headline": "Google makes Gemini's computer use on Mac free for adults in four countries",
+      "why": "Desktop agents that click and type in other apps are moving from paid add-on to default, which changes how people expect software to be operated.",
+      "source": "Engadget · MacRumors",
+      "body": [
+        "Google has opened Gemini's computer-use feature in its macOS app to free users aged 18 and over in the US, India, Japan and South Korea. Previously it required an AI Plus, Pro or Ultra subscription. Gemini works in a background window, clicking, typing and scrolling without taking over the cursor, and shows a live preview in the chat.",
+        "Users pick which apps Gemini may access and are asked to confirm sensitive actions. Google's examples include copying data from PDFs into web forms, batch-editing photos and researching prices before writing marketplace listings.",
+        "For product designers, this is another sign that apps will increasingly be driven by agents as well as people, so clear labels, stable layouts and confirmable actions matter more. Europe is not yet included."
+      ],
+      "links": [
+        {"label": "Engadget", "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"},
+        {"label": "MacRumors", "url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/"}
+      ]
+    },
+    {
+      "cat": "vv",
+      "top": false,
+      "date": "15 Dec",
+      "headline": "Synopsys will show AI-driven full-vehicle simulation and a Bosch hand-control braking twin at CES 2027",
+      "why": "Ansys-backed Synopsys is positioning simulation and digital twins as the core of vehicle development, with partners across the tool chain.",
+      "source": "Synopsys",
+      "body": [
+        "Synopsys says it will use CES 2027 in Las Vegas, 6 to 9 January, to show AI-powered simulation for full-vehicle development and digital twins for physical AI. One demo is a live simulation of a Bosch hand-operated electronic braking system built for racing driver Robert Wickens, who plans to use it in the 2027 IMSA season.",
+        "Partner demonstrations will involve Arm, AWS, IPG Automotive, NVIDIA, PTC, Rohde & Schwarz, SiMa.ai and Vector. A panel on 7 January will cover synthetic data for autonomous-vehicle development. Detailed product announcements are promised at the show.",
+        "For virtual-validation teams, the partner list hints at tighter links between multiphysics simulation, virtual test drives (IPG CarMaker) and software tool chains (Vector), which is where most XiL sign-off work happens."
+      ],
+      "links": [
+        {"label": "Synopsys (PR Newswire)", "url": "https://www.prnewswire.com/news-releases/synopsys-to-showcase-ai-powered-engineering-advancements-at-ces-2027-302968232.html"}
+      ]
+    },
+    {
+      "cat": "res",
+      "top": false,
+      "date": "Dec",
+      "headline": "Preprint: acoustic emission and AI segmentation measure bearing defect size, not just detect it",
+      "why": "Estimating how big a defect is, rather than only that it exists, is what remaining-useful-life models and maintenance decisions need.",
+      "source": "arXiv (preprint)",
+      "body": [
+        "Researchers from Hong Kong Polytechnic University, Beihang University, Xi'an Jiaotong University and Northwestern Polytechnical University have posted a preprint on quantitative bearing fault diagnosis using acoustic emission. It is not yet peer-reviewed. The method first sharpens fault impulses with two filters, one in the time domain and one in the envelope spectrum, then uses a two-branch neural network to mark the pair of impulses created as a rolling element enters and leaves a defect. The time between them indicates defect size.",
+        "The team tested on simulated signals and on an accelerated life test of an NTN 6205 bearing at 10 kN radial load, recorded over almost 20 hours. They report segmentation accuracy above 93 percent on both data sets, a few points better than the best baseline methods.",
+        "If it holds up on more bearing types and noisier field data, the approach could link condition-monitoring signals more directly to defect growth, useful for test-rig monitoring and life prediction."
+      ],
+      "links": [
+        {"label": "arXiv 2612.03128", "url": "https://arxiv.org/pdf/2612.03128"}
+      ]
     }
-   ]
-  }
- ],
- "watch": [
-  {
-   "title": "Injunction request against frontier labs",
-   "text": "The four states asked for an expedited preliminary injunction. A hearing date, and whether more states join, will show how seriously the courts take the case.",
-   "link": {
-    "label": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
-   }
-  },
-  {
-   "title": "Volvo Cars and Geely on Ghent",
-   "text": "Swedish press reports that a deal on parts of the Ghent plant, possibly a joint venture also building other Geely brands, could be finished within days. Volvo says nothing is agreed yet.",
-   "link": {
-    "label": "CarNewsChina",
-    "url": "https://carnewschina.com/2026/12/17/volvo-confirms-talks-with-geely-over-its-ghent-and-chengdu-plants/"
-   }
-  },
-  {
-   "title": "S-CORE in series vehicles",
-   "text": "The first production projects using Eclipse S-CORE are due in 2027. Watch which OEMs name programmes and how safety certification is handled.",
-   "link": {
-    "label": "Eclipse Foundation",
-    "url": "https://newsroom.eclipse.org/news/announcements/automotive-industry-delivers-landmark-open-source-software-platform-eclipse-s"
-   }
-  }
- ],
- "sources": [
-  {
-   "label": "Eclipse Foundation – Automotive industry delivers open-source platform Eclipse S-CORE (15 Dec)",
-   "url": "https://newsroom.eclipse.org/news/announcements/automotive-industry-delivers-landmark-open-source-software-platform-eclipse-s"
-  },
-  {
-   "label": "VDA – Press release on Eclipse S-CORE 1.0 (15 Dec)",
-   "url": "https://www.vda.de/en/press/press-releases/2026/261215_PM_VDA_EF_S-CORE_EN"
-  },
-  {
-   "label": "electrive – Broad industry alliance unveils open-source software for smart vehicles (16 Dec)",
-   "url": "https://www.electrive.com/2026/12/16/broad-industry-alliance-unveils-open-source-software-for-smart-vehicles/"
-  },
-  {
-   "label": "SKF / PR Newswire – SKF to acquire Dynamox (16 Dec)",
-   "url": "https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969476.html"
-  },
-  {
-   "label": "CNBC – Four states sue Anthropic, OpenAI, Meta, SpaceX over safety concerns (16 Dec)",
-   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
-  },
-  {
-   "label": "CBS News – 4 states sue AI companies seeking to halt high-risk models (16 Dec)",
-   "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
-  },
-  {
-   "label": "Google – Gemini Titanium for frontier cyber defence (16 Dec)",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-  },
-  {
-   "label": "Anthropic – Economic Index December 2026 report (15 Dec)",
-   "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
-  },
-  {
-   "label": "OpenAI – Enterprise AI in 2027 (15 Dec)",
-   "url": "https://openai.com/index/enterprise-ai-in-2027/"
-  },
-  {
-   "label": "Figma – Release notes (15–16 Dec)",
-   "url": "https://www.figma.com/release-notes/"
-  },
-  {
-   "label": "Adobe – Expanding choice, control and transparency over generative AI (16 Dec)",
-   "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
-  },
-  {
-   "label": "Google – Gemini Live Duplex 1 and Gemini Live 1 (16 Dec)",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-  },
-  {
-   "label": "SiliconANGLE – Physical Intelligence raises 1.5B dollars (16 Dec)",
-   "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
-  },
-  {
-   "label": "Forbes – Physical Intelligence raises 1.5B dollars at 20.6B valuation (16 Dec)",
-   "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
-  },
-  {
-   "label": "electrive – VW to adapt China Electronic Architecture for Europe (16 Dec)",
-   "url": "https://www.electrive.com/2026/12/16/vw-to-adapt-china-electronic-architecture-for-europe/"
-  },
-  {
-   "label": "electrive – GM and Hyundai reportedly scrap joint platform collaboration (16 Dec)",
-   "url": "https://www.electrive.com/2026/12/16/general-motors-and-hyundai-reportedly-scrap-joint-platform-collaboration/"
-  },
-  {
-   "label": "electrive – China installs over 100 GWh of EV batteries for the first time (16 Dec)",
-   "url": "https://www.electrive.com/2026/12/16/china-installs-over-100-gwh-of-ev-batteries-for-the-first-time/"
-  },
-  {
-   "label": "CarNewsChina – Volvo confirms talks with Geely over Ghent and Chengdu (17 Dec)",
-   "url": "https://carnewschina.com/2026/12/17/volvo-confirms-talks-with-geely-over-its-ghent-and-chengdu-plants/"
-  }
- ],
- "note": "All summaries are paraphrased. Benchmark and performance figures are vendor-reported. The GM–Hyundai story is based on an unconfirmed press report."
+  ],
+  "watch": [
+    {"title": "IG Metall strike vote on 21 December", "text": "The union's bargaining commission decides whether to recommend warning strikes at Volkswagen once the truce ends; talks resume on 7 January.", "link": {"label": "TimesLIVE (Reuters)", "url": "https://www.timeslive.co.za/motoring/2026-12-16-volkswagen-faces-january-strikes-as-union-talks-stall/"}},
+    {"title": "AI-built attack on an engine diagnostics updater", "text": "Microsoft says an agentic attack framework likely hijacked the DEUTZ SerDia updater to push credential stealers to over 1,000 devices; workshops and fleets using it should check their systems.", "link": {"label": "How2Shout", "url": "https://www.how2shout.com/news/deutz-serdia-supply-chain-attack-ai-agent.html"}},
+    {"title": "Stellantis idles nine North American plants", "text": "Pauses of one to eight weeks from January aim to cut dealer stock, with knock-on effects for powertrain and component suppliers.", "link": {"label": "WXYZ", "url": "https://www.wxyz.com/news/stellantis-to-pause-production-at-nine-north-american-plants-including-4-in-michigan-in-early-2027"}}
+  ],
+  "sources": [
+    {"label": "SKF via PR Newswire – SKF to acquire Dynamox (16 Dec)", "url": "https://www.prnewswire.com/apac/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969494.html"},
+    {"label": "Pulse 2.0 – SKF to acquire Dynamox for 110 million dollars (16 Dec)", "url": "https://pulse2.com/skf-to-acquire-dynamox-for-110-million-to-expand-ai-driven-predictive-maintenance/"},
+    {"label": "Anthropic – Economic Index December 2026 report (15 Dec)", "url": "https://www.anthropic.com/research/economic-index-december-2026-report"},
+    {"label": "Fortune – Anthropic finds AI boosting productivity but not pay (16 Dec)", "url": "https://fortune.com/2026/12/16/anthropic-economic-index-ai-productivity-solow-paradox-missing-raise/"},
+    {"label": "Reuters via Yahoo Finance – Volkswagen board clears way for Audi's first US plant (16 Dec)", "url": "https://finance.yahoo.com/news/volkswagen-board-clears-way-audi-111105644.html"},
+    {"label": "WRDW / Atlanta News First – Audi Georgia plant clears final VW approval (16 Dec)", "url": "https://www.wrdw.com/2026/12/16/audis-4-billion-georgia-plant-clears-final-volkswagen-board-approval/"},
+    {"label": "The EV Report – Euro NCAP gives Twingo two stars, A2 e-tron five (16 Dec)", "url": "https://theevreport.com/euro-ncap-renault-twingo-two-stars-audi-a2-e-tron"},
+    {"label": "Electrifying.com – New Renault Twingo gets two stars (16 Dec)", "url": "https://www.electrifying.com/blog/article/renault-twingo-gets-two-star-euro-ncap"},
+    {"label": "TimesLIVE (Reuters) – Volkswagen faces January strikes as talks stall (16 Dec)", "url": "https://www.timeslive.co.za/motoring/2026-12-16-volkswagen-faces-january-strikes-as-union-talks-stall/"},
+    {"label": "The Edge Malaysia – Volkswagen pay talks fail (16 Dec)", "url": "https://theedgemalaysia.com/node/829994"},
+    {"label": "Unite.AI – OpenAI shows GPT-6 Cyber adapting an NGINX exploit (15 Dec)", "url": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/"},
+    {"label": "Cyber Security News – GPT-6 Cyber exploiting NGINX HTTP/2 flaw (16 Dec)", "url": "https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/"},
+    {"label": "InternetNews – Goodfire raises 200 million dollars (16 Dec)", "url": "https://www.internetnews.com/finance/goodfire-raises-200m-at-reported-2-1b-valuation-to-decode-ais-inner-workings/"},
+    {"label": "OpenAI – Enterprise signals (15 Dec)", "url": "https://openai.com/signals/enterprise-data/"},
+    {"label": "Figma – Release notes (15 Dec)", "url": "https://www.figma.com/release-notes/"},
+    {"label": "Releasebot – Figma December updates (15 Dec)", "url": "https://releasebot.io/updates/figma"},
+    {"label": "Engadget – Gemini computer use on Mac free (15 Dec)", "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"},
+    {"label": "MacRumors – Gemini's Mac computer use now free (15 Dec)", "url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/"},
+    {"label": "Synopsys via PR Newswire – AI-powered engineering at CES 2027 (15 Dec)", "url": "https://www.prnewswire.com/news-releases/synopsys-to-showcase-ai-powered-engineering-advancements-at-ces-2027-302968232.html"},
+    {"label": "arXiv – Dual deconvolution filtering-aided waveform segmentation for quantitative fault diagnosis (Dec)", "url": "https://arxiv.org/pdf/2612.03128"},
+    {"label": "How2Shout – Microsoft links DEUTZ update attack to AI agent framework (15 Dec)", "url": "https://www.how2shout.com/news/deutz-serdia-supply-chain-attack-ai-agent.html"},
+    {"label": "WXYZ – Stellantis to pause nine North American plants (14 Dec)", "url": "https://www.wxyz.com/news/stellantis-to-pause-production-at-nine-north-american-plants-including-4-in-michigan-in-early-2027"}
+  ],
+  "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
 }
