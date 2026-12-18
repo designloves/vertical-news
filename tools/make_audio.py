@@ -16,6 +16,12 @@ _pipes = {}
 
 def synth(text, wav):
     import numpy as np, soundfile as sf
+    import torch
+    # Newer PyTorch builds dropped torch.jit.script. spaCy loads every installed plugin while misaki builds its
+    # English model, and one of them (curated-transformers) still decorates functions with it, which crashed the
+    # recording from 17 December 2026. We never use TorchScript, so a pass-through decorator is enough.
+    if not hasattr(torch.jit, "script"):
+        torch.jit.script = lambda fn=None, *a, **k: fn if fn is not None else (lambda f: f)
     from kokoro import KPipeline
     lang = VOICE[0]  # 'b' British English, 'a' American English
     pipe = _pipes.get(lang) or _pipes.setdefault(lang, KPipeline(lang_code=lang, repo_id="hexgrad/Kokoro-82M"))

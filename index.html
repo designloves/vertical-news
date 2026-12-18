@@ -479,7 +479,8 @@ footer{margin-top:40px;padding-top:10px;border-top:1px solid var(--rule);text-al
   function refreshFab(){
     if(!fab)return;var it=currentItems(),a=AUDIO[dates[idx]];
     fab.mins=a&&a.duration?Math.max(1,Math.round(a.duration/60)):(it.length?minutes(it):0);
-    fab.wrap.hidden=!hasAudio();   // only editions with a recording get a play buttonif(fab.place)fab.place();updateUI();
+    fab.wrap.hidden=!hasAudio();   // only editions with a recording get a play button
+    if(fab.place)fab.place();updateUI();
   }
   (function(){
     if(!canSpeak&&!window.Audio)return;
@@ -489,7 +490,9 @@ footer{margin-top:40px;padding-top:10px;border-top:1px solid var(--rule);text-al
     var row=el("div","fab-row");row.appendChild(back);row.appendChild(fwd);wrap.appendChild(row);wrap.appendChild(main);wrap.hidden=true;
     // Horizontal position along the bottom edge, 0 = far left, 1 = far right; kept between visits.
     var pos=1;try{var sv=parseFloat(localStorage.getItem("vn-fab-x"));if(sv>=0&&sv<=1)pos=sv;}catch(_){}
-    function place(){var m=16,w=wrap.offsetWidth||64,room=Math.max(0,window.innerWidth-2*m-w);wrap.style.left=(m+room*pos)+"px";}
+    // The wrapper is always the full width of the Back/Forward row (112px), so the skip buttons fit on screen
+    // when they appear; measure that even while the button is hidden.
+    function place(){var m=16,w=wrap.offsetWidth||112,room=Math.max(0,window.innerWidth-2*m-w);wrap.style.left=(m+room*pos)+"px";}
     window.addEventListener("resize",place);
     document.body.appendChild(wrap);place();
     fab={wrap:wrap,main:main,back:back,fwd:fwd,mins:0,place:place};
