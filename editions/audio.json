@@ -340,5 +340,17 @@
     "sha": "1f2c39b746af",
     "duration": 115.0,
     "voice": "bf_emma"
+  },
+  "2026-12-17": {
+    "file": "2026-12-17.mp3",
+    "sha": "14a25f12d7db",
+    "duration": 112.9,
+    "voice": "bf_emma"
+  },
+  "2026-12-18": {
+    "file": "2026-12-18.mp3",
+    "sha": "3ef96bef8d4c",
+    "duration": 120.9,
+    "voice": "bf_emma"
   }
 }
