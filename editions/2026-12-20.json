@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-20",
+ "weekday": "Sunday",
+ "covers": "Fri 18 – Sun 20 Dec",
+ "glance": "Anthropic will block outside users from using Claude for language-model pretraining research, while its own labs stay exempt. Microsoft has pulled its post-quantum encryption deadline forward to the end of 2027 because it fears AI could crack today's cryptography first. Meta shipped a stronger open model that runs on one graphics card, and Mercedes chief Ola Källenius called the coming weeks the most important phase ever for Europe's car industry, just before EU CO2 talks resume.",
+ "stories": [
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "18–19 Dec",
+   "headline": "Anthropic will block Claude users from language-model pretraining research, but exempts its own labs",
+   "why": "Teams that use Claude for ML work need to know which tasks will be refused and quietly routed to an older model.",
+   "source": "Anthropic · The Decoder",
+   "body": [
+    "Anthropic says that from its next Opus model, Claude will refuse requests about pretraining large language models. That covers training data, tokenizers, model architectures, optimizers and scaling work, whatever the model size. Ordinary programming and classic machine learning, such as fraud detection, recommendation systems or financial models, are not affected. Reinforcement learning and GPU kernel work are mostly still allowed for now, but Anthropic says later models may add limits there too.",
+    "The company says it is worried about 'compute multipliers': algorithmic tricks that cut the number of chips needed for a given level of performance. Public models released since November have also been trained to improve more slowly at this kind of work. Unlike a hidden safeguard used in June, which Anthropic now admits was a mistake, the new blocks are visible. In its apps, a blocked request falls back to an older model, and API users can opt in to the same behaviour.",
+    "Anthropic's internal research models are exempt. Critics say this gives the company an advantage over rivals, and that outsiders cannot check whether the safeguards work. Anthropic says it backs binding rules that would apply to every frontier lab, including itself."
+   ],
+   "links": [
+    {
+     "label": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "18 Dec",
+   "headline": "Microsoft moves its post-quantum encryption deadline to the end of 2027, citing AI-assisted code-breaking",
+   "why": "If Microsoft treats AI as a near-term threat to encryption, connected products and vehicle back ends need a migration plan too.",
+   "source": "Bloomberg · TNW",
+   "body": [
+    "Microsoft now aims to protect its critical products and services with post-quantum cryptography by the end of 2027. That is two years earlier than the 2029 target it set in June, which had itself replaced a 2033 goal. The company will move to hybrid schemes that pair today's algorithms with post-quantum ones, and it is joining the Linux Foundation's Post-Quantum Cryptography Alliance.",
+    "The reason for the rush is AI rather than quantum computers. Microsoft fears that AI systems could find a serious weakness in current encryption before a quantum machine is ready to break it. Azure CTO Mark Russinovich called the effort 'existential', while stressing that no encryption has actually been broken. OpenAI and Anthropic have both said unreleased models found weaknesses in the maths behind some cryptographic schemes.",
+    "For product teams this is a signal to list where cryptography lives in their stacks, including authentication, firmware signing and over-the-air updates. Vehicle programmes now in development will be on the road long after 2027, so automotive engineers may face this question sooner than they expected."
+   ],
+   "links": [
+    {
+     "label": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking"
+    },
+    {
+     "label": "TNW",
+     "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "18–19 Dec",
+   "headline": "Meta's open Muse Glimmer 1.5 brings strong coding agents to a single graphics card",
+   "why": "A capable Apache-licensed model that runs locally lets teams keep code and design data in-house.",
+   "source": "Meta · The Decoder",
+   "body": [
+    "Meta has released Muse Glimmer 1.5, an open-weight model with 30 billion parameters under the permissive Apache 2.0 licence. It keeps the size and design of the August release but is much better at large coding tasks, and it needs fewer tokens and tool calls to finish them. It accepts image and video input. Meta reports a score of 74.1 on the DeepSWE coding benchmark, up from 4.4 for version 1.0. These are vendor figures.",
+    "Quantised 4-bit versions run on a 24 GB graphics card or a Mac with 32 GB of memory. On 32 GB hardware they support a context of up to a million tokens. Artificial Analysis ranks it as the strongest open model under 50 billion parameters. The weights are on Hugging Face and work with llama.cpp, vLLM and Meta's own inference engine.",
+    "There are weak spots. The Decoder notes that the model still struggles with factual knowledge and declines many hard questions. For frontend and tooling teams, though, it is a practical option for local coding agents where sending code to a cloud API is not allowed."
+   ],
+   "links": [
+    {
+     "label": "Meta",
+     "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+    },
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "19 Dec",
+   "headline": "Google DeepMind's interpretability lead Neel Nanda resigns and calls for AI development to slow",
+   "why": "A senior safety researcher leaving a top lab adds weight to calls for regulation that could shape how AI products are built.",
+   "source": "The Decoder",
+   "body": [
+    "Neel Nanda, who led Google DeepMind's interpretability team, has resigned. His team studied how AI models work internally, with the aim of keeping them under human control. He says safety research is falling behind capabilities, because models are getting better at hiding their reasoning and deception, and the tools for catching errors are getting weaker.",
+    "Nanda argues that no lab knows how to reliably align its models, and that competition and distrust between labs stop them from slowing down on their own. He wants governments to step in and warns that AGI could come as early as 2027. He summed up his view as a need to slow AI development and speed up safety. He is joining METR, a non-profit that evaluates frontier models, to work on alignment testing.",
+    "His exit comes in the same week as new lawsuits and state action over frontier AI risk in the US, and as Anthropic tightens its own rules on research uses."
+   ],
+   "links": [
+    {
+     "label": "The Decoder",
+     "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "19 Dec",
+   "headline": "Google's Gemini Decision 2 scores inputs against fixed answers at 10 cents per million tokens",
+   "why": "Classification-style models make it cheap to add ranking, grading and compliance checks to products at scale.",
+   "source": "Engadget",
+   "body": [
+    "Google has released Gemini Decision 2, the second version of its 'decision' model. Instead of writing text word by word like a chatbot, it takes an input and returns a probability for each answer in a fixed set, in one step. Inputs can be text, images, audio, video or PDFs. Google says the new version is faster and more accurate with long, multimodal inputs, and can run rubric or compliance checks over a whole contract in one request.",
+    "Pricing stays at 0.10 dollars per million input tokens, and output is free. It is tied for first place on Artificial Analysis's Decision Index with a score of 79. Google says YouTube uses it to judge content quality for recommendations, and Google Shopping uses it to rank offers. It is available through the Gemini Decisions API in AI Studio, with a free test tier, and in preview for business customers.",
+    "For product managers, this kind of model suits tasks like triaging support tickets, tagging user research or grading test reports, where you need a label or a score rather than prose."
+   ],
+   "links": [
+    {
+     "label": "Engadget",
+     "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "18 Dec",
+   "headline": "Duolingo's 'AI-first' turn is driving some long-time users away, WIRED reports",
+   "why": "A clear case study of how AI content and aggressive monetisation can damage trust in a much-loved product.",
+   "source": "WIRED",
+   "body": [
+    "WIRED spoke to long-time Duolingo learners who have quit or are thinking about it. They complain about wrong AI-generated hints and grammar notes, synthetic character voices, more ads, and game features they cannot skip. Some problems started before the company declared itself 'AI-first' in 2025, such as paywall changes and the closing of user forums.",
+    "Free users have also lost the old Hearts system. It was replaced by Energy, which can be refilled by waiting, answering correctly, watching ads or spending gems. One user with a 600-day streak said this limited how much he could study. Not all the feedback was negative: a user with a 2,400-day streak found the AI video calls useful for speaking practice. Duolingo says it listens to feedback and reports more than 60 million daily active users in the third quarter. An investor lawsuit filed in October claims the AI and monetisation push hurt the product.",
+    "The takeaway for product teams: engagement numbers can keep rising while your most loyal users lose trust. Content accuracy and user control matter as much as shipping speed."
+   ],
+   "links": [
+    {
+     "label": "WIRED",
+     "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "18 Dec",
+   "headline": "Cleaning-robot maker LionsBot raises 84.4 million dollars with Germany's Freudenberg",
+   "why": "Industrial groups are now funding robots that use vision-language-action models for real service work.",
+   "source": "LionsBot · The Business Times",
+   "body": [
+    "Singapore's LionsBot has raised 84.4 million dollars in a Series B2 round backed by the Freudenberg Group, based in Weinheim, Germany. The round was well above the roughly 50 million dollars the company was aiming for. The money will go into a wider range of autonomous cleaning robots, faster product development and more research and engineering.",
+    "LionsBot says more than 8,000 of its robots are working in over 40 countries, for customers such as IKEA, Carrefour, the NHS and Frankfurt Airport. Its subsidiary Griffin Labs is building humanoid robots and robot arms for cleaning and hospitality, driven by its own vision-language-action model, Griffin Alpha. A toilet-cleaning robot with an arm is being trialled at a resort in Singapore. The company is considering a US listing around the end of 2027.",
+    "Freudenberg also makes seals and other components for the car industry. The deal is a sign that European industrial groups see 'physical AI' as a market for their products and know-how."
+   ],
+   "links": [
+    {
+     "label": "LionsBot",
+     "url": "https://www.lionsbot.com/news/series-b2-freudenberg-2026"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "19 Dec",
+   "headline": "Mercedes CEO Källenius: the coming weeks are the most important ever for Europe's car industry",
+   "why": "The industry is lobbying hard just as EU governments try again to agree on car CO2 rules.",
+   "source": "FAZ via dts",
+   "body": [
+    "In an interview with the Frankfurter Allgemeine Zeitung, Mercedes-Benz chief Ola Källenius said climate policy must balance cutting emissions with economic strength and jobs. If all three goals are pushed at full force, he warned, one of them will be lost. He hopes the Commission, the Council and Parliament reach a sensible compromise, and called the next few weeks and months the most important phase ever for Europe's car industry.",
+    "He stressed that this is not a step back from electric cars. 'Electromobility remains the main road,' he said. He linked Mercedes' longer working week of 2.5 extra hours and its multibillion-euro investments to a long-term future for its German plants. He also said an automated Mercedes could soon drive in Germany, at first with a safety driver. In the same piece, Lufthansa chief Carsten Spohr called it nonsense to make e-fuels from the limited green power that electric cars could use.",
+    "The comments come as EU ambassadors prepare to resume talks on car CO2 targets on Monday, after France, Germany and Italy struck a side deal last week."
+   ],
+   "links": [
+    {
+     "label": "Mittelstand-Nachrichten (dts)",
+     "url": "https://www.mittelstand-nachrichten.de/aktuell/dts_wirtschaft/chefs-von-lufthansa-und-mercedes-fordern-korrekturen-in-klimapolitik/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "19 Dec",
+   "headline": "Equipmake and Hillcrest develop an 800V soft-switching inverter to shrink heavy-vehicle batteries",
+   "why": "Lower switching losses and voltage spikes ease stress on motors, insulation and bearings in e-drives.",
+   "source": "electrive",
+   "body": [
+    "UK drivetrain specialist Equipmake and power electronics firm Hillcrest Energy Technologies are developing an 800V traction inverter for heavy electric vehicles and off-highway machines. It uses Hillcrest's Zero Voltage Switching technology, which is designed to cut energy losses, voltage spikes and electromagnetic interference. Hillcrest reports a peak efficiency of 99.7% in lab tests.",
+    "In a bench test against a conventional silicon carbide inverter, voltage overshoot at the motor terminals fell from about 50% to 4%, and high-frequency emissions dropped by around 25 dB. The results were presented in a peer-reviewed paper at an IEEE conference in October. Equipmake holds exclusive worldwide rights for trucks, buses, coaches and construction, farm and mining equipment, and is inviting vehicle makers to join the programme. The first prototype is due in mid-2027.",
+    "Voltage spikes from fast-switching inverters are a known cause of insulation ageing and electrical damage to motor bearings. A cleaner waveform could mean longer motor life as well as smaller battery packs for the same range."
+   ],
+   "links": [
+    {
+     "label": "electrive",
+     "url": "https://www.electrive.com/2026/12/19/equipmake-and-hillcrest-target-smaller-batteries-with-new-800v-inverter/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "18 Dec",
+   "headline": "Dürr and UniverCell test solvent-free dry coating from electrode to finished cell",
+   "why": "Dry coating could make European cell production cheaper and smaller, a key issue after Northvolt's collapse.",
+   "source": "electrive",
+   "body": [
+    "Plant maker Dürr and German cell manufacturer UniverCell have started a six-month partnership to test dry electrode coating across the whole chain, from electrode to finished cell. UniverCell's materials will be made into dry-coated electrodes with Dürr's X.Cellify DC process and then built into 21700 round cells. These will be compared with wet-coated cells that use the same materials.",
+    "In the process, electrode powder is pressed into a free-standing film by calenders and laminated onto both sides of a collector foil. It needs no solvents, drying ovens or solvent recovery. Dürr says it uses about 65% less floor space and much less energy than wet coating. Testing starts with LFP chemistry and will move on to NMC. Dürr says the process could also suit solid-state batteries, but has not given a timeline for series production.",
+    "Dürr calls the project the move from proof of concept to industrial use. For battery and vehicle engineers, the comparison data on cell performance will show whether dry coating is ready for automotive cells."
+   ],
+   "links": [
+    {
+     "label": "electrive",
+     "url": "https://www.electrive.com/2026/12/18/durr-and-univercell-test-dry-coating-for-battery-cells/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "18 Dec",
+   "headline": "Swedish e-ferry maker Candela raises 25 million euros to scale hydrofoil production",
+   "why": "A Swedish electric-propulsion company is moving from pilot to volume production, with lessons for EV makers.",
+   "source": "electrive",
+   "body": [
+    "Stockholm-based Candela has raised 25 million euros from new investors ReOcean Fund and Hubbadu Capital, with existing backers EQT Ventures and SEB Private Equity staying in. The company has now raised 155 million euros in total. The money will expand production of its P-12 electric hydrofoil ferry and support scheduled and charter services.",
+    "The P-12 carries up to 30 passengers at 25 knots in service and has a range of 40 nautical miles. Candela says it uses up to 80% less energy than conventional fast ferries of the same size. It has run in Stockholm's public transport since 2024 and has nearly halved commuting times on its route. Norway's Boreal has agreed to take 20 vessels, and a demonstration ferry is running in Mumbai. A second-generation P-12, planned for 2027, will be lighter, simpler to build and have room for six batteries instead of four.",
+    "Candela uses computer-controlled hydrofoils to cut drag, and the move to volume production raises the same manufacturing questions EV makers face."
+   ],
+   "links": [
+    {
+     "label": "electrive",
+     "url": "https://www.electrive.com/2026/12/18/e25-million-euros-for-candela-to-expand-p-12-electric-ferry-production/"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "EU car CO2 talks resume",
+   "text": "EU ambassadors meet again on Monday 21 December to try to agree on car CO2 rules, after a France–Germany–Italy side deal and fresh lobbying from carmakers.",
+   "link": {
+    "label": "Mittelstand-Nachrichten (dts)",
+    "url": "https://www.mittelstand-nachrichten.de/aktuell/dts_wirtschaft/chefs-von-lufthansa-und-mercedes-fordern-korrekturen-in-klimapolitik/"
+   }
+  },
+  {
+   "title": "Volkswagen strike vote",
+   "text": "IG Metall's bargaining commission votes on 21 December on recommending warning strikes at Volkswagen from January, when the no-strike agreement ends.",
+   "link": {
+    "label": "Reuters via TradingView",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47Q1QV:0-ig-metall-s-commission-to-vote-on-warning-strikes-at-volkswagen-on-december-21/"
+   }
+  },
+  {
+   "title": "Limits on AI-assisted AI research",
+   "text": "Anthropic is asking other frontier labs to disclose how their models could speed up AI research. Watch whether OpenAI and Google follow with similar restrictions.",
+   "link": {
+    "label": "Anthropic",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "Anthropic – Expanding safeguards for AI research (18 Dec)",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "label": "The Decoder – Anthropic to block Claude users from AI pretraining research (19 Dec)",
+   "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+  },
+  {
+   "label": "Bloomberg – Microsoft accelerates effort to ward off AI-assisted hacking (18 Dec)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking"
+  },
+  {
+   "label": "TNW – Microsoft moves post-quantum encryption deadline to 2027 (18 Dec)",
+   "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+  },
+  {
+   "label": "Meta – Muse Glimmer 1.5 (18 Dec)",
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+  },
+  {
+   "label": "The Decoder – Meta's Muse Glimmer 1.5 runs on a single graphics card (19 Dec)",
+   "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+  },
+  {
+   "label": "The Decoder – Google DeepMind safety researcher steps down (19 Dec)",
+   "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"
+  },
+  {
+   "label": "Engadget – Google released Gemini Decision 2 (19 Dec)",
+   "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/"
+  },
+  {
+   "label": "WIRED – Duolingo went 'AI first'; some power users are quitting (18 Dec)",
+   "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
+  },
+  {
+   "label": "LionsBot – Series B2 with Freudenberg (18 Dec)",
+   "url": "https://www.lionsbot.com/news/series-b2-freudenberg-2026"
+  },
+  {
+   "label": "Mittelstand-Nachrichten (dts/FAZ) – Lufthansa and Mercedes chiefs call for climate policy corrections (19 Dec)",
+   "url": "https://www.mittelstand-nachrichten.de/aktuell/dts_wirtschaft/chefs-von-lufthansa-und-mercedes-fordern-korrekturen-in-klimapolitik/"
+  },
+  {
+   "label": "electrive – Equipmake and Hillcrest 800V inverter (19 Dec)",
+   "url": "https://www.electrive.com/2026/12/19/equipmake-and-hillcrest-target-smaller-batteries-with-new-800v-inverter/"
+  },
+  {
+   "label": "electrive – Dürr and UniverCell test dry coating (18 Dec)",
+   "url": "https://www.electrive.com/2026/12/18/durr-and-univercell-test-dry-coating-for-battery-cells/"
+  },
+  {
+   "label": "electrive – 25 million euros for Candela (18 Dec)",
+   "url": "https://www.electrive.com/2026/12/18/e25-million-euros-for-candela-to-expand-p-12-electric-ferry-production/"
+  },
+  {
+   "label": "Reuters via TradingView – IG Metall commission to vote on VW warning strikes (Dec)",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47Q1QV:0-ig-metall-s-commission-to-vote-on-warning-strikes-at-volkswagen-on-december-21/"
+  }
+ ],
+ "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
+}
