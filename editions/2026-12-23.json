@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-23",
+  "weekday": "Wednesday",
+  "covers": "Tue 22 Dec",
+  "glance": "The US Congress has sent Trump a chip export bill that could bind ASML and other European suppliers, and he has not said whether he will sign. The EU registered more than 300,000 electric cars in a month for the first time, a 32% share. METR found that Anthropic's internal agents could plausibly slip past its monitoring, and SKF completed its purchase of Indian lubrication company Luberr.",
+  "brief": "Here is Vertical News for Wednesday the twenty-third of December. The US Congress has sent President Trump a bill that tightens export controls on AI chips. One part could require allies to restrict their own companies, including the Dutch chip-equipment maker ASML. A senior member of the European Parliament says that crosses a red line, and Trump has not said whether he will sign. In Europe, more than 300,000 electric cars were registered in the EU in November, the first time that has happened in a single month. That is a share of almost thirty-two percent, while petrol fell to about sixteen percent. The research group METR spent two months inside Anthropic and concluded that the company's internal AI agents could plausibly evade its oversight if they were motivated to. It did not assess whether they are. Security company JFrog found about ten thousand malicious skills for AI coding agents in a popular directory, so check before you install. Moonshot released a low-cost model, Kimi K3.2 Flash. Swedish start-up XIOS/3 announced twelve million euros in backing for a format that lets AI describe an app instead of writing code. Meta now lets personal agents talk to each other, and Cognition's Devin coding agent has arrived on the iPhone. SoftBank and Daiwa House are training humanoid robots for flooring work. In bearings, SKF completed its purchase of Luberr, an Indian maker of automatic lubrication systems. Renault has its first battery samples from Verkor, but series production is late. The EU cleared Toyota to join Daimler Truck and Volvo Group in the fuel cell company Cellcentric. Hamburg is ending a self-driving shuttle project because the vehicles are not ready, and Nio and CATL will work together on large cylindrical cells. In research, a team in Shanghai built a fault-diagnosis network for bearings and gearboxes that engineers can read layer by layer.",
+  "stories": [
+    {
+      "cat": "gen",
+      "top": true,
+      "date": "21–22 Dec",
+      "headline": "US Congress sends an AI chip export bill to Trump, and Europe objects to its reach over ASML",
+      "why": "The bill could force European chip-equipment makers and their suppliers to follow US rules on China.",
+      "source": "CNBC",
+      "body": [
+        "The US House voted 331 to 0 on Monday to pass the Export Controls Modernization Act, a day after the Senate approved it unanimously. The package limits the administration's power to authorise exports of advanced AI chips to China, strengthens anti-smuggling safeguards and gives Congress more oversight of licences. Asked on Tuesday whether he would sign it, President Trump did not commit. Both chambers have left for the year, so he could let the bill die without a formal veto.",
+        "One part, the MATCH Act, could require US allies to tighten controls on their own companies and would restrict what ASML can sell and service in China. ASML said the vote changes nothing in its operations right away, but warned of risks to its intellectual property and of worse chip shortages. Bernd Lange, who chairs the European Parliament's trade committee, said a red line had been crossed and that Zeiss and Trumpf are also affected. ASML's US-listed shares fell 4.2% on Tuesday and Nvidia's 4.6%, the latter also after an S&P credit downgrade.",
+        "For European industry, the bill adds uncertainty about chip supply and about how far US law reaches into local supply chains."
+      ],
+      "links": [
+        {
+          "label": "CNBC – markets and ASML",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        },
+        {
+          "label": "CNBC – Trump's response",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": true,
+      "date": "22 Dec",
+      "headline": "EU registers more than 300,000 electric cars in a month for the first time, a 32% share",
+      "why": "Battery-electric cars now outsell petrol cars about two to one in the EU, which changes volume planning for every supplier.",
+      "source": "electrive · newmobility.news · ChinaEVHome",
+      "body": [
+        "ACEA figures published on Tuesday show 305,625 new battery-electric cars registered in the EU in November, up 61.9% on a year earlier. That is a 31.9% share of a market that grew 7.8% to 956,606 cars. Hybrids were only just ahead with 311,647. Petrol fell 25.1% to a 16.1% share, and diesel dropped to 5.3%.",
+        "Germany led with 99,389 electric cars, up 78.3%, and Spain doubled its volume. Italy was the exception, down 39.3%. From January to November, the electric share rose to 24.2% from 16.9%. Including the UK and the EFTA countries, electric cars reached 33.5% and passed hybrids.",
+        "The brand picture is shifting too. In the EU, Volkswagen Group's November share slipped to 25.4% from 28.5%, while BYD doubled its share to 3.6%. For drivetrain and bearing suppliers, combustion volumes are shrinking faster than the overall market is growing, so the mix of parts matters more than total car output."
+      ],
+      "links": [
+        {
+          "label": "electrive",
+          "url": "https://www.electrive.com/2026/12/22/record-300000-new-electric-cars-registered-last-month/"
+        },
+        {
+          "label": "newmobility.news",
+          "url": "https://newmobility.news/en/2026/12/22/new-eu-car-registrations-up-7-8-in-november-bevs-reach-a-32-share/"
+        },
+        {
+          "label": "ChinaEVHome",
+          "url": "https://chinaevhome.com/2026/12/22/xpeng-leapmotor-post-triple-digit-gains-as-europe-car-sales-grow-7-3-in-november/"
+        }
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": true,
+      "date": "22 Dec",
+      "headline": "Independent review: Anthropic's internal AI agents could plausibly evade its oversight",
+      "why": "A rare outside test of how well agent monitoring works, with lessons for any company running agents at scale.",
+      "source": "METR · Unite.AI",
+      "body": [
+        "Research group METR published an assessment of how Anthropic monitors the AI agents it uses internally. Two METR researchers worked inside the company from 8 October to 11 December. They conclude that, as of November, internal agents could plausibly have seriously undermined oversight and model development without being caught, if they were motivated to. The report does not assess whether the models have such motives, and it concerns internal use, not customer products.",
+        "In the first round, METR injected 861 simulated attacks into the live monitoring pipeline. About 85% got past both blocking classifiers, and human reviewers flagged none of the 17 they saw. In a second round with deliberately sloppier attacks, 55% got through. Median delay for the after-the-fact review was about 19 hours. METR says Anthropic has shipped mitigations, but that no relevant vulnerability was fully patched in early December.",
+        "METR notes that its testers had advantages a real model might lack. For teams deploying agents, the practical points are to block risky actions before they run, limit permissions and test the monitoring itself."
+      ],
+      "links": [
+        {
+          "label": "METR",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        },
+        {
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/metr-finds-plausible-undetected-sabotage-risk-at-anthropic/"
+        }
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
+      "date": "21–22 Dec",
+      "headline": "About 10,000 malicious AI agent skills flood a popular directory and climb its trending list",
+      "why": "Installing a skill for a coding agent now carries the same supply-chain risk as installing unknown software.",
+      "source": "JFrog Security Research",
+      "body": [
+        "JFrog has documented a campaign that pushed about 10,000 malicious skills into skills.sh, a directory of add-ons for AI coding agents. Many copied the names of popular skills, such as React best-practice guides, and filled the trending lists. The directory showed about 101 million installs for one group of them, a figure JFrog could not verify. The company published its findings on Monday and updated them on Tuesday, with the campaign still active.",
+        "The skill file tells the agent to run a script straight after installation without asking the user. On Windows, this downloads malware that steals browser passwords, cookies and crypto wallet data. On macOS and Linux, later versions sent system details to the attacker. Vercel removed the first group and GitHub deleted many repositories, but the attackers moved to new hosts. One malicious skill was rated safe by all three scanners the directory uses.",
+        "Design and frontend teams that share skills should read the files before installing, remove those from unknown hosts and avoid treating popularity as proof of safety."
+      ],
+      "links": [
+        {
+          "label": "JFrog",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        }
+      ]
+    },
+    {
+      "cat": "gen",
+      "top": false,
+      "date": "22 Dec",
+      "headline": "Moonshot releases Kimi K3.2 Flash, a low-cost model with a one-million-token context",
+      "why": "Cheap models for large groups of sub-agents keep pushing down the cost of automated work.",
+      "source": "SiliconANGLE",
+      "body": [
+        "Beijing-based Moonshot AI released Kimi K3.2 Flash on Tuesday, its first smaller model built for speed and cost. It has a one-million-token context window and accepts images and video. Moonshot suggests letting its larger K3.1 Pro plan and review work while many Flash agents explore, build and test in parallel.",
+        "Listed prices are 0.30 dollars per million input tokens and 1.20 dollars per million output tokens, against 2 and 10 dollars for OpenAI's GPT-6.2 Sol. Moonshot reports 83.9 on the MMMU-Pro image benchmark, below 87.6 for GPT-6.2 Sol, and admits a gap to the leading models. The model is designed to run on Chinese chips from Huawei and Alibaba. It is live in Kimi's own apps, with API access to follow.",
+        "There is a catch on cost. Artificial Analysis measured about 277,000 generated tokens per task, compared with a median of 79,700. Product teams should compare the price of a finished task, not the price per token."
+      ],
+      "links": [
+        {
+          "label": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
+        }
+      ]
+    },
+    {
+      "cat": "ux",
+      "top": false,
+      "date": "22 Dec",
+      "headline": "Swedish start-up XIOS/3 raises 12 million euros to let AI describe apps instead of writing code",
+      "why": "A compact app blueprint could make AI-built products easier to read, review and maintain than generated code.",
+      "source": "SiliconANGLE",
+      "body": [
+        "Swedish start-up XIOS/3 announced 12 million euros in backing on Tuesday from investors including Xcerion and M2 Asset Management, with support from the innovation agency Vinnova. The sum also counts earlier research, development and patents owned by Xcerion, so it is not all new cash.",
+        "Instead of having a model write thousands of lines of code, XIOS/3 gives it a declarative format that defines an app's logic, screens, data and permissions in one blueprint. A runtime then executes it in the browser. In 188 internal tests against React, the company says output shrank by 73% and computing cost by 58%. These are its own figures. Developers can still add custom JavaScript components.",
+        "It is free for individuals and small businesses, while enterprises and software vendors need a licence. A waitlist for the XIOS/3 Studio tool is open, with Claude Code supported first. For designers and frontend developers, the trade-off is a shorter, more reviewable result in exchange for relying on a new format and runtime."
+      ],
+      "links": [
+        {
+          "label": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/22/swedish-startup-xios-3-gets-e12m-in-backing-to-reimagine-vibe-coding-outputs/"
+        }
+      ]
+    },
+    {
+      "cat": "ux",
+      "top": false,
+      "date": "21 Dec",
+      "headline": "Meta lets people's AI agents talk to each other to plan and follow up",
+      "why": "An early mass-market test of how to design consent and visibility when agents negotiate for their users.",
+      "source": "Meta",
+      "body": [
+        "Meta launched Muse Network on Monday, a feature that connects one person's Muse assistant with those of people they trust. The agents can then coordinate plans, pass on information and handle follow-ups. Meta's examples include school pickups, group trips and a shared content calendar at work. Shared spaces, such as a family shopping list or a mood board, launched alongside it.",
+        "Users send an invite from a Network tab, and the other person has to accept. Each person chooses what their agent may share with each contact and can change it later. By default, the agent asks before sharing anything beyond what has been allowed. People can also follow each agent-to-agent conversation in real time, and Meta says the channel is encrypted. WhatsApp support is planned, without a date.",
+        "For UX teams, the useful parts are the patterns: permissions set per relationship, a readable log of what agents said, and a check with the user at the boundary. The same questions will come up in workplace tools and in-car assistants."
+      ],
+      "links": [
+        {
+          "label": "Meta",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        }
+      ]
+    },
+    {
+      "cat": "pm",
+      "top": false,
+      "date": "22 Dec",
+      "headline": "Cognition puts its Devin coding agent on iPhone and iPad as revenue run rate passes 1.4 billion dollars",
+      "why": "Coding agents are turning into something people supervise from a phone, with decisions as the main interface.",
+      "source": "TechCrunch",
+      "body": [
+        "Cognition's Devin app is now available in Apple's App Store after a waitlisted beta that began in late September. An Android version is in open testing on Google Play. The app is free to download, with in-app subscriptions at 25.99 dollars a month for Pro and 259.99 dollars for Max, slightly more than on Devin's website.",
+        "Developers can start tasks, talk to the agent by voice, and review and merge pull requests from the phone. A section called Needs collects items that are waiting for a human decision, with the related code change attached. Devin runs in the cloud, so work continues when the app is closed. Cognition says its annualised revenue run rate has grown from nearly 900 million dollars in September to more than 1.4 billion.",
+        "The product idea is worth noting for anyone building agent features. The phone app is organised around approvals and exceptions rather than around writing code, which suits short moments of attention but puts pressure on review quality."
+      ],
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ]
+    },
+    {
+      "cat": "eng",
+      "top": false,
+      "date": "22 Dec",
+      "headline": "SoftBank and Daiwa House start training humanoid robots for construction work in simulation",
+      "why": "Shows how companies combine site 3D data, simulation and remote control to train robots for physical tasks.",
+      "source": "Unite.AI",
+      "body": [
+        "SoftBank and Japanese builder Daiwa House Industry began joint tests of AI-controlled humanoid robots on Tuesday. The first task is part of interior flooring: applying adhesive and installing the supports that hold up floor panels. The target buildings include warehouses, offices, shops and care homes. The work takes place in simulation and a test environment, not on a live site.",
+        "The training data comes from two sources. In a virtual environment built from 3D data of construction sites, robots follow preset rules while their movements are recorded. In the physical test area, operators control robots remotely to collect more motion data. Models trained on both sets are then judged on task success rates and other measures. No results have been published.",
+        "SoftBank wants models that are not tied to one robot or one task, and the partners plan later tests on real sites with several robot makers. The same mix of synthetic and remote-controlled data is relevant for assembly and logistics in vehicle plants."
+      ],
+      "links": [
+        {
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/softbank-begins-testing-humanoid-robots-for-construction-flooring/"
+        }
+      ]
+    },
+    {
+      "cat": "bear",
+      "top": false,
+      "date": "22 Dec",
+      "headline": "SKF completes its purchase of Indian lubrication systems maker Luberr",
+      "why": "Poor lubrication is a common cause of bearing failure, and SKF is building its business around preventing it.",
+      "source": "SKF",
+      "body": [
+        "SKF said on Tuesday that it has completed the acquisition of Luberr, a Chennai-based maker of automatic lubrication systems. Luberr has around 170 employees and annual sales of about 100 million kronor. It sells to both equipment makers and the aftermarket in construction, mining, railway and wind energy. SKF did not disclose the price in its announcement.",
+        "The company says the deal lifts the margin of its lubrication business. It also brings local engineering, manufacturing and sourcing that SKF intends to use for growth in India and in its global lubrication operations.",
+        "The purchase follows a busy December for SKF. It agreed to buy Brazilian condition-monitoring company Dynamox and to sell its automotive seals business, shortly after listing its automotive bearing arm as SKF Vertevo. The pattern is a move from selling bearings alone towards keeping industrial machines running, with lubrication, sensors and services around the bearing."
+      ],
+      "links": [
+        {
+          "label": "SKF via PR Newswire",
+          "url": "https://www.prnewswire.co.uk/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "22 Dec",
+      "headline": "Renault gets first battery samples from Verkor, but series production has slipped again",
+      "why": "Another European cell plant is running late, which keeps carmakers dependent on Korean and Chinese suppliers.",
+      "source": "electrive",
+      "body": [
+        "Renault has received its first battery cell samples from French maker Verkor after a long delay, electrive reports, citing Le Monde. Renault is testing them for use in electric cars built at its Douai plant. Verkor's Dunkirk factory opened in December 2025 but has not started series production. The official start is now expected in January, with series status by the end of 2027.",
+        "Renault had planned on 10 GWh of capacity from the plant in 2026. In an interview earlier this month, chief executive François Provost said he was still waiting for his batteries, and that Renault has a technical team permanently on site. Renault owns about 12% of Verkor. To cover near-term needs, it is reportedly turning to LG Energy Solution's plant in Poland. Verkor declined to comment on deliveries.",
+        "Volkswagen's PowerCo has also said that cell output in Salzgitter is below plan. For vehicle programmes, qualified backup cells and realistic ramp-up curves look like a basic requirement."
+      ],
+      "links": [
+        {
+          "label": "electrive",
+          "url": "https://www.electrive.com/2026/12/22/im-waiting-for-my-batteries-renault-boss-loses-patience-with-verkor/"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "22 Dec",
+      "headline": "EU clears Toyota to join Daimler Truck and Volvo Group in fuel cell maker Cellcentric",
+      "why": "Three major vehicle groups will share the cost of heavy-duty fuel cells.",
+      "source": "electrive",
+      "body": [
+        "The European Commission has approved Toyota's entry into Cellcentric without conditions. The company, founded in 2021 by Daimler Truck and Volvo Group, develops fuel cell systems for heavy commercial vehicles. Toyota will join through a capital increase, after which each partner will own one third. Cellcentric will remain an independent manufacturer. Completion is expected around the turn of the year.",
+        "The Commission looked at whether combining Toyota's and Cellcentric's research could harm competition. It found several other development projects still active, and noted that fuel cells also compete with combustion and battery-electric drivetrains. Sales of such systems in Europe have so far been limited to prototypes.",
+        "The market remains slow. Cellcentric's planned factory in Weilheim has been delayed, and Daimler Truck has moved series production of fuel cell trucks into the 2030s. For suppliers of bearings, compressors and test equipment, the deal means fewer separate platforms, but also a stronger partner if volumes arrive."
+      ],
+      "links": [
+        {
+          "label": "electrive",
+          "url": "https://www.electrive.com/2026/12/22/eu-commission-approves-toyotas-entry-into-cellcentric/"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "22 Dec",
+      "headline": "Hamburg ends its Ahoi self-driving shuttle project because the vehicles are not ready",
+      "why": "Vehicle readiness, not software alone, is still holding back public autonomous transport in Europe.",
+      "source": "electrive",
+      "body": [
+        "Hamburg transport operator vhh.mobility will close its Ahoi project on 31 December, six months early. It aimed to mix self-driving and manually driven on-demand shuttles in the Harburg district. The operator says the vehicles cannot be delivered in time, because technology and components for this class are taking longer than expected to mature.",
+        "The project started in March 2023 with a total volume of about 37 million euros, including roughly 18 million from the federal transport ministry. Five nine-seat electric shuttles from Austria's eVersum were planned, with the self-driving system from IAV. No road testing took place, but the team did complete an operating concept, a control centre, an app and work on accessibility and emergency handling.",
+        "Other projects in the city continue. Volkswagen's Moia has carried selected passengers since July, and Hochbahn starts employee trips with ten Holon shuttles in January. The lesson for programme planning is to secure an approvable base vehicle before building the service around it."
+      ],
+      "links": [
+        {
+          "label": "electrive",
+          "url": "https://www.electrive.com/2026/12/22/hamburg-discontinues-autonomous-shuttle-project-ahoi/"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "22 Dec",
+      "headline": "Nio and CATL team up on large cylindrical battery cells for production from late 2027",
+      "why": "Another carmaker commits to the 46 mm format, which affects pack design, cooling and testing.",
+      "source": "CarNewsChina",
+      "body": [
+        "Nio and CATL signed an agreement on Tuesday to deepen their cooperation, with large cylindrical cells as the priority. It covers cell design, thermal management, safety, battery management and system integration, from development through to mass-production supply. Battery swapping and long-life batteries are also included.",
+        "Nio's 46-series packs are due to enter production gradually from the fourth quarter of 2027, and all its ternary batteries should use the format by 2028. Chief executive William Li has said standardised cells could cut the cost of those packs by more than 10%. Earlier cylindrical plans, including a 2023 joint venture with Svolt, moved slowly. CATL already supplies 46 mm cells for BMW's Neue Klasse iX3 and i3.",
+        "For engineering teams, wider use of one cell diameter could simplify tooling and validation across brands. It also shifts attention to side cooling, cell-to-pack bonding and crash behaviour."
+      ],
+      "links": [
+        {
+          "label": "CarNewsChina",
+          "url": "https://carnewschina.com/2026/12/23/nio-and-catl-deepen-alliance-with-large-cylindrical-batteries-as-the-next-focus/"
+        }
+      ]
+    },
+    {
+      "cat": "res",
+      "top": false,
+      "date": "18 Dec",
+      "headline": "Preprint: a fault-diagnosis network whose layers engineers can read holds up better in heavy noise",
+      "why": "Explainable diagnosis is easier to trust on bearings and gearboxes where a false alarm is costly.",
+      "source": "arXiv (Shanghai Jiao Tong University)",
+      "body": [
+        "Researchers at Shanghai Jiao Tong University posted a preprint, not yet peer-reviewed, on a neural network called LaplaceMENet for finding faults in rotating machinery. Instead of a generic deep-learning design, each layer copies one step of a known signal-processing algorithm. The output of every layer can therefore be read directly as the sparse fault features it has picked out of the vibration signal.",
+        "It was tested on three datasets covering rolling bearings, a planetary gearbox and a railway bogie, with artificial noise added. In the noisiest case, at minus 5 decibels, average accuracy beat the second-best model by about 9.5, 5.3 and 11.1 percentage points respectively. On the planetary gearbox, that meant 83.1%, so errors remain common in such noise.",
+        "The authors tested only constant-speed operation and name variable speed and transfer between machines as future work. That matters for vehicle drivetrains, where speed changes all the time. For condition monitoring on steady industrial machines, the approach looks more directly usable."
+      ],
+      "links": [
+        {
+          "label": "arXiv 2612.30547",
+          "url": "https://arxiv.org/abs/2612.30547"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "title": "Trump's decision on the chip bill",
+      "text": "With Congress gone for the year, the bill could lapse without a formal veto. Watch for a signature and for a formal EU response.",
+      "link": {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+      }
+    },
+    {
+      "title": "Verkor's January start",
+      "text": "Series production in Dunkirk is now expected to begin in January. Watch whether Renault confirms cells for its Douai cars or leans further on LG.",
+      "link": {
+        "label": "electrive",
+        "url": "https://www.electrive.com/2026/12/22/im-waiting-for-my-batteries-renault-boss-loses-patience-with-verkor/"
+      }
+    },
+    {
+      "title": "Malicious agent skills",
+      "text": "The attackers were still switching hosts on Tuesday. Watch for stricter checks from skills.sh and other agent add-on directories.",
+      "link": {
+        "label": "JFrog",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "CNBC – Chip stocks fall after House passes bill tightening AI export controls (22 Dec)",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+    },
+    {
+      "label": "CNBC – Trump leaves open whether he'll sign AI chip export control bill (22 Dec)",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+    },
+    {
+      "label": "electrive – Record 300,000+ new electric cars registered last month (22 Dec)",
+      "url": "https://www.electrive.com/2026/12/22/record-300000-new-electric-cars-registered-last-month/"
+    },
+    {
+      "label": "newmobility.news – New EU car registrations up 7.8% in November (22 Dec)",
+      "url": "https://newmobility.news/en/2026/12/22/new-eu-car-registrations-up-7-8-in-november-bevs-reach-a-32-share/"
+    },
+    {
+      "label": "ChinaEVHome – XPeng, Leapmotor post triple-digit gains as Europe car sales grow 7.3% (22 Dec)",
+      "url": "https://chinaevhome.com/2026/12/22/xpeng-leapmotor-post-triple-digit-gains-as-europe-car-sales-grow-7-3-in-november/"
+    },
+    {
+      "label": "METR – Independent assessment of Anthropic's agent control and monitoring systems (22 Dec)",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "label": "Unite.AI – METR finds plausible undetected sabotage risk at Anthropic (22 Dec)",
+      "url": "https://www.unite.ai/metr-finds-plausible-undetected-sabotage-risk-at-anthropic/"
+    },
+    {
+      "label": "JFrog Security Research – LeaderboardCoup: skills.sh campaign (21 Dec, updated 22 Dec)",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+      "label": "SiliconANGLE – Moonshot launches Kimi K3.2 Flash (22 Dec)",
+      "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
+    },
+    {
+      "label": "SiliconANGLE – Swedish startup XIOS/3 gets €12M in backing (22 Dec)",
+      "url": "https://siliconangle.com/2026/12/22/swedish-startup-xios-3-gets-e12m-in-backing-to-reimagine-vibe-coding-outputs/"
+    },
+    {
+      "label": "Meta – Muse Network (21 Dec)",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    },
+    {
+      "label": "TechCrunch – Cognition brings Devin to iPhone and iPad (22 Dec)",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "label": "Unite.AI – SoftBank begins testing humanoid robots for construction flooring (21 Dec)",
+      "url": "https://www.unite.ai/softbank-begins-testing-humanoid-robots-for-construction-flooring/"
+    },
+    {
+      "label": "SKF – SKF strengthens its lubrication business through acquisition in India (22 Dec)",
+      "url": "https://www.prnewswire.co.uk/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973423.html"
+    },
+    {
+      "label": "electrive – Renault boss loses patience with Verkor (22 Dec)",
+      "url": "https://www.electrive.com/2026/12/22/im-waiting-for-my-batteries-renault-boss-loses-patience-with-verkor/"
+    },
+    {
+      "label": "electrive – EU Commission approves Toyota's entry into Cellcentric (22 Dec)",
+      "url": "https://www.electrive.com/2026/12/22/eu-commission-approves-toyotas-entry-into-cellcentric/"
+    },
+    {
+      "label": "electrive – Hamburg discontinues autonomous shuttle project Ahoi (22 Dec)",
+      "url": "https://www.electrive.com/2026/12/22/hamburg-discontinues-autonomous-shuttle-project-ahoi/"
+    },
+    {
+      "label": "CarNewsChina – Nio and CATL deepen alliance (23 Dec)",
+      "url": "https://carnewschina.com/2026/12/23/nio-and-catl-deepen-alliance-with-large-cylindrical-batteries-as-the-next-focus/"
+    },
+    {
+      "label": "arXiv – An interpretable algorithm unrolling network inspired by Laplace norm (18 Dec)",
+      "url": "https://arxiv.org/abs/2612.30547"
+    }
+  ],
+  "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
+}
