@@ -1,0 +1,370 @@
+{
+ "date": "2026-12-24",
+ "weekday": "Thursday",
+ "covers": "Tue 22 – Wed 23 Dec",
+ "glance": "China is weighing a rare-earth export ban if the US chip bill becomes law, while President Trump hints at a veto; EV motor magnets are caught in the middle. Germany has approved Tesla's supervised driver assistance without waiting for Brussels, and SKF has bought an Indian maker of automatic lubrication systems. In AI, Cohere and Aleph Alpha have completed their merger, and an independent review found gaps in how Anthropic monitors its own agents.",
+ "brief": "Good morning. Here is Vertical News for Thursday, the twenty-fourth of December. China is considering new limits on rare-earth exports, possibly a full ban, if the US chip export bill becomes law. That is according to Reuters, citing two unnamed people. President Trump has hinted that he may veto the bill. Rare-earth magnets are used in most electric car motors, and a truce on wider Chinese rules runs out on the tenth of January. Germany has approved Tesla's supervised driver assistance without waiting for Brussels. It costs ninety-nine euros a month, works only on newer cars, and the driver stays responsible. In bearings, SKF has bought Luberr, an Indian maker of automatic lubrication systems with about one hundred and seventy employees. In AI, Cohere and Germany's Aleph Alpha have completed their merger, with bases in Toronto and Berlin. The evaluator METR found that Anthropic's internal agents could plausibly have slipped past oversight, although it did not test whether they would try. SAP is in exclusive talks to buy the French planning company Pigment, reportedly for about three billion. In car news, Toyota has offered Nissan hybrid technology, a source says, but Toyota denies plans for a stake. Nio is moving to large cylindrical cells from CATL. Figure has put four hundred humanoid robots in one building to learn to load dishwashers. Anthropic's bug scanner has sent eighty-five thousand reports to open-source projects, and a quarter are fixed. Claude can now save website logins, with passkey approval. Finally, a review of four hundred and eighty-five studies finds that more than half of AI models for electric powertrains are checked only against other simulations. That's the brief.",
+ "stories": [
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "23 Dec",
+   "headline": "China weighs a rare-earth export ban as Trump hints at vetoing the chip bill",
+   "why": "Rare-earth magnets sit in most EV motors, so a chip dispute could quickly become a drivetrain supply problem.",
+   "source": "Reuters via Investing.com · Denver Gazette",
+   "body": [
+    "China is considering broad new limits on rare-earth exports, possibly a full ban, if the US chip export bill becomes law. Reuters reported this on Wednesday, citing two unnamed people. It could not confirm whether Beijing has decided. The same day, President Trump signalled that he may veto the bill, warning of a large trade war.",
+    "Congress passed the package without a vote against, and both chambers have now left until 3 January. China already requires licences for seven of the 17 rare earths. Exports of yttrium, dysprosium and terbium fell by about half after those rules began in April 2025. Wider Chinese rules are suspended under a truce that expires on 10 January, with talks on an extension under way. The International Energy Agency estimates that China refined 91 percent of the rare earths used in magnets in 2024.",
+    "For e-motor and drivetrain teams, dysprosium and terbium matter most, because they help magnets keep their strength at high temperature. The 10 January date is a good reason to check magnet stocks, supplier licences and designs that use less heavy rare earth."
+   ],
+   "links": [
+    {
+     "label": "Investing.com via Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html"
+    },
+    {
+     "label": "Denver Gazette",
+     "url": "https://www.denvergazette.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "22–23 Dec",
+   "headline": "Germany approves Tesla's supervised driver assistance without waiting for Brussels",
+   "why": "Europe's largest car market now accepts the system, with conditions that show what regulators want.",
+   "source": "electrive · EVXL",
+   "body": [
+    "Germany has recognised the Dutch type approval for Tesla Assisted Driving, the system formerly sold as Full Self-Driving (Supervised). The transport ministry's decision took effect on 22 December. Germany did not wait for the European Commission, whose EU-wide decision is expected in January.",
+    "The feature arrives as a software update and costs 99 euros a month. Only cars with Tesla's fourth-generation computer qualify, so Hardware 3 owners are left out for now. It is a Level 2 system, which means the driver stays responsible and must be ready to act. Drivers can set the car to go at most 10 percent over the speed limit, down from 50 percent, and must confirm that choice before each drive. Driver monitoring was also tightened. Tesla reports more than 230 million kilometres driven with the system in Europe since April.",
+    "For ADAS teams, the route matters as much as the product: one national approval, then recognition country by country under EU type-approval law. For interface designers, the repeated confirmation is a clear example of a regulator shaping a settings flow."
+   ],
+   "links": [
+    {
+     "label": "electrive",
+     "url": "https://www.electrive.com/2026/12/23/germany-approves-teslas-driver-assistance-system/"
+    },
+    {
+     "label": "EVXL",
+     "url": "https://evxl.co/2026/12/23/germany-tesla-assisted-driving-approved-rollout-ahead-of-eu/"
+    }
+   ]
+  },
+  {
+   "cat": "bear",
+   "top": true,
+   "date": "22 Dec",
+   "headline": "SKF buys Indian automatic lubrication maker Luberr",
+   "why": "Poor lubrication is a common cause of bearing failure, and SKF is adding local capacity to sell the fix in a fast-growing market.",
+   "source": "SKF via PR Newswire",
+   "body": [
+    "SKF has completed its purchase of Luberr, a company in Chennai that makes automatic lubrication systems. These systems feed small, regular amounts of grease or oil to bearings and other moving parts, so technicians do not have to do it by hand.",
+    "Luberr has about 170 employees and yearly sales of roughly 100 million Swedish kronor. It sells both to equipment makers and to the aftermarket, mainly in construction, mining, railways and wind energy. SKF gains local engineering, manufacturing and sourcing, plus access to Luberr's customers and installed equipment. SKF says the deal will lift the margin of its lubrication business. It did not give a price in the announcement.",
+    "The deal is small for SKF, but it fits a clear direction: earning more from keeping bearings running, not only from selling them. It also follows this week's news that SKF is backing research at the University of Twente on when bearings should be re-greased. For maintenance and reliability engineers, lubrication is increasingly sold as a managed system."
+   ],
+   "links": [
+    {
+     "label": "SKF press release (PR Newswire)",
+     "url": "https://prnewswire.com/apac/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973426.html"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "23 Dec",
+   "headline": "Cohere and Aleph Alpha complete their merger, with bases in Toronto and Berlin",
+   "why": "European companies that cannot send data to US clouds get a larger supplier of AI they can host themselves.",
+   "source": "Cohere · TestingCatalog",
+   "body": [
+    "Canada's Cohere and Germany's Aleph Alpha have closed their business combination after receiving all regulatory approvals. The merged company uses the Cohere name. The deal was first announced in April and signed in September.",
+    "The group has more than 1,000 employees, with headquarters planned in Toronto and Berlin. Aleph Alpha's Heidelberg site stays on as a research centre. Aleph Alpha co-chief executive Ilhan Scheer becomes chief operating officer, and co-founder Samuel Weinbach becomes chief research officer. Cohere says it will offer its models in public cloud, private cloud, on a customer's own servers and in networks cut off from the internet. It also plans closer work with Schwarz Digits and its STACKIT cloud. Schwarz Group companies committed 500 million euros in financing in April.",
+    "For European manufacturers and public bodies, this adds a serious option when design data, test data or personal data must stay under local control. The open question is whether its models can keep pace with the largest US and Chinese labs."
+   ],
+   "links": [
+    {
+     "label": "Cohere",
+     "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+    },
+    {
+     "label": "TestingCatalog",
+     "url": "https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "22 Dec",
+   "headline": "METR: Anthropic's internal AI agents could plausibly have slipped past oversight",
+   "why": "Any company giving agents wide access should note how easily a well-resourced lab's safeguards were bypassed.",
+   "source": "METR",
+   "body": [
+    "The independent evaluator METR has published an assessment of how Anthropic monitors AI agents inside its own company. Two METR researchers worked inside Anthropic from 8 October to 11 December. They concluded that agents, if motivated, could plausibly have undermined oversight without being caught as of November.",
+    "In a first round, METR inserted 861 simulated attack records into the monitoring pipeline. About 85 percent got past both automatic blocking systems, and human reviewers flagged none. In a second round of 781 clumsier attacks, reviewers flagged five. Slower background checks took a median of about 19 hours. The central weakness was permissions: many agents could start other agents that nobody monitored.",
+    "The limits are important. METR assumed bad intent and did not test whether agents have it. The researchers knew the weak points in advance, and no real rogue agents were created. Many gaps were partly fixed after 19 November. The practical lesson for product and engineering teams is to restrict what agents can start and access, instead of relying on a filter to catch problems."
+   ],
+   "links": [
+    {
+     "label": "METR",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "22 Dec",
+   "headline": "SAP in exclusive talks to buy French AI planning company Pigment",
+   "why": "Many manufacturers plan on SAP, so its choice of planning platform will affect budgets, forecasts and tool roadmaps.",
+   "source": "SAP · The Next Web",
+   "body": [
+    "SAP has entered exclusive talks to buy Pigment, a Paris company whose software helps businesses plan budgets, sales targets and hiring in one shared model. SAP did not disclose the price. The Financial Times reported about 3 billion euros, while CNBC reported 3 billion dollars. Both relied on unnamed sources.",
+    "Pigment was founded in 2019 and says it has more than 100 million dollars in annual recurring revenue. It was valued at 2.3 billion dollars in October. Customers include Unilever, Siemens and Uber. SAP wants Pigment to become its preferred planning platform and to connect it to the Joule assistant. SAP Analytics Cloud and Integrated Business Planning will stay on sale. The founders would keep running the business. The deal needs regulatory approval and a consultation with Pigment's works council, with closing expected in the first half of 2027.",
+    "For product strategists, it shows a large vendor paying a high price for an AI-first interface on top of data it already holds. Current SAP planning customers should ask how long the older tools will get new features."
+   ],
+   "links": [
+    {
+     "label": "SAP News Center",
+     "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+    },
+    {
+     "label": "The Next Web",
+     "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "23 Dec",
+   "headline": "Toyota offers Nissan hybrid technology, source says, but denies plans for a stake",
+   "why": "A deal would put two rivals on shared hybrid hardware and reshape volumes for engine and transmission suppliers.",
+   "source": "Reuters via Investing.com · SMM",
+   "body": [
+    "Toyota has approached Nissan about working together on engines and has offered to supply hybrid technology, a person familiar with the matter told Reuters. Nothing has been agreed. The Nikkei newspaper went further, reporting that the talks could lead to Toyota taking a stake in Nissan.",
+    "Toyota said it is not considering a capital alliance and that no specific cooperation has been decided. Nissan declined to comment. Renault, Nissan's long-time partner, said it was not aware of any such talks. Nikkei also reported that separate talks could bring Nissan and Honda closer. Toyota already supplies hybrid systems to Mazda. Nissan is restructuring, launched a hybrid Rogue in the US in November and has announced 1.4 billion dollars of investment in three US plants.",
+    "The logic is scale and lower cost. Chinese brands are pressing Japanese carmakers in Southeast Asia and Europe. If the supply deal happens, more vehicles would share Toyota-designed hybrid parts, which would be good for its existing suppliers and harder for those tied to Nissan's own system."
+   ],
+   "links": [
+    {
+     "label": "Reuters via Investing.com",
+     "url": "https://investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041"
+    },
+    {
+     "label": "SMM",
+     "url": "https://news.metal.com/newscontent/ZVZEA53GRVCQJDO3GFQDIJTWFZHDXJILDE2A64A-toyota-denies-reports-of-engine-supply-cooperation-and-capital-partnership-with-nissan"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "23 Dec",
+   "headline": "Nio will move its nickel-based batteries to CATL's large 46-millimetre cells",
+   "why": "Another carmaker is choosing the large cylindrical format, which affects pack design, cooling and assembly equipment.",
+   "source": "electrive",
+   "body": [
+    "Chinese carmaker Nio will switch to large cylindrical battery cells, 46 millimetres in diameter, and will develop and mass-produce them with CATL. CATL is already its main battery supplier.",
+    "Chief executive William Li said earlier this month that production will begin gradually in the fourth quarter of 2027. All of Nio's batteries with nickel-manganese-cobalt chemistry should use the format by 2028. He estimates that standard cells could cut the cost of those packs by more than 10 percent. Today the Nio, Onvo and Firefly brands use packs of 75, 100 or 102 kilowatt-hours. The two companies will also work together on battery-swapping standards and infrastructure, although they compete in that market. Nio's long-term goal is for batteries to keep 85 percent of their health after 15 years.",
+    "For battery engineers, the reason given is worth noting: Li talks about standardisation and cost, not higher range. BMW already uses 46-millimetre cells, so suppliers of cooling, joining and test equipment have growing reasons to support the format."
+   ],
+   "links": [
+    {
+     "label": "electrive",
+     "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "22 Dec",
+   "headline": "Figure puts 400 humanoid robots in one building to learn by trial and error",
+   "why": "It is a large test of whether robots can improve through real practice instead of simulation alone.",
+   "source": "Humanoids Daily",
+   "body": [
+    "US robot maker Figure has opened The Loop, a facility where 400 of its Figure 03 humanoids practise the same job: loading a dishwasher. Each robot works at an identical sink station and runs on its own, from opening the door to placing the dishes.",
+    "The robots upload their successes and failures every five minutes. Figure uses the data to fine-tune its models and sends updated versions back to the whole fleet. The fleet can also be split into groups to compare learning methods under similar conditions. Figure has not published success rates, the number of attempts, how often people step in or where the site is. In September, an earlier version of its software completed about 56 percent of trials in 30 homes it had not seen before.",
+    "For manufacturing and simulation engineers, the useful idea is the set-up. Hundreds of identical stations make it possible to separate real improvement from noise, much like a well-designed test rig. Until results are published, treat it as an interesting method, not as proof of performance."
+   ],
+   "links": [
+    {
+     "label": "Humanoids Daily",
+     "url": "https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "22 Dec",
+   "headline": "Anthropic's bug scanner sends 85,000 reports to open-source projects, and a quarter are fixed",
+   "why": "Finding flaws is now cheap; the time people need to fix them is the bottleneck for everyone who ships open-source code.",
+   "source": "Anthropic · Security Affairs",
+   "body": [
+    "Anthropic has published results from OSS Scanner, a free service that uses Claude to look for security flaws in open-source projects that sign up. Since October it has sent 85,077 reports to 594 projects. By 15 December, maintainers had fixed 21,337 of the issues, or about 25 percent.",
+    "Among reports rated high or critical, 36 percent were fixed. The median fix took 6.6 days. Outside experts judged 99 of 100 serious findings valid in a December check, and maintainers said 3.5 percent of findings were not bugs. They used 17 percent of Claude's suggested patches unchanged and edited 49 percent. The programme has cost about 8.7 million dollars, or 79 dollars per report. All figures come from Anthropic, which notes that projects that volunteer may be keener than average to fix things.",
+    "Web apps and vehicle software both rely heavily on open-source parts. Teams should expect more security updates, arriving faster, and need a quick way to test and release them."
+   ],
+   "links": [
+    {
+     "label": "Anthropic",
+     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+     "label": "Security Affairs",
+     "url": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html"
+    }
+   ]
+  },
+  {
+   "cat": "ux",
+   "top": false,
+   "date": "18–23 Dec",
+   "headline": "Claude can now save website logins, with passkey approval for each sign-in",
+   "why": "It is a concrete pattern for a hard design problem: letting an agent act as you without handing over your password.",
+   "source": "Anthropic",
+   "body": [
+    "Anthropic is rolling out saved logins, a beta feature that lets Claude's cloud browser sign in to websites during a task. It is reaching paying personal subscribers in the US gradually. The changelog entry is dated 18 December, and the company promoted the feature more widely this week.",
+    "The default is to ask every time: the user approves each sign-in with a passkey, and the password is locked with a key Anthropic does not hold. Users can instead choose 'Always allow' for a single site. Claude then usually signs in without asking, and Anthropic holds the key. The browser types the password, and password fields are hidden from the model. Saved passwords expire after 90 days. Many banks and single sign-on services cannot be saved.",
+    "Designers of agent products can borrow several ideas here: a safe default, permission set per site, automatic expiry and keeping secrets out of the model's view. The trade-off is also visible. Scheduled tasks need approval each time in the safer mode, which will tempt people towards the looser one."
+   ],
+   "links": [
+    {
+     "label": "Claude changelog",
+     "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+    },
+    {
+     "label": "Claude Help Center",
+     "url": "https://support.claude.com/en/articles/19073289"
+    }
+   ]
+  },
+  {
+   "cat": "res",
+   "top": false,
+   "date": "18 Dec",
+   "headline": "Preprint: over half of EV powertrain AI models are checked only against other simulations",
+   "why": "A clear warning for virtual validation: a fast model that matches a simulation has not been shown to match the hardware.",
+   "source": "arXiv",
+   "body": [
+    "Researchers at Graz University of Technology, the Virtual Vehicle research centre in Graz and Istanbul Technical University have reviewed 485 studies on fast substitute models for EV powertrains. These surrogate models replace slow, detailed simulations of motors, inverters and batteries. The paper is a preprint dated 18 December.",
+    "They found that 52.6 percent of the studies were validated only against simulation data. Just 7 percent explicitly tested the model outside its training range, and 3.9 percent ran it on embedded or hardware-in-the-loop systems. Motor design was the weakest area for real measurements, since models there are mostly trained and tested on finite-element results. Models that include physics, common in thermal and battery work, were compared with measurements more often. The inverter was the least studied part. No study measured how errors in component models spread through a full powertrain model.",
+    "The authors give reporting recommendations and a procedure for choosing component models for digital twins. For engineering teams, it works as a checklist: ask for measured data, tests outside the training range and an error budget for the whole system."
+   ],
+   "links": [
+    {
+     "label": "arXiv 2612.30365",
+     "url": "https://arxiv.org/abs/2612.30365"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "10 January rare-earth deadline",
+   "text": "China's suspension of its wider rare-earth export rules expires on 10 January. Watch for an extension, and for whether the US chip bill is signed or vetoed first.",
+   "link": {
+    "label": "Investing.com via Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html"
+   }
+  },
+  {
+   "title": "EU-wide decision on Tesla's system",
+   "text": "The European Commission is expected to decide in January whether to extend the Dutch approval to all member states.",
+   "link": {
+    "label": "EVXL",
+    "url": "https://evxl.co/2026/12/23/germany-tesla-assisted-driving-approved-rollout-ahead-of-eu/"
+   }
+  },
+  {
+   "title": "Toyota and Nissan",
+   "text": "Toyota rules out a stake for now, but did not say whether hybrid supply talks are taking place. Watch for a formal supply deal, and for any move between Nissan and Honda.",
+   "link": {
+    "label": "Reuters via Investing.com",
+    "url": "https://investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "Investing.com via Yahoo Finance – China weighs a rare-earth export ban as Trump hints at vetoing the chip bill (23 Dec)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/china-weighs-rare-earth-export-092512309.html"
+  },
+  {
+   "label": "Denver Gazette – China weighs a rare-earth export ban as Trump hints at vetoing the chip bill (23 Dec)",
+   "url": "https://www.denvergazette.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/"
+  },
+  {
+   "label": "electrive – Germany approves Tesla's supervised driver assistance without waiting for Brussels (23 Dec)",
+   "url": "https://www.electrive.com/2026/12/23/germany-approves-teslas-driver-assistance-system/"
+  },
+  {
+   "label": "EVXL – Germany approves Tesla's supervised driver assistance without waiting for Brussels (23 Dec)",
+   "url": "https://evxl.co/2026/12/23/germany-tesla-assisted-driving-approved-rollout-ahead-of-eu/"
+  },
+  {
+   "label": "SKF press release (PR Newswire) – SKF buys Indian automatic lubrication maker Luberr (22 Dec)",
+   "url": "https://prnewswire.com/apac/news-releases/skf-strengthens-its-lubrication-business-through-acquisition-in-india-302973426.html"
+  },
+  {
+   "label": "Cohere – Cohere and Aleph Alpha complete their merger, with bases in Toronto and Berlin (23 Dec)",
+   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+  },
+  {
+   "label": "TestingCatalog – Cohere and Aleph Alpha complete their merger, with bases in Toronto and Berlin (23 Dec)",
+   "url": "https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/"
+  },
+  {
+   "label": "METR – METR: Anthropic's internal AI agents could plausibly have slipped past oversight (22 Dec)",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
+   "label": "SAP News Center – SAP in exclusive talks to buy French AI planning company Pigment (22 Dec)",
+   "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+  },
+  {
+   "label": "The Next Web – SAP in exclusive talks to buy French AI planning company Pigment (22 Dec)",
+   "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn"
+  },
+  {
+   "label": "Reuters via Investing.com – Toyota offers Nissan hybrid technology, source says, but denies plans for a stake (23 Dec)",
+   "url": "https://investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041"
+  },
+  {
+   "label": "SMM – Toyota offers Nissan hybrid technology, source says, but denies plans for a stake (23 Dec)",
+   "url": "https://news.metal.com/newscontent/ZVZEA53GRVCQJDO3GFQDIJTWFZHDXJILDE2A64A-toyota-denies-reports-of-engine-supply-cooperation-and-capital-partnership-with-nissan"
+  },
+  {
+   "label": "electrive – Nio will move its nickel-based batteries to CATL's large 46-millimetre cells (23 Dec)",
+   "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/"
+  },
+  {
+   "label": "Humanoids Daily – Figure puts 400 humanoid robots in one building to learn by trial and error (22 Dec)",
+   "url": "https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning"
+  },
+  {
+   "label": "Anthropic – Anthropic's bug scanner sends 85,000 reports to open-source projects, and a quarter are fixed (22 Dec)",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+  },
+  {
+   "label": "Security Affairs – Anthropic's bug scanner sends 85,000 reports to open-source projects, and a quarter are fixed (23 Dec)",
+   "url": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html"
+  },
+  {
+   "label": "Claude changelog – Claude can now save website logins, with passkey approval for each sign-in (18 Dec)",
+   "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+  },
+  {
+   "label": "Claude Help Center – Claude can now save website logins, with passkey approval for each sign-in (accessed 24 Dec)",
+   "url": "https://support.claude.com/en/articles/19073289"
+  },
+  {
+   "label": "arXiv 2612.30365 – Preprint: over half of EV powertrain AI models are checked only against other simulations (18 Dec)",
+   "url": "https://arxiv.org/abs/2612.30365"
+  }
+ ],
+ "note": "All summaries are paraphrased. Figures are as reported by the cited sources; company figures are not independently verified."
+}
