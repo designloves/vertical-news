@@ -61,7 +61,9 @@ def spoken_text(date, edition):
     d = datetime.date.fromisoformat(date)
     long_date = f"{d.strftime('%A')} {d.day} {d.strftime('%B')} {d.year}"
     brief = str(edition.get("brief", "")).strip() or fallback_brief(edition)
-    text = f"Vertical News. {long_date}. {brief} That's the brief. The full stories are on the page."
+    # Most written briefs already open with the name and date; only announce them when the brief doesn't.
+    intro = "" if "vertical news" in brief[:200].lower() else f"Vertical News. {long_date}. "
+    text = f"{intro}{brief} That's the brief. The full stories are on the page."
     text = re.sub(r"(\d)\s*[–-]\s*(\d)", r"\1 to \2", text)   # 21–22 -> 21 to 22
     text = text.replace(" · ", ", ").replace("—", ", ").replace("–", ", ")
     return re.sub(r"\s+", " ", text).strip()
