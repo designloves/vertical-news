@@ -1,393 +1,321 @@
 {
- "date": "2026-12-27",
- "weekday": "Sunday",
- "covers": "Thu 24 – Sun 27 Dec",
- "glance": "SK hynix has started mass production of HBM4E, the next generation of memory for AI accelerators, ahead of schedule. Alpine has told owners of 1,783 electric A390s in France to stop driving because a rear inverter fault could cause a fire. Japan now allows driverless vehicles without steering wheels or pedals, under narrow conditions.",
- "brief": "Here is your Vertical News brief for Sunday, the twenty-seventh of December. SK hynix says it has started mass production of HBM4E, its next generation of memory for AI chips, ahead of schedule. In France, Alpine has told the owners of 1,783 electric A390s to stop driving at once. A fault in the rear inverter could cause a fire, although no injuries have been reported. In Japan, rules that take effect today let driverless vehicles without a driver's seat do without a steering wheel or pedals, but only if they can be moved by hand at no more than six kilometres an hour. Verne, Pony A.I. and Uber plan robotaxi tests in Berlin from spring 2027. The Chinese carmaker GAC has dropped its 2026 target for solid-state battery trials, saying its cells are not yet good enough for cars. China has also begun a wider insurance scheme for cars with assisted driving, and its recall entries have reached almost eleven million this year. XPeng has reportedly moved its powertrain chief full time to humanoid robots. A new preprint finds that robot policies built on video models beat those built on language models in most tests. Paid ChatGPT and Codex users can now generate sound effects and music. A Japanese forum has drafted rules for who pays when an AI shopping agent buys the wrong thing. Court papers show Meta paying more than one hundred million dollars a year for news. And India is asking whether it needs a dedicated law on artificial intelligence.",
- "stories": [
-  {
-   "cat": "gen",
-   "top": true,
-   "date": "27 Dec",
-   "headline": "SK hynix starts mass production of HBM4E memory for AI chips ahead of schedule",
-   "why": "Memory supply limits how fast AI computing can grow, and that shapes the cost of everything from chatbots to simulation",
-   "source": "SK hynix · Aju Press",
-   "body": [
-    "SK hynix said on 27 December that it has finished developing HBM4E and started mass production earlier than planned. HBM, or high-bandwidth memory, is the stacked memory that sits next to AI processors and feeds them data.",
-    "The first product stacks eight memory dies for 32 GB per unit. The company quotes data speeds above 16 gigabits per second per pin and power efficiency more than 20% better than HBM4. Production units will go to several global customers for qualification, so volume shipments still depend on their approval. A 12-layer, 48 GB version has been sampling since June. Samsung plans to start HBM4E production in the first half of 2027. Even so, TrendForce expects Samsung to take the lead in HBM revenue next year with 40%, against 32% for SK hynix.",
-    "For teams that buy AI computing, whether for product features or engineering simulation, stronger competition in memory is welcome. Relief may take time, however: Samsung and Micron have both said their 2027 HBM supply is sold out."
-   ],
-   "links": [
+  "date": "2026-12-27",
+  "weekday": "Sunday",
+  "covers": "Sat 26 Dec",
+  "glance": "China says it will retaliate if the US chip export bill becomes law, and Beijing's industry ministry puts AI in manufacturing and curbs on battery overcapacity at the top of its 2027 plan. In Sweden, a new report says Chinese electric truck makers are lining up to challenge Scania and Volvo on price. Also: Ant Group's new open model, a suspected AI-assisted hack in South Korea, and Simcenter 3D's year-end release.",
+  "brief": "Here is your Vertical News brief for Sunday, the twenty-seventh of December. China says it will hit back if President Trump signs the chip export bill that Congress has passed. The bill tightens exports of AI chips and chipmaking tools, and Beijing warns it will cause chaos in global supply chains. Past retaliation has targeted critical minerals used in car electronics and motors. China's industry ministry has also set its priorities for 2027. They include a push to bring AI into manufacturing and plans to regulate capacity in lithium-ion batteries, though no quotas have been given. Real limits could end the steep fall in battery cell prices. In Sweden, Ekot reports that Chinese electric truck makers are preparing to challenge Scania and Volvo on price. More than ninety percent of the world's electric trucks were built in China last year, and only about three percent in the EU. In other news, Ant Group has released Ling-3.3-flash, an open-weight model that reads text, images and video with a one-million-token context. South Korea's customs agency says a suspected AI-assisted attack may have exposed data on eight hundred and sixty thousand travellers. Siemens has released Simcenter 3D 2612, with much faster Nastran frequency response and shock analysis, by its own benchmarks. Volvo Cars now aims to save more than five billion kronor and won't rule out more layoffs next year. Xiaomi is investing about ninety-nine million dollars in battery maker CALB as CATL's market share slips. And Geely will show robotic charging and an in-car AI agent platform at CES in January.",
+  "stories": [
     {
-     "label": "SK hynix",
-     "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      "cat": "gen",
+      "top": true,
+      "date": "26 Dec",
+      "headline": "China vows to retaliate if the US chip export bill becomes law",
+      "why": "Tighter controls on AI chips and chipmaking tools could disrupt supply chains for electronics, vehicles and the cloud services product teams rely on",
+      "source": "AFP via Digital Journal · eNCA",
+      "body": [
+        "China's commerce and foreign ministries said on Friday that Beijing will respond with countermeasures if President Trump signs the chip export bill Congress passed with support from both parties. The bill tightens rules on exporting AI-relevant semiconductors and chipmaking equipment, would keep Chinese firms out of data centres abroad, and further limits their access to high-precision tools such as ASML's lithography machines. Trump, who had earlier hinted at a veto, now says he will sign it.",
+        "The commerce ministry warned the law would cause chaos in global supply chains, and a foreign ministry spokesman said it severely undermines relations. The dispute comes days after the two countries extended their trade truce to 10 July.",
+        "For European manufacturers this matters on two fronts. Chinese retaliation in past rounds has targeted critical raw materials such as gallium, germanium and rare earths, which sit deep in automotive electronics and electric motors. And US rules that reach into allies' equipment exports put Dutch and other European toolmakers in the middle. Watch whether Beijing names specific measures once the bill is signed."
+      ],
+      "links": [
+        {
+          "label": "Digital Journal (AFP)",
+          "url": "https://www.digitaljournal.com/article/china-vows-to-retaliate-against-us-chip-export-controls/"
+        },
+        {
+          "label": "eNCA (AFP)",
+          "url": "https://www.enca.com/business/china-vows-retaliate-against-us-chip-export-controls"
+        }
+      ]
     },
     {
-     "label": "Aju Press",
-     "url": "https://www.ajupress.com/view/20261227095623258"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": true,
-   "date": "24–26 Dec",
-   "headline": "Alpine tells 1,783 A390 owners in France to stop driving over an inverter fire risk",
-   "why": "A power electronics fault has taken a new electric model off the road within about a year of its first deliveries",
-   "source": "Clubic · Electric Vehicles",
-   "body": [
-    "Alpine, Renault Group's sports car brand, has told the owners of 1,783 electric A390s in France to stop driving them immediately. Dealers began calling on 24 December, and a formal alert followed. Owners are told not to drive even to a workshop; Alpine will collect the cars, carry out checks and repairs free of charge, and provide loan cars.",
-    "The suspected part is the rear inverter, which turns the battery's direct current into alternating current for the two rear motors. The part can overheat, causing a breakdown, and Alpine says it cannot rule out a fire. The battery is not suspected, no injuries have been reported, and the root cause is still being investigated. In February 2025, Renault recalled 15,722 Renault 5 and Alpine A290 cars over a different inverter problem, which was fixed with reprogramming.",
-    "For powertrain and test engineers, the case underlines the value of thermal and durability validation of inverters under real loads. It also comes at a difficult time for the Dieppe plant, where output had fallen to seven cars a day before production stopped on 11 December."
-   ],
-   "links": [
-    {
-     "label": "Clubic",
-     "url": "https://www.clubic.com/actualite-645793-alpine-a390-rappel-risque-incendie-onduleur-ne-plus-rouler.html"
+      "cat": "eng",
+      "top": true,
+      "date": "26 Dec",
+      "headline": "China's industry ministry makes AI in manufacturing and battery capacity curbs 2027 priorities",
+      "why": "Beijing's plan points to faster factory automation in China and possible limits on the battery overcapacity that has pushed cell prices down worldwide",
+      "source": "N Globe News · Archyde · WorldAttention",
+      "body": [
+        "China's Ministry of Industry and Information Technology (MIIT) published ten priority tasks for 2027 after its national work conference in Beijing on 25–26 December. They include an \"AI plus manufacturing\" drive, a campaign to put AI into three product categories, an internet for AI agents, very large computing clusters, 6G research, and high-quality industrial datasets with trusted data spaces. No budgets or timetables were published.",
+        "The ministry also said it will regulate production capacity in solar and lithium-ion batteries in 2027 to end what it calls disorderly, irrational competition. It gave no quotas, and has not said whether limits would apply to existing plants or only to new ones. Reports cite planned Chinese battery capacity of about 2,600 GWh for 2026, against roughly 1,750 GWh of output in 2025.",
+        "For European OEMs and suppliers, real capacity limits could end the steep fall in Chinese cell prices that has made battery packs cheaper, while also easing price pressure on European cell makers. The AI-in-manufacturing push signals more state support for Chinese factory automation and robotics competitors."
+      ],
+      "links": [
+        {
+          "label": "N Globe News",
+          "url": "https://nglobenews.com/en/article/china-miit-2027-ten-tasks-ai-manufacturing-6g-mega-clusters-2026-12-26"
+        },
+        {
+          "label": "Archyde",
+          "url": "https://www.archyde.com/china-regulate-solar-lithium-battery-capacity-2027/"
+        },
+        {
+          "label": "WorldAttention",
+          "url": "https://worldattention.com/stories/china-miit-2027-solar-and-battery-capacity-regulation-initiative-c74f4a1b6d"
+        }
+      ]
     },
     {
-     "label": "Electric Vehicles",
-     "url": "https://eletric-vehicles.com/renault/alpine/alpine-tells-1800-a390-owners-to-stop-driving-over-fire-risk/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": true,
-   "date": "25–27 Dec",
-   "headline": "Japan lets driverless vehicles do without steering wheels and pedals",
-   "why": "A major car market now has general rules for vehicles designed with no driver's seat",
-   "source": "Electric Vehicles · Drive Tesla",
-   "body": [
-    "Japan's transport ministry has dropped the requirement for a steering wheel, accelerator and brake pedal in automated vehicles that have no driver's seat. The change was published on 25 December and, according to the ministry's press release, takes effect on 27 December.",
-    "The scope is narrow. It covers only vehicles that can be driven manually at no more than 6 km/h. Rules on mirrors and driver warnings also stop applying to them. Passenger vehicles must still meet occupant protection rules, including crash tests, while driverless trucks are exempt from some of these. The change approves no specific vehicle, and driverless operation still needs a separate permit. Tesla has told a Japanese government panel that its launch date for the Cybercab there is undecided.",
-    "The change follows amendments adopted by the UN vehicle regulation forum in June 2026. A related standard for Level 3 and Level 4 systems applies to new models in Japan from 30 January 2027 and to models already in production from September 2028. It requires systems to be at least as safe as a competent and careful human driver, which puts the weight on scenario-based testing and evidence from simulation."
-   ],
-   "links": [
-    {
-     "label": "Electric Vehicles",
-     "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-launch-undecided-as-japan-eases-steering-wheel-rule/"
+      "cat": "auto",
+      "top": true,
+      "date": "26 Dec",
+      "headline": "Chinese electric truck makers line up to challenge Scania and Volvo in Europe",
+      "why": "Cheaper Chinese battery trucks could squeeze Swedish truck makers and their suppliers just as Europe's heavy-duty transition gathers pace",
+      "source": "Sveriges Radio Ekot · Oskarshamns-Nytt",
+      "body": [
+        "Sveriges Radio's Ekot reported on 26 December that Chinese manufacturers of electric trucks are preparing to sell in Europe at lower prices than the established brands. Citing the IEA's Global EV Outlook 2026, it says about 440,000 electric trucks were built worldwide in 2025, more than 90 percent of them in China and only about 3 percent in the EU. Few Chinese-built e-trucks have been exported so far, and European makers held about two-thirds of the EU electric truck market in 2025.",
+        "Scania opened a plant in Rugao, China, in October 2025, and its CEO said in October that e-truck orders are rising in Europe but the shift is still too slow. Scania's Oskarshamn site, which builds cabs for European production with about 2,700 employees, has announced no changes.",
+        "For engineers at Volvo Group, Scania and their suppliers, the threat is about cost: Chinese makers build at far greater scale. Expect European competition to hinge on total cost of ownership, uptime, service networks and validated durability rather than purchase price alone."
+      ],
+      "links": [
+        {
+          "label": "Oskarshamns-Nytt",
+          "url": "https://www.oskarshamns-nytt.se/nytt-hot-mot-scania-och-volvo-billigare-lastbilar-fran-kina/"
+        },
+        {
+          "label": "Sveriges Radio",
+          "url": "https://www.sverigesradio.se/artikel/svenska-lastbilsjattar-utmanas-av-kina"
+        }
+      ]
     },
     {
-     "label": "Drive Tesla",
-     "url": "https://driveteslacanada.ca/news/japan-driverless-vehicle-rules/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "24 Dec",
-   "headline": "Verne, Pony.ai and Uber plan robotaxi tests in Berlin from spring 2027",
-   "why": "Germany's capital becomes a test site for a European operator using Chinese self-driving technology",
-   "source": "electrive",
-   "body": [
-    "Croatian robotaxi company Verne plans to bring its service to Berlin together with Pony.ai and Uber. Verne will run the fleet, Pony.ai will supply the self-driving system, and rides will eventually be bookable in both the Verne and Uber apps. The first test drives, without paying passengers, are scheduled for spring 2027.",
-    "Germany's motor transport authority, KBA, has granted Verne a nationwide permit to test Level 4 vehicles on public roads. Testing starts in the city centre and will later extend to parts of three further districts. Berlin is the partnership's third European city after Zagreb, where a commercial service began in April 2026, and Manchester. The partners have not said how many cars will be used, whether safety drivers will be on board, or when paid rides will begin.",
-    "For European suppliers and engineers, the project adds another real-world Level 4 programme under German rules. It also shows how the work is being divided: one company owns operations, another the driving software and a third the customer relationship."
-   ],
-   "links": [
-    {
-     "label": "electrive",
-     "url": "https://www.electrive.com/2026/12/24/verne-pony-ai-and-uber-plan-robotaxi-service-in-berlin/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "25 Dec",
-   "headline": "GAC drops its 2026 target for solid-state battery trials, saying cells are not ready for cars",
-   "why": "It is a frank reminder of the gap between a working cell and one that can go into series production",
-   "source": "CarNewsChina",
-   "body": [
-    "Chinese carmaker GAC said on 25 December that it can now produce all-solid-state battery cells above 60 Ah. At the same time, it told investors that cycle life and consistency between cells still fall short of what mass production for cars requires. It dropped its target of small-batch vehicle trials by late 2026 and gave no new date.",
-    "GAC first presented the technology in April 2024, claiming an energy density above 400 Wh/kg. A pilot line in Panyu began running in November 2025, using dry-process electrodes and solid electrolyte films. The company has not disclosed the energy density or production yield of its current cells. Rivals are keeping their dates for now: CATL still aims for small-batch production in 2027, and BYD also has 2027 targets.",
-    "For vehicle programmes, the message is to treat solid-state dates with caution. Consistency across thousands of cells is a manufacturing and testing problem as much as a chemistry one, and it is usually where schedules slip."
-   ],
-   "links": [
-    {
-     "label": "CarNewsChina",
-     "url": "https://carnewschina.com/2026/12/25/gac-solid-state-battery-drops-2026-target/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "26 Dec",
-   "headline": "China's new insurance for assisted driving covers its first car models",
-   "why": "Insurers are starting to price software and sensors as separate risks, which affects product design as well as ownership costs",
-   "source": "CarNewsChina",
-   "body": [
-    "China has started a broader insurance scheme for connected cars with advanced assisted driving. The pilot was launched in Beijing on 5 December, and on 26 December the Stelato S9 saloon and S9T estate, developed by BAIC and Huawei, became the first eligible models.",
-    "The cover includes navigation-assisted driving on motorways and city streets, automated parking and valet parking. It also extends to lidar sensors, subscription-based driving software and, as an option, losses linked to paid software or hardware updates. It protects users, not only drivers, so someone operating the car from outside is included. Another option doubles the coverage limit while automated driving is active. Incidents that happen during assisted driving are left out of claim-frequency calculations, which should protect the owner's no-claims discount.",
-    "For product and software teams, the scheme shows assisted driving being treated as an insurable service with its own terms. It also raises the value of reliable driving logs, because insurers will need to know which mode was active when an incident occurred."
-   ],
-   "links": [
-    {
-     "label": "CarNewsChina",
-     "url": "https://carnewschina.com/2026/12/26/china-introduces-broader-insurance-for-intelligent-vehicles/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "25 Dec",
-   "headline": "China's 2026 recall entries reach 10.8 million as mechanical door release rules approach",
-   "why": "Door handles and driver monitoring, both interface design choices, drove most of the year's recalls",
-   "source": "CarNewsChina",
-   "body": [
-    "Carmakers in China had filed about 10.8 million vehicle recall entries by 17 December, up from 6.8 million vehicles in 2025, according to a tally of regulator filings. The entries are not unique cars, because campaigns overlap and some fixes are software updates.",
-    "Tesla accounts for almost 53% of the total through two largely overlapping filings in August. One concerned markings for interior emergency door releases, the other driver-attention software. Across the industry, emergency door releases led to more than 4.27 million entries and driver-assistance systems to about 2.83 million. Volkswagen Group ranked second with about 819,000 entries.",
-    "A new Chinese standard, GB 48001-2026, requires mechanical releases inside and outside every side door. Most requirements apply to new type approvals from 1 January 2027, with later dates for some rules and for models already approved. A similar proposal is under discussion at the UN level, and US regulators have agreed to begin rulemaking. For design teams, the lesson is clear: hidden controls must still be easy to find and use in an emergency, even without power."
-   ],
-   "links": [
-    {
-     "label": "CarNewsChina",
-     "url": "https://carnewschina.com/2026/12/25/10-8m-china-recalls-2026-tesla-door-handle-standard/"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "top": false,
-   "date": "25 Dec",
-   "headline": "XPeng reportedly moves its powertrain chief full time to humanoid robots",
-   "why": "Electric drive know-how, including motors and transmissions, is moving from cars into robot joints",
-   "source": "Electric Vehicles",
-   "body": [
-    "XPeng has taken vice president Gu Jie off its powertrain centre and assigned him full time to its humanoid robot unit, according to a report by 21st Century Business Herald. The company has not announced the move. Gu, who spent 13 years at Delphi before joining XPeng in 2021, is said to be responsible for the complete hardware of the IRON robot and for taking it into mass production.",
-    "Hardware production is now planned for January 2027, after an earlier target of the end of 2026. The line in Guangzhou is designed to finish one robot every two and a half minutes at full capacity. Most units are expected to cost more than 300,000 yuan. Gu has said that some of the robot's precision mechanical and transmission parts face stricter design requirements than car parts.",
-    "That last point matters to bearing and drivetrain suppliers. Robot joints need compact, precise and durable components in large numbers, and carmakers entering the field bring automotive habits of cost control, validation and volume production with them."
-   ],
-   "links": [
-    {
-     "label": "Electric Vehicles",
-     "url": "https://eletric-vehicles.com/xpeng/xpeng-powertrain-chief-moves-full-time-to-humanoid-robots-report/"
-    }
-   ]
-  },
-  {
-   "cat": "res",
-   "top": false,
-   "date": "24 Dec",
-   "headline": "Preprint: robot policies built on video models beat language-based ones in most tests",
-   "why": "It offers a fairer comparison of the two main approaches to teaching robots physical tasks",
-   "source": "arXiv",
-   "body": [
-    "A preprint posted on 24 December compares two popular ways to build robot control models. Vision-language-action models start from a system trained on images and text. World action models start from a video generator that has learned how scenes change over time. Earlier comparisons often mixed different designs and training data, so the authors gave both types the same action module, demonstrations and training schedule.",
-    "The video-based policy won 62 of 114 simulated tasks and tied on 20. With a physical robot arm it succeeded in 78% of trials against 72%, and in 40% against 26.67% when distracting objects were added. The advantage depended on training with video: without it, the video-based model came out behind in all six settings tested.",
-    "The work has not been peer reviewed, and the physical test covered only four tasks. For industrial automation teams, the more useful finding may be the drop in success when the scene changes. Both approaches still failed most trials with distractors, which is far from what a production line needs."
-   ],
-   "links": [
-    {
-     "label": "arXiv",
-     "url": "https://arxiv.org/abs/2612.41454"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": false,
-   "date": "23–25 Dec",
-   "headline": "ChatGPT and Codex can now generate sound effects, ambience and music",
-   "why": "Designers can add sound to prototypes and videos in the same tool that writes the code",
-   "source": "OpenAI · AI.info",
-   "body": [
-    "OpenAI has added sound generation to ChatGPT and Codex for paying users, starting with the Go plan. From a text prompt, the tool creates layered stereo sound effects, background ambience, instrumental music and speech for games, videos and animations. It works on the web and desktop but is not yet available through the API.",
-    "There are clear limits. The tool cannot edit existing recordings, clone voices or produce songs with vocals. Each clip carries an inaudible SynthID watermark, though OpenAI says detection is harder for very short clips or when sounds are mixed. In the company's own safety tests, the lowest combined block rates were 96.3% for self-harm content and 96.6% for sexual content.",
-    "For product teams, this removes a common gap in prototyping, where interface sounds are often left until late or skipped. It could help with early concepts for alerts, onboarding and in-car feedback. Final sounds still need human judgement, accessibility checks and, in vehicles, testing against background noise and warning-sound requirements."
-   ],
-   "links": [
-    {
-     "label": "OpenAI",
-     "url": "https://deploymentsafety.openai.com/sound/safety-and-policy-evaluations"
+      "cat": "gen",
+      "top": false,
+      "date": "26 Dec",
+      "headline": "Ant Group open-sources Ling-3.3-flash, a multimodal model with a one-million-token context",
+      "why": "Another strong open-weight model under a permissive licence gives teams more choice for self-hosted AI features",
+      "source": "AI.info · WorldAttention",
+      "body": [
+        "Ant Group's inclusionAI team released Ling-3.3-flash as open weights under the MIT licence. It is a mixture-of-experts model with about 560 billion total parameters, of which about 25 billion are active for each token. It takes text, images and video as input and handles up to one million tokens of context.",
+        "The team reports that the model scores 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash, and that its hallucination rate on one benchmark fell from about 35 percent to 21 percent. These are vendor-reported figures, and some benchmark tasks were modified for the tests.",
+        "For product teams, the draw is the licence and the long context: a model of this kind can read long documents, video or codebases in one pass and can run on private infrastructure. The size still means serious GPU capacity, so most teams would use it through a hosting provider."
+      ],
+      "links": [
+        {
+          "label": "AI.info",
+          "url": "https://ai.info/news/inclusionai-ling-3-3-flash-multimodal-model"
+        },
+        {
+          "label": "WorldAttention",
+          "url": "https://worldattention.com/stories/ant-group-ling-3-3-flash-open-source-release-703658bf8b"
+        }
+      ]
     },
     {
-     "label": "AI.info",
-     "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": false,
-   "date": "25 Dec",
-   "headline": "Japanese forum drafts rules for who pays when an AI shopping agent gets it wrong",
-   "why": "The proposals read like a design brief for consent, limits and receipts in agent interfaces",
-   "source": "AI.info · PR Times",
-   "body": [
-    "The Japan Personal AI Forum has published a white paper with draft recommendations for AI agents that shop on a person's behalf. Its central idea is that the AI provider would generally cover losses when an agent orders something beyond the user's instructions. Sellers would share responsibility if they could have checked those instructions but did not. Users would remain responsible for orders within the limits they set.",
-    "The draft separates purchases by risk. Routine, low-value orders that can be cancelled could go through automatically within preset conditions. Expensive or non-refundable purchases, subscriptions and last-minute price changes would need explicit confirmation. It also asks for shared records of what was delegated, the final price and the approval, and it treats hidden instructions on product pages that manipulate agents as unfair conduct.",
-    "These are proposals from a forum, not law, and they may change. Even so, they give product designers a practical pattern: match the amount of friction to the cost and reversibility of the action, and keep a record that both sides can read."
-   ],
-   "links": [
-    {
-     "label": "AI.info",
-     "url": "https://ai.info/news/japan-personal-ai-forum-white-paper-shopping-errors"
+      "cat": "gen",
+      "top": false,
+      "date": "25 Dec",
+      "headline": "South Korea blames a suspected AI-assisted hack for exposing data on 860,000 travellers",
+      "why": "Fast, automated attacks on public web forms are a warning for any team running customer-facing sites",
+      "source": "The Next Web · Digital Trends · Morung Express",
+      "body": [
+        "The Korea Customs Service said on Christmas Day that a suspected AI-powered attack breached its online traveller declaration site, which opened in 2021. Data on an estimated 860,000 people may be exposed, including names, dates of birth, the first three characters of passport numbers and declaration details collected over about five years.",
+        "The site's operator spotted fast, automated access from outside on 22 December and blocked it. The agency asked the National Intelligence Service and the cybersecurity agency KISA for a joint inspection and is notifying people affected. Officials have not explained why they believe AI was used, and it is not yet confirmed whether data was stolen. A similar attack hit a visa-waiver site earlier in December.",
+        "For digital product teams, the lesson is practical: rate limiting, bot detection and data minimisation on simple public forms matter more when attackers can automate probing cheaply."
+      ],
+      "links": [
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+        },
+        {
+          "label": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/"
+        }
+      ]
     },
     {
-     "label": "PR Times",
-     "url": "https://prtimes.com/main/html/rd/p/000000004.000186325.html"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "top": false,
-   "date": "23–26 Dec",
-   "headline": "Court filing puts Meta's news licensing for AI above 100 million dollars a year",
-   "why": "It gives a rare look at market prices for content used in AI products",
-   "source": "AI.info, citing Business Insider",
-   "body": [
-    "Meta's news licensing deals for AI run at more than 100 million dollars a year, according to testimony cited in a court filing dated 23 December and first reported by Business Insider. The filing comes from Entrepreneur Media's copyright case against Meta in California. Meta denies infringement and argues that its use is fair.",
-    "The papers show how such deals are priced. Under one agreement from October 2024, Meta pays an unnamed publisher 11.2 million dollars a year to use its content in real-time AI answers. A separate option to use the archive for training cost a further 4.39 million dollars a year. The filing also cites an internal test in which only 0.24% of Meta AI's responses included a citation to an outside source.",
-    "For product strategists, the split between live use and training is the useful detail, because the two rights are valued separately. The figures could become a reference point for anyone buying or selling content for AI features. Meta's reply is due on 12 January, with a trial set for 3 May."
-   ],
-   "links": [
-    {
-     "label": "AI.info",
-     "url": "https://ai.info/news/meta-news-licensing-deals-100-million-annual-rate"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "24 Dec",
-   "headline": "India asks whether it needs an AI law and who answers for autonomous agents",
-   "why": "Another very large market is starting to set expectations that global digital products may have to meet",
-   "source": "MyGov India · AI.info",
-   "body": [
-    "India's Ministry of Electronics and Information Technology opened a consultation on AI regulation on 24 December. Comments are due by 31 January 2027. The paper asks whether India needs a dedicated AI law or whether voluntary standards, changes to existing laws and sector rules would be enough. Its stated guiding principle is innovation over restraint.",
-    "A notable part deals with AI agents. The ministry asks who is responsible when an agent makes a payment, shares data or gives consent through India's digital public services, especially if it exceeds its authority or is manipulated. Suggested safeguards include verifiable agent identities, limited and revocable permissions, activity logs, human approval for certain actions and a way to suspend an agent. The paper also asks whether the most capable models should be tested for safety before release.",
-    "Nothing has been decided. For companies already preparing for the EU AI Act, the overlap is worth noting: traceability, human oversight and clear roles along the supply chain appear here too, so work on these areas may be reusable across markets."
-   ],
-   "links": [
-    {
-     "label": "MyGov India",
-     "url": "https://innovateindia.mygov.in/ai-consultation/"
+      "cat": "vv",
+      "top": false,
+      "date": "24 Dec",
+      "headline": "Simcenter 3D 2612 brings faster Nastran dynamics, rotor co-simulation and an MCP server for AI clients",
+      "why": "Shorter solve times for frequency response and shock analysis speed up NVH and durability loops in vehicle programmes",
+      "source": "Siemens Simcenter blog",
+      "body": [
+        "Siemens released Simcenter 3D 2612. On a 5.5-million-degree-of-freedom model with 1,500 modes up to 400 Hz, Siemens says the eigenvalue and residual-vector stage of a Nastran modal frequency response with enforced motion ran about eight times faster than in 2606, cutting total run time by about 45 percent. Shock response spectrum calculations are two to three times faster, with the largest test model going from about 24 hours to 11.",
+        "Thermal multiphysics gains parallel solving for radiation-heavy models (up to three times faster) and adaptive time stepping for co-simulation. Rotor dynamics can now be co-simulated with Texas A&M's XLTRC2 bearing and rotor code for consortium members, and the release adds a self-hosted MCP server so AI assistants can connect to the tool.",
+        "All speed-ups are Siemens' own benchmarks. For drivetrain and e-axle teams, the frequency-response and rotor-bearing features are the ones to test on their own models."
+      ],
+      "links": [
+        {
+          "label": "Siemens Simcenter blog",
+          "url": "https://blogs.sw.siemens.com/simcenter/whats-new-in-simcenter-3d-2612"
+        }
+      ]
     },
     {
-     "label": "AI.info",
-     "url": "https://ai.info/news/india-ai-law-consultation-agent-liability"
+      "cat": "auto",
+      "top": false,
+      "date": "23 Dec",
+      "headline": "Volvo Cars aims to save more than five billion kronor and won't rule out more layoffs",
+      "why": "Deeper cuts at Sweden's biggest carmaker will reach engineering consultants and suppliers around Gothenburg",
+      "source": "Hur Bra · Volvo Cars",
+      "body": [
+        "Volvo Cars CEO Håkan Samuelsson told Dagens Nyheter the company now aims to save more than the extra five billion kronor it announced in October. He gave no new figure and announced no new layoffs, but told SVT he cannot rule out further cuts in 2027. About 2,000 of the roughly 2,500 positions already being cut are in Sweden, and about 600 of those are consultant roles.",
+        "Volvo's third-quarter revenue fell from 86.4 to 66.9 billion kronor, and it made an operating loss. Deliveries from September to November fell 17 percent year on year, although fully electric sales rose to about 55,000. Last week Volvo agreed to sell its Chengdu plant to a Geely company for about 2.25 billion kronor.",
+        "For engineers, the cuts to consultant assignments matter most: the Gothenburg engineering-services market depends heavily on Volvo work, and further savings in 2027 would hit it again."
+      ],
+      "links": [
+        {
+          "label": "Hur Bra",
+          "url": "https://hurbra.se/volvo-cars-storre-sparpaket-december-2026"
+        },
+        {
+          "label": "Volvo Cars press release",
+          "url": "https://www.volvocars.com/intl/media/press-releases/BD91713BDF25C1C1/"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "24 Dec",
+      "headline": "Xiaomi invests about 99 million dollars in battery maker CALB as CATL's share slips",
+      "why": "Carmakers buying into cell suppliers shows how important secure battery supply has become, and how CATL's lead is narrowing",
+      "source": "South China Morning Post · The Next Web",
+      "body": [
+        "Xiaomi will invest 778 million Hong Kong dollars, about 99 million US dollars, in CALB by subscribing for more than 73.8 million new Hong Kong-listed shares, according to an exchange filing. It is Xiaomi's second investment in CALB, after 2020. About 85 percent of the money will go to a 20 GWh battery plant in Xiamen due to start production by the end of 2027.",
+        "Industry data show CATL's share of China's EV battery market fell to about 42.7 percent in November, from 46.7 percent a year earlier, while CALB rose to about 8.9 percent. Xiaomi and Li Auto have also raised their stakes in a Sunwoda battery unit.",
+        "For European buyers, a more crowded Chinese cell market means more sourcing options, but also more suppliers to qualify and validate for safety and durability."
+      ],
+      "links": [
+        {
+          "label": "South China Morning Post",
+          "url": "https://scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl"
+        },
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/xiaomi-calb-99m-investment-catl-battery-share"
+        }
+      ]
+    },
+    {
+      "cat": "auto",
+      "top": false,
+      "date": "26 Dec",
+      "headline": "Geely will show robotic EV charging and an in-car AI agent platform at CES 2027",
+      "why": "Chinese OEMs are using CES to pitch in-car AI agents and automation, setting the bar for European rivals' software",
+      "source": "TechNode · National Business Daily",
+      "body": [
+        "Geely announced it will show a robotic charging system and its Super EVA automotive AI agent platform at CES 2027 in Las Vegas in January, its fourth CES in a row. It will also show electric drive systems and its Golden Brick battery technology.",
+        "The vehicles on display will include the Zeekr 9X, Zeekr 8X, Zeekr 009 MPV and Galaxy Battleship 700. Geely gave no technical details of the charging robot or the agent platform.",
+        "For in-car UX and software teams, CES 2027 is shaping up as a showcase for AI agents in cars, following GM's Gemini-based assistant and similar moves. Robotic charging also matters for automated parking and robotaxi fleets, where no driver is there to plug in."
+      ],
+      "links": [
+        {
+          "label": "TechNode",
+          "url": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027"
+        },
+        {
+          "label": "National Business Daily",
+          "url": "https://www.nbd.com.cn/articles/2026-12-25/4687284.html"
+        }
+      ]
     }
-   ]
-  }
- ],
- "watch": [
-  {
-   "title": "US chip export bill",
-   "text": "President Trump says he will sign the bill tightening exports of advanced AI chips to China, with a deadline of 1 January to decide. Beijing has threatened retaliation, which could affect electronics supply chains.",
-   "link": {
-    "label": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
-   }
-  },
-  {
-   "title": "Cause of the Alpine A390 fault",
-   "text": "Alpine is still investigating the rear inverter, and it is not yet clear how many cars outside France are affected.",
-   "link": {
-    "label": "Electric Vehicles",
-    "url": "https://eletric-vehicles.com/renault/alpine/alpine-tells-1800-a390-owners-to-stop-driving-over-fire-risk/"
-   }
-  },
-  {
-   "title": "NSK–NTN merger review",
-   "text": "Japan's competition authority is taking outside comments until mid-January on the planned merger of the two bearing makers, now in an in-depth review.",
-   "link": {
-    "label": "Tokyo Brief",
-    "url": "https://tokyobrief.com/articles/jftc-second-phase-review-nsk-ntn-joint-share-transfer"
-   }
-  }
- ],
- "sources": [
-  {
-   "label": "SK hynix – Completes development and begins mass production of HBM4E (27 Dec)",
-   "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
-  },
-  {
-   "label": "Aju Press – SK hynix starts HBM4E production as lead narrows (27 Dec)",
-   "url": "https://www.ajupress.com/view/20261227095623258"
-  },
-  {
-   "label": "Clubic – Alpine asks owners of 1,783 A390s in France to stop driving (26 Dec)",
-   "url": "https://www.clubic.com/actualite-645793-alpine-a390-rappel-risque-incendie-onduleur-ne-plus-rouler.html"
-  },
-  {
-   "label": "Electric Vehicles – Alpine tells 1,800 A390 owners to stop driving over fire risk (25 Dec)",
-   "url": "https://eletric-vehicles.com/renault/alpine/alpine-tells-1800-a390-owners-to-stop-driving-over-fire-risk/"
-  },
-  {
-   "label": "Electric Vehicles – Tesla Cybercab launch undecided as Japan eases steering wheel rule (26 Dec)",
-   "url": "https://eletric-vehicles.com/tesla/tesla-cybercab-launch-undecided-as-japan-eases-steering-wheel-rule/"
-  },
-  {
-   "label": "Drive Tesla – Japan adopts new safety rules for driverless vehicles without steering wheels (Dec)",
-   "url": "https://driveteslacanada.ca/news/japan-driverless-vehicle-rules/"
-  },
-  {
-   "label": "electrive – Verne, Pony.ai and Uber plan robotaxi service in Berlin (24 Dec)",
-   "url": "https://www.electrive.com/2026/12/24/verne-pony-ai-and-uber-plan-robotaxi-service-in-berlin/"
-  },
-  {
-   "label": "CarNewsChina – GAC hits 60Ah+ solid-state cells, then admits they aren't ready for cars (25 Dec)",
-   "url": "https://carnewschina.com/2026/12/25/gac-solid-state-battery-drops-2026-target/"
-  },
-  {
-   "label": "CarNewsChina – China introduces broader insurance for intelligent vehicles (26 Dec)",
-   "url": "https://carnewschina.com/2026/12/26/china-introduces-broader-insurance-for-intelligent-vehicles/"
-  },
-  {
-   "label": "CarNewsChina – 10.8M China auto recalls in 2026 (25 Dec)",
-   "url": "https://carnewschina.com/2026/12/25/10-8m-china-recalls-2026-tesla-door-handle-standard/"
-  },
-  {
-   "label": "Electric Vehicles – XPeng powertrain chief moves full-time to humanoid robots: report (25 Dec)",
-   "url": "https://eletric-vehicles.com/xpeng/xpeng-powertrain-chief-moves-full-time-to-humanoid-robots-report/"
-  },
-  {
-   "label": "arXiv – WAM Beats VLA on Most Tasks in a Controlled Comparison (24 Dec)",
-   "url": "https://arxiv.org/abs/2612.41454"
-  },
-  {
-   "label": "OpenAI – Sound: safety and policy evaluations (23 Dec)",
-   "url": "https://deploymentsafety.openai.com/sound/safety-and-policy-evaluations"
-  },
-  {
-   "label": "AI.info – OpenAI brings sound generation to paid ChatGPT and Codex plans (25 Dec)",
-   "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
-  },
-  {
-   "label": "AI.info – Japanese forum wants AI providers to cover agents' out-of-mandate orders (25 Dec)",
-   "url": "https://ai.info/news/japan-personal-ai-forum-white-paper-shopping-errors"
-  },
-  {
-   "label": "PR Times – Japan Personal AI Forum white paper announcement (Dec)",
-   "url": "https://prtimes.com/main/html/rd/p/000000004.000186325.html"
-  },
-  {
-   "label": "AI.info – Meta's news deals exceed $100 million annual rate, filing says (26 Dec)",
-   "url": "https://ai.info/news/meta-news-licensing-deals-100-million-annual-rate"
-  },
-  {
-   "label": "MyGov India – Consultation Paper on AI (24 Dec)",
-   "url": "https://innovateindia.mygov.in/ai-consultation/"
-  },
-  {
-   "label": "AI.info – India seeks views on AI law and liability for autonomous agents (25 Dec)",
-   "url": "https://ai.info/news/india-ai-law-consultation-agent-liability"
-  },
-  {
-   "label": "Al Jazeera – Trump set to sign bill seeking AI chip curbs on China (25 Dec)",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
-  },
-  {
-   "label": "Tokyo Brief – JFTC opens in-depth review of NSK and NTN merger (Dec)",
-   "url": "https://tokyobrief.com/articles/jftc-second-phase-review-nsk-ntn-joint-share-transfer"
-  }
- ],
- "note": "All summaries are paraphrased. Benchmark figures are vendor-reported. The XPeng story is based on a media report that the company has not confirmed."
+  ],
+  "watch": [
+    {
+      "title": "BYD's driver assistance event",
+      "text": "BYD holds a vehicle intelligence event on the evening of 27 December, Beijing time, hinting that its entry-level God's Eye C system may gain city navigation.",
+      "link": {
+        "label": "CnEVPost",
+        "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/"
+      }
+    },
+    {
+      "title": "Chip bill signing and China's response",
+      "text": "Trump says he will sign the chip export bill. Watch whether Beijing names specific countermeasures, such as limits on critical minerals.",
+      "link": {
+        "label": "Digital Journal (AFP)",
+        "url": "https://www.digitaljournal.com/article/china-vows-to-retaliate-against-us-chip-export-controls/"
+      }
+    },
+    {
+      "title": "China's battery capacity rules",
+      "text": "MIIT has promised capacity regulation for lithium-ion batteries in 2027 but no details yet. Quotas or entry rules would affect global cell prices.",
+      "link": {
+        "label": "Archyde",
+        "url": "https://www.archyde.com/china-regulate-solar-lithium-battery-capacity-2027/"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Digital Journal (AFP) – China vows to retaliate against US chip export controls (26 Dec)",
+      "url": "https://www.digitaljournal.com/article/china-vows-to-retaliate-against-us-chip-export-controls/"
+    },
+    {
+      "label": "eNCA (AFP) – China vows to retaliate against US chip export controls (26 Dec)",
+      "url": "https://www.enca.com/business/china-vows-retaliate-against-us-chip-export-controls"
+    },
+    {
+      "label": "N Globe News – China's MIIT sets ten tasks for 2027 (26 Dec)",
+      "url": "https://nglobenews.com/en/article/china-miit-2027-ten-tasks-ai-manufacturing-6g-mega-clusters-2026-12-26"
+    },
+    {
+      "label": "Archyde – China to regulate solar and lithium battery capacity in 2027 (26 Dec)",
+      "url": "https://www.archyde.com/china-regulate-solar-lithium-battery-capacity-2027/"
+    },
+    {
+      "label": "WorldAttention – MIIT 2027 capacity controls (26 Dec)",
+      "url": "https://worldattention.com/stories/china-miit-2027-solar-and-battery-capacity-regulation-initiative-c74f4a1b6d"
+    },
+    {
+      "label": "Oskarshamns-Nytt – Nytt hot mot Scania och Volvo (26 Dec)",
+      "url": "https://www.oskarshamns-nytt.se/nytt-hot-mot-scania-och-volvo-billigare-lastbilar-fran-kina/"
+    },
+    {
+      "label": "Sveriges Radio – Svenska lastbilsjättar utmanas av Kina (26 Dec)",
+      "url": "https://www.sverigesradio.se/artikel/svenska-lastbilsjattar-utmanas-av-kina"
+    },
+    {
+      "label": "AI.info – InclusionAI releases Ling-3.3-flash (26 Dec)",
+      "url": "https://ai.info/news/inclusionai-ling-3-3-flash-multimodal-model"
+    },
+    {
+      "label": "WorldAttention – Ant Group open-sources Ling-3.3-flash (26 Dec)",
+      "url": "https://worldattention.com/stories/ant-group-ling-3-3-flash-open-source-release-703658bf8b"
+    },
+    {
+      "label": "The Next Web – Suspected AI hack of South Korea customs site (25 Dec)",
+      "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers"
+    },
+    {
+      "label": "Digital Trends – South Korea blames suspected AI hack (25 Dec)",
+      "url": "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/"
+    },
+    {
+      "label": "Siemens – What's new in Simcenter 3D 2612 (24 Dec)",
+      "url": "https://blogs.sw.siemens.com/simcenter/whats-new-in-simcenter-3d-2612"
+    },
+    {
+      "label": "Hur Bra – Volvo Cars sparpaket växer (23 Dec)",
+      "url": "https://hurbra.se/volvo-cars-storre-sparpaket-december-2026"
+    },
+    {
+      "label": "Volvo Cars – Press release on Chengdu and Ghent plants (18 Dec)",
+      "url": "https://www.volvocars.com/intl/media/press-releases/BD91713BDF25C1C1/"
+    },
+    {
+      "label": "South China Morning Post – Xiaomi invests nearly US$100 million in CALB (24 Dec)",
+      "url": "https://scmp.com/business/china-evs/article/3379234/xiaomi-invests-nearly-us100-million-calb-chinas-ev-battery-makers-challenge-catl"
+    },
+    {
+      "label": "The Next Web – CALB raises $99.3M from Xiaomi (24 Dec)",
+      "url": "https://thenextweb.com/news/xiaomi-calb-99m-investment-catl-battery-share"
+    },
+    {
+      "label": "TechNode – Geely to showcase robotic EV charging and AI agents at CES 2027 (26 Dec)",
+      "url": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027"
+    },
+    {
+      "label": "National Business Daily – Geely CES 2027 (25 Dec)",
+      "url": "https://www.nbd.com.cn/articles/2026-12-25/4687284.html"
+    },
+    {
+      "label": "CnEVPost – BYD vehicle intelligence event on December 27 (25 Dec)",
+      "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/"
+    }
+  ],
+  "note": "All summaries are paraphrased. Benchmark and speed-up figures are vendor-reported. This holiday edition also includes stories from 23–25 December that earlier editions had not covered."
 }
