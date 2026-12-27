@@ -400,5 +400,11 @@
     "sha": "8df41ddfb971",
     "duration": 114.7,
     "voice": "bf_emma"
+  },
+  "2026-12-27": {
+    "file": "2026-12-27.mp3",
+    "sha": "b0fff80d669d",
+    "duration": 107.0,
+    "voice": "bf_emma"
   }
 }
