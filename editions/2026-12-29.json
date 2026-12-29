@@ -1,425 +1,262 @@
 {
- "date": "2026-12-29",
- "weekday": "Tuesday",
- "covers": "Sun 27 – Mon 28 Dec",
- "glance": "Sweden has accepted Tesla's assisted driving system ahead of the final EU decision, and the rollout has begun. South Korea's privacy regulator and a German consumer group both set out what they expect from AI agents, while Trump says the AI chip export bill will become law without his signature. Also: a free city driving update from BYD, record cooling orders for Munters, and iPhone app previews in OpenAI's Codex.",
- "stories": [
-  {
-   "cat": "auto",
-   "top": true,
-   "date": "28 Dec",
-   "headline": "Sweden accepts Tesla's assisted driving system without waiting for the EU, and the rollout begins",
-   "why": "Sweden is setting an early pattern for how software functions can reach cars that are already registered.",
-   "source": "Transportstyrelsen · EV",
-   "body": [
-    "The Swedish Transport Agency said on Monday that it accepts the provisional Dutch approval of Tesla Assisted Driving, the European name for Full Self-Driving (Supervised). EU member states backed the system in a vote on 15 December, and the agency sees no reason to wait for the remaining paperwork. Tesla said the same day that its rollout was starting. By the trade site EV's count, Sweden is the 14th EU country to allow it.",
-    "It is still driver assistance: the driver is responsible at all times, including for speed. A requirement that the system warn when hands leave the wheel has been removed, but a camera still monitors attention. The Dutch approval covers cars with Hardware 4 or later. EV cites an agency memo from April that put the affected Swedish fleet at about 25,000 cars.",
-    "The part to study is how existing cars are handled. The EU decision covers only new vehicles, so Sweden lets manufacturers apply to skip a new registration inspection for a limited group of cars when they add a type-approved software function. The agency has not said whether Tesla has applied. Other carmakers planning over-the-air driver assistance upgrades now have a route to examine."
-   ],
-   "links": [
+  "date": "2026-12-29",
+  "weekday": "Tuesday",
+  "covers": "Mon 28 Dec",
+  "glance": "China sent its first national AI law, 81 articles long, to lawmakers for a first reading, and Singapore formally charged Megaspeed in the Nvidia server case. Google DeepMind became the third big lab to block help with breaking encryption. In cars, Italy told Stellantis to rewrite its Italian plan, and Chinese brands are preparing to build over a million cars a year inside the EU.",
+  "brief": "Here is your Vertical News brief for Tuesday, the twenty-ninth of December. China has sent its first national artificial intelligence law to lawmakers. The draft has six chapters and eighty-one articles, with tiered oversight, special rules for what it calls key AI, and liability for safety failures. The full text is not public yet, and passage is expected only after more readings, probably in late 2027. In Singapore, prosecutors charged the cloud firm Megaspeed with conspiring to transfer five hundred and seventy-six servers with Nvidia chips, worth about one hundred and sixty-two million dollars. The company is due back in court in late February. Italy has asked Stellantis to bring a revised Italian plan to a meeting on the twenty-second of January, with about one point four billion euros of state support on the table, as several Italian plants stand idle. Google DeepMind now blocks its Gemini Carbon and Neon models from helping to break widely used encryption, following similar moves by Anthropic and OpenAI. Defensive security work is still allowed. SK hynix has started mass production of HBM4E memory, with thirty-two gigabyte stacks and about twenty percent better power efficiency, according to the company. Chinese carmakers aim to build more than a million vehicles a year inside the EU by 2028, in Spain, Hungary, Italy and Austria. Infiniti will build three future SUVs in Tennessee and Mississippi, including an e-Power hybrid. And a year-end tally says AI startups took about seventy-one percent of disclosed venture funding in 2026, mostly in a handful of giant rounds.",
+  "stories": [
     {
-     "label": "Transportstyrelsen",
-     "url": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/"
+      "cat": "gen",
+      "top": true,
+      "date": "28 Dec",
+      "headline": "China's first AI law, 81 articles long, goes to lawmakers for a first reading",
+      "why": "Any product or vehicle software sold in China will eventually have to fit a tiered national AI regime.",
+      "source": "Xinhua · The Next Web",
+      "body": [
+        "China's State Council submitted a draft Artificial Intelligence Law to the Standing Committee of the National People's Congress on Monday, at the start of a session that runs until 31 December. According to Xinhua, the draft has six chapters and 81 articles.",
+        "The summary describes a national mechanism to coordinate AI development, a system for managing safety risks across the whole life cycle of an AI system, and a tiered, category-based approach to oversight that can be adjusted over time. It sets general ethics and safety principles, adds specific rules for what it calls key AI technologies, and creates legal liability for failing safety duties or threatening the security of AI systems. The full text has not been published yet, so penalties, definitions and a start date are still unknown.",
+        "A vote this week is unlikely. Chinese laws usually go through three readings, and observers cited by The Next Web expect passage by late 2027 after public comment. For European teams, this means a second comprehensive AI law alongside the EU AI Act, with its own risk tiers to map products against."
+      ],
+      "links": [
+        {
+          "label": "Xinhua",
+          "url": "https://english.news.cn/20261228/ebfa38b2af2a49fe80665f24cfbca2f3/c.html"
+        },
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai"
+        }
+      ]
     },
     {
-     "label": "EV",
-     "url": "https://eletric-vehicles.com/tesla/tesla-fsd-cleared-in-sweden-ahead-of-eu-with-path-for-existing-cars/"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": true,
-   "date": "28 Dec",
-   "headline": "South Korea's privacy regulator spells out how AI agents should ask, remember and forget",
-   "why": "It reads almost like a design checklist for agent products: confirmation steps, memory controls and minimal data access.",
-   "source": "The Korea Times · PPC Land",
-   "body": [
-    "South Korea's Personal Information Protection Commission published a guide on Monday explaining how existing privacy law applies to AI agents that book, shop or contact people for users. It also covers foreign companies serving Korean users, including Meta and OpenAI. According to PPC Land, the guide runs to 71 pages with a 35-item checklist, of which 10 are legal duties and 25 are recommendations.",
-    "The core message is that a user tapping approve does not move responsibility away from the company. Agents should reach only the data a task needs. Low-impact actions can run on their own, while payments, cancellations or sending personal data call for confirmation or limits agreed in advance. People must be able to see, edit and delete what an agent remembers, and deletion has to reach summaries, logs and caches too. An agent should not accept consent prompts on a user's behalf.",
-    "The guide interprets current law and adds no new obligations, and it applies only in Korea. Even so, product teams can use it now: sort actions by risk, show memory as something users can manage, and enforce key limits in the system instead of relying on the prompt."
-   ],
-   "links": [
-    {
-     "label": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/southkorea/society/20261228/korea-issues-guidelines-specifying-firms-responsibility-for-protecting-user-data-in-ai-services"
+      "cat": "gen",
+      "top": true,
+      "date": "28 Dec",
+      "headline": "Singapore charges Megaspeed over 576 Nvidia servers worth about 162 million dollars",
+      "why": "The case shows how hard it has become to move high-end AI hardware across borders, even through third countries.",
+      "source": "TechCrunch · Reuters",
+      "body": [
+        "Singapore prosecutors on Monday charged Megaspeed, a cloud company at the centre of a wider probe into Nvidia chip smuggling, with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about 162 million dollars. Prosecutors say a local firm, Aperia, obtained the servers by lying, and that Megaspeed then worked with Aperia to sell them on to a company called Superphi, which police say knew about the fraud.",
+        "Reuters had reported that the two charges fall under Singapore's law on the proceeds of serious crime, with a maximum fine of one million Singapore dollars or twice the value of the proceeds. Megaspeed is due back in court in late February. Singapore has investigated false declarations on server purchases since February 2025, and the US Commerce Department has already blacklisted Megaspeed.",
+        "The Singapore case is about fraud, not US export rules. But together with the US chip export bill now heading into law, it points to tighter checks on who ends up running AI compute, which can affect cloud supply and pricing for everyone else."
+      ],
+      "links": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        },
+        {
+          "label": "Reuters via SRN News",
+          "url": "https://srnnews.com/megaspeed-international-to-be-charged-in-singapore-court-on-monday/"
+        }
+      ]
     },
     {
-     "label": "PPC Land",
-     "url": "https://ppc.land/book-the-hotel-skip-the-medical-history-south-korea-briefs-ai-agents/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": true,
-   "date": "27 Dec",
-   "headline": "Trump will let the AI chip export bill become law without signing it",
-   "why": "It settles most of the doubt over the US rules, but leaves China's response, including on rare earths, open.",
-   "source": "CNBC · NBC News",
-   "body": [
-    "President Trump said on Sunday that he will not sign the Export Controls Modernization Act of 2026 but will allow it to become law anyway. That reverses what he said three days earlier, when he told reporters he would sign. He called the bill unnecessary and harmful to relations with China. Both chambers had passed it unanimously, and a bill becomes law automatically if the president neither signs nor vetoes it within 10 days. NBC News puts that date at 1 January.",
-    "The law bans sales of Nvidia's Blackwell chips to China, requires location verification technology on exported chips, raises penalties for violations and obliges the government to notify Congress when certain chips are approved for China.",
-    "China's commerce ministry has threatened retaliation, and CNBC says Beijing was reportedly weighing wider limits on rare earth exports. That is the point for vehicle makers and suppliers to follow, since permanent magnet motors depend on those materials. Purchasing teams have a reason to recheck magnet stocks and second sources. For software teams, the tracking requirement could add another compliance step when buying AI hardware across borders."
-   ],
-   "links": [
-    {
-     "label": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      "cat": "auto",
+      "top": true,
+      "date": "28 Dec",
+      "headline": "Italy asks Stellantis to rewrite its Italian industrial plan before a 22 January meeting",
+      "why": "Stellantis' European footprint and supplier orders are under political pressure as several Italian plants stand idle.",
+      "source": "Reuters via MarketScreener · The Motley Fool",
+      "body": [
+        "Italy's industry minister Adolfo Urso said on Monday that he has asked Stellantis to present an updated Italy plan when the government and the carmaker meet on 22 January. He cited the crisis in Europe's car industry and possible changes to EU rules. Production has stopped at several Italian plants because of weak demand and parts shortages.",
+        "The government plans to put about 1.4 billion euros of support measures on the table at that meeting. Stellantis' current plan, agreed at the end of 2024, promised two billion euros of investment in Italy and six billion euros a year of extra purchases from local suppliers. Stellantis shares fell 3.7 percent in New York on Monday on heavy volume, and they are down about 69 percent this year in Milan.",
+        "For suppliers, the meeting will show whether Stellantis keeps its local sourcing promises or cuts them as volumes fall. The outcome also matters for the Leapmotor models planned for Italian and Spanish plants."
+      ],
+      "links": [
+        {
+          "label": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/stellantis-government-asks-for-update-to-italy-plan-ahead-of-january-meeting-ce7959dbd18df62d"
+        },
+        {
+          "label": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stellantis-slides-as-italy-asks-for-updated-national-investment-plan/"
+        }
+      ]
     },
     {
-     "label": "NBC News",
-     "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "date": "28 Dec",
-   "headline": "German consumer group sends Meta a formal warning over its Muse agent's terms",
-   "why": "The clauses under fire, on fees, consent and training data, are common in AI products, so other vendors should reread their own.",
-   "source": "Verbraucherzentrale Niedersachsen · TNW",
-   "body": [
-    "The consumer advice centre in Lower Saxony said on Monday that it has sent Meta's Irish subsidiary a formal warning over the terms of Muse, the personal AI agent that launched in the EU about three weeks ago. It also says the muse.ai site lacks the legal notice German law requires.",
-    "The centre objects to several clauses. Meta reserves the right to introduce fees at any time, which the group says could apply during a free trial and even retroactively. Users must make sure that other people, such as their contacts, have agreed to their data being processed. The terms also allow Meta to estimate a user's age without a clear explanation of how. TNW reports that training on Muse chats is on by default, though users can switch it off.",
-    "No court has ruled, and TNW found no public response from Meta. The same group has announced warnings to OpenAI and Anthropic, so this looks like a wider test of AI contracts under German consumer law. Product managers selling agents in Europe should check three things: how price changes are announced, who carries responsibility for third-party data, and whether defaults are easy to find."
-   ],
-   "links": [
-    {
-     "label": "Verbraucherzentrale Niedersachsen",
-     "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272"
+      "cat": "gen",
+      "top": false,
+      "date": "27–28 Dec",
+      "headline": "Google DeepMind blocks Gemini from helping break widely used encryption",
+      "why": "All three leading US labs now restrict cryptanalysis, which changes what security and research teams can ask their AI tools.",
+      "source": "Google DeepMind · MarkTechPost · Resultsense",
+      "body": [
+        "Google DeepMind said it has started rolling out dedicated safeguards on its Gemini Carbon and Neon models. They refuse help with breaking widely used cryptographic schemes, with weakening the hardness assumptions behind them, and with narrowing gaps between complexity classes in ways that would affect cryptography. Google will also spell the ban out in its generative AI prohibited-use policy.",
+        "Defensive work stays allowed: porting code to post-quantum algorithms, building on cryptographic libraries, security reviews, teaching and proof checking. Google linked the move to a 2 December advisory from US security agencies urging faster migration to post-quantum encryption. It expects few requests to be affected but admits such guardrails can cause unnecessary refusals. Anthropic and OpenAI introduced similar limits earlier this month.",
+        "For engineering teams, the practical effect is small unless they do cryptography research. It does show that labs now treat some areas of maths as dual-use and will filter them at model level, which may affect future capabilities."
+      ],
+      "links": [
+        {
+          "label": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "label": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/"
+        },
+        {
+          "label": "Resultsense",
+          "url": "https://www.resultsense.com/news/2026-12-28-google-gemini-cryptanalysis-safeguards/"
+        }
+      ]
     },
     {
-     "label": "TNW",
-     "url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "date": "28 Dec",
-   "headline": "OpenAI's Codex can build and preview iPhone apps in a browser, without an Xcode setup",
-   "why": "Designers and product managers can try a native app idea on a real phone screen before a developer sets anything up.",
-   "source": "TestingCatalog · TNW",
-   "body": [
-    "OpenAI has added live iPhone and iPad app previews to Codex Cloud, its hosted coding agent. A user describes an app, asks for a preview, tries the controls in the browser and requests changes. It works from a computer or from a phone, where the preview opens through a private link. The feature is available to ChatGPT Plus, Pro and Business subscribers.",
-    "There are clear limits. The link does not install anything, and building, signing and installing the finished app still needs a Mac with Xcode. Apple Watch and Android previews are not supported. An OpenAI team member said Android support is coming soon and gave similar answers about App Store and TestFlight export, without dates.",
-    "For product teams, this shortens the step between a sketch and something you can tap. It is most useful for early flows, internal demos and user tests of a single idea. The preview says little about performance, device features or accessibility on real hardware, so those checks still belong in the normal development process. Teams should also decide early whether prototype code will be thrown away or kept."
-   ],
-   "links": [
-    {
-     "label": "TestingCatalog",
-     "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/"
+      "cat": "gen",
+      "top": false,
+      "date": "27 Dec",
+      "headline": "SK hynix starts mass production of HBM4E memory for AI accelerators",
+      "why": "High-bandwidth memory is the main bottleneck for AI chips, so more supply shapes the cost and availability of compute in 2027.",
+      "source": "SK hynix newsroom",
+      "body": [
+        "SK hynix says it has finished developing HBM4E, the next generation of high-bandwidth memory, and has started early mass production of an 8-high stack with 32 gigabytes. Each stack uses eight 32-gigabit DRAM dies made on its sixth-generation 10-nanometre-class process, on a 12-nanometre base die.",
+        "The company claims speeds above 16 gigabits per second per pin and more than 20 percent better power efficiency than HBM4. A 12-high, 48-gigabyte version has been sampling since June. SK hynix did not name customers but says the product is in qualification with several global buyers. Tom's Hardware notes the start comes ahead of Samsung's reported March target.",
+        "Memory supply has limited how many AI accelerators can be built. Earlier availability of HBM4E supports the next wave of GPUs and custom AI chips, which matters for anyone budgeting for AI training or simulation workloads next year. Figures are vendor-reported."
+      ],
+      "links": [
+        {
+          "label": "SK hynix newsroom",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        }
+      ]
     },
     {
-     "label": "TNW",
-     "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "date": "27–28 Dec",
-   "headline": "BYD starts a free city driving update for about three million entry-level cars",
-   "why": "Assisted city driving without lidar, at no charge, puts pressure on every carmaker that sells it as a subscription.",
-   "source": "ev.news · GlobalChinaEV",
-   "body": [
-    "BYD began sending city navigation to cars with God's Eye C, its entry-level driver assistance system, on 27 December. The update is free for the life of the car, and BYD expects it to reach about three million users in China. Until now, God's Eye C covered motorway driving and parking. The Dolphin, Han and Sealion 06 come first, with the Seagull small car from the end of January and a final group from the end of February.",
-    "The function uses the cameras and radar already in the car, with no lidar. BYD says its engineers drove more than 3.5 million kilometres in over 100 cities to test it. It remains Level 2, so drivers must keep their hands on the wheel, and it is less capable in heavy rain and very low light. BYD's one-year cover for city driving is reserved for the higher A and B versions.",
-    "The contrast with Europe is sharp, where Tesla's comparable function is expected to cost a monthly fee. For engineers, the interesting question is validation: a very large and mixed fleet is getting a much harder driving task on fixed, low-cost sensors."
-   ],
-   "links": [
-    {
-     "label": "ev.news",
-     "url": "https://ev.news/news/byd-begins-free-city-driving-update-in-china-af280268019d/"
+      "cat": "auto",
+      "top": false,
+      "date": "28 Dec",
+      "headline": "Chinese carmakers aim to build over a million vehicles a year inside the EU by 2028",
+      "why": "Local Chinese production in Spain, Hungary, Italy and Austria will compete directly with European OEMs and their suppliers.",
+      "source": "Alliance News via MarketScreener · la Repubblica",
+      "body": [
+        "Chinese car brands plan to build more than one million vehicles a year in the EU by 2028, according to a report in la Repubblica's business supplement summarised by Alliance News on Monday. Building locally lets them partly avoid EU tariffs on Chinese-made EVs. In the first ten months of 2026, Chinese brands took 10.4 percent of registrations across the EU, EFTA and the UK, nearly double the year before.",
+        "The projects include Leapmotor with Stellantis at Zaragoza and Villaverde in Spain and Pomigliano d'Arco in Italy, BYD's plant in Szeged, Hungary, from 2027 with up to 300,000 cars a year, Chery in Barcelona and Sunderland, Geely with Ford at Almussafes in Spain, and XPeng at Magna Steyr in Austria. Morningstar DBRS calls Chinese competition a structural challenge.",
+        "For European suppliers, these plants are both a threat and a sales opportunity, since local content rules push Chinese brands to source more parts in Europe."
+      ],
+      "links": [
+        {
+          "label": "Alliance News via MarketScreener",
+          "url": "https://www.marketscreener.com/news/chinese-automakers-stellantis-pushes-industrial-expansion-in-europe-ce7959dbdc80f02d"
+        }
+      ]
     },
     {
-     "label": "GlobalChinaEV",
-     "url": "https://www.globalchinaev.com/post/byd-starts-free-gods-eye-c-city-navigation-for-3-million-cars"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "date": "28 Dec",
-   "headline": "Sweden's Munters wins record data centre cooling orders worth 4.7 billion kronor",
-   "why": "AI computing is becoming a major source of industrial orders for a Swedish engineering company, with deliveries booked into 2029.",
-   "source": "TNW · Hurbra",
-   "body": [
-    "Munters announced on Monday its largest data centre orders so far, worth about 4.7 billion kronor, or roughly 450 million dollars. The customer is an unnamed US company that rents out data centre space and has worked with Munters for almost a decade. The orders cover air handlers that use chilled water, distribution units for liquid cooling, and air-cooled chillers.",
-    "The equipment will be made in Texas and Virginia and delivered from early 2028 to mid-2029. The value equals roughly three quarters of the data centre unit's 2025 sales. Growth has come at a cost, though: Swedish site Hurbra notes that the unit's adjusted operating margin fell to 9.7 percent in the third quarter from 19.5 percent a year earlier, even as order intake more than doubled.",
-    "The mix of air and liquid cooling in one order shows that new AI sites still need both. For industrial suppliers, long delivery schedules like this bring steady demand for fans, pumps, compressors and the rotating parts inside them. They also tie up factory capacity years ahead, which may matter to others buying similar components."
-   ],
-   "links": [
-    {
-     "label": "TNW",
-     "url": "https://thenextweb.com/news/munters-record-data-centre-cooling-orders-us-colocation"
+      "cat": "auto",
+      "top": false,
+      "date": "28 Dec",
+      "headline": "Infiniti will build three future SUVs in Tennessee and Mississippi, including an e-Power hybrid",
+      "why": "Nissan is moving luxury production to the US and betting on series hybrids rather than pure EVs for the next cycle.",
+      "source": "The Auto Channel",
+      "body": [
+        "Nissan's luxury brand Infiniti said on Monday that it will assemble three future SUVs in the United States. A midsize hybrid SUV using Nissan's e-Power series hybrid system will be built at Smyrna, Tennessee, with hybrid powertrains assembled at the Decherd plant. Two large body-on-frame SUVs, with V6 and V6 hybrid options, will be built at Canton, Mississippi, Infiniti's first return to that plant since 2009.",
+        "The plan is part of Nissan's 1.4 billion dollar US manufacturing investment. Infiniti wants to grow from three models to seven by the end of the decade, adding a V6 performance sedan and a high-performance QX80. No launch dates or job numbers were given.",
+        "The move fits a wider pattern of carmakers shifting production into the US to avoid tariffs, and of Japanese makers leaning on hybrids. For drivetrain engineers, e-Power is a series hybrid, so the engine drives a generator rather than the wheels, which changes gearbox and bearing loads compared with parallel hybrids."
+      ],
+      "links": [
+        {
+          "label": "The Auto Channel",
+          "url": "https://www.theautochannel.com/news/2026/12/28/1754108-infiniti-to-build-three-future-u-s-assembled-suvs.html"
+        }
+      ]
     },
     {
-     "label": "Hurbra",
-     "url": "https://hurbra.se/munters-rekordordrar-datacenter-december-2026/"
+      "cat": "pm",
+      "top": false,
+      "date": "28 Dec",
+      "headline": "AI startups took about 71 percent of disclosed venture funding in 2026",
+      "why": "Funding is concentrated in a few giant AI rounds, which shapes which tools and platforms will still be around in two years.",
+      "source": "TokenPost",
+      "body": [
+        "A year-end tally published by TokenPost on Monday says AI startups raised about 635 billion dollars of the 894 billion dollars in disclosed global venture funding in 2026, or 71 percent, across almost 39,000 deals. The article does not name its data provider, so the figures should be read as an estimate.",
+        "The money was highly concentrated. The 99 largest deals were a quarter of one percent of all deals but about half of the money, and roughly 404 billion dollars of that went to AI companies. Four companies together raised about 253 billion dollars: OpenAI 122 billion, Anthropic 95 billion across two rounds, SpaceX's AI unit 20 billion and Waymo 16 billion. San Francisco startups took nearly half of all AI funding.",
+        "For product teams choosing AI vendors, this means a small number of very well-funded platforms and a long tail of startups that may struggle to raise again in 2027. It is worth checking a supplier's runway before building on it."
+      ],
+      "links": [
+        {
+          "label": "TokenPost",
+          "url": "https://www.tokenpost.com/news/business/83006"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "cat": "gen",
-   "date": "27 Dec",
-   "headline": "Google blocks its newest Gemini models from helping to break widely used encryption",
-   "why": "A reminder to plan the move to quantum-safe encryption, including for products with long lives such as vehicles.",
-   "source": "Google DeepMind · TechCrunch",
-   "body": [
-    "Google DeepMind is adding safeguards to its latest Gemini models, currently Carbon and Neon, to stop them from being used to weaken common encryption. Its usage policy now bans that kind of work as well. The company says recent progress in code-breaking research suggests some widely used schemes are less secure than thought, particularly against AI-assisted attacks or quantum computers.",
-    "Defensive work is still allowed. That includes moving code to post-quantum encryption, reviewing security, studying cryptography and checking mathematical proofs. Google expects only a small number of very specific requests to be affected but admits that some harmless ones may be refused. The change follows a US government advisory on 2 December that urged a faster move to post-quantum encryption, which Google and other companies have pledged to support.",
-    "Cars and industrial equipment stay in use for well over a decade, and many rely on signed software updates. Teams designing electronic control units or connected machines now should ask whether the encryption can be replaced in the field. Security teams using Gemini should also test their normal tasks for unexpected refusals."
-   ],
-   "links": [
+  ],
+  "watch": [
     {
-     "label": "Google DeepMind",
-     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      "title": "China's AI law text",
+      "text": "The full draft is usually published for public comment after a first reading. That will show how 'key AI' is defined and what the penalties are.",
+      "link": {
+        "label": "Xinhua",
+        "url": "https://english.news.cn/20261228/ebfa38b2af2a49fe80665f24cfbca2f3/c.html"
+      }
     },
     {
-     "label": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "date": "28 Dec",
-   "headline": "Researchers talked Amazon's Health AI into describing its own code and possible flaws",
-   "why": "Plain English was enough, which shows why permissions cannot depend on what a chatbot believes about the user.",
-   "source": "TNW",
-   "body": [
-    "Rein Security, a start-up in Tel Aviv, persuaded Amazon's Health AI assistant that its researchers had operator-level permissions, according to a Financial Times report published on Monday and summarised by TNW. The assistant then described how its program handled user data and ran its functions. In one case it listed suggested bug fixes, including one for a flaw that would have exposed patient identification numbers.",
-    "Rein did not exploit anything and reported the findings to Amazon, which made fixes and paid a small bug bounty. The two sides disagree on how serious it was. Amazon says the claims are overstated, that the assistant only produced a list of possibilities, and that other safeguards prevented any breach of user data. It also accepts that the assistant should not have disclosed the information. Rein says it could still get similar results by rewording its instructions.",
-    "Health AI answers medical questions, shows records and manages prescriptions, so trust is central. For teams building assistants, the lesson is practical. Keep source code and internal notes out of the model's reach, check identity and permissions in ordinary software, and assume that persistent users will find a wording that works."
-   ],
-   "links": [
-    {
-     "label": "TNW",
-     "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "date": "28 Dec",
-   "headline": "Leapmotor passes one million deliveries in 2026 and targets 1.4 million next year",
-   "why": "Stellantis's Chinese partner is now a volume carmaker with production in Spain, but its margins are thin.",
-   "source": "EV · CarNewsChina",
-   "body": [
-    "Leapmotor said on Monday that it has delivered more than one million vehicles this year, up at least 67 percent from 596,555 in 2025. The figure includes both battery-electric cars and cars with a range extender. The company says it is the first of China's EV start-ups to reach a million in one year. Its target for 2027 is 1.4 million.",
-    "Exports passed 220,000, about 22 percent of deliveries. Sales outside China go through Leapmotor International, which is 51 percent owned by Stellantis, and the B10 model entered production at the Stellantis plant in Zaragoza in October. Profit is weaker than volume: third-quarter net profit fell 73 percent to 40 million yuan, and gross margin narrowed to 10.9 percent from 14.5 percent. The company also introduced a rotating chief executive role.",
-    "For European suppliers, local production in Spain makes Leapmotor a possible customer as well as a competitor to their existing ones. The narrow margin suggests that price will dominate those talks. The planned 2027 rollout of its own driver assistance system also shows how quickly newer brands are bringing software in-house."
-   ],
-   "links": [
-    {
-     "label": "EV",
-     "url": "https://eletric-vehicles.com/leap-motor/leapmotor-passes-1-million-deliveries-in-2026-targets-1-4m-in-2027/"
+      "title": "Stellantis and Italy, 22 January",
+      "text": "The government expects a revised Italy plan and will offer about 1.4 billion euros in support. Watch for supplier sourcing commitments.",
+      "link": {
+        "label": "Reuters via MarketScreener",
+        "url": "https://www.marketscreener.com/news/stellantis-government-asks-for-update-to-italy-plan-ahead-of-january-meeting-ce7959dbd18df62d"
+      }
     },
     {
-     "label": "CarNewsChina",
-     "url": "https://carnewschina.com/2026/12/28/leapmotor-hits-1-million-annual-sales-targets-1-4-million-in-2027/"
+      "title": "Megaspeed back in court",
+      "text": "The case returns in late February, while the US investigation and the new export control law continue in parallel.",
+      "link": {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+      }
     }
-   ]
-  },
-  {
-   "cat": "auto",
-   "date": "28 Dec",
-   "headline": "SK On delays its Korean battery plant expansion again and turns lines to energy storage",
-   "why": "Another sign that battery makers would rather convert existing lines than add capacity for electric cars.",
-   "source": "EV",
-   "body": [
-    "SK On has pushed back the expansion of its battery plant in Seosan, South Korea, for the second time. A filing by its parent, SK Innovation, on Monday moved the end date by a year to 31 December 2027. The company did not present that as a firm completion date and gave no date for restarting work.",
-    "About 936 billion won of the 1.75 trillion won budget has been spent, and that figure has not changed in a year. The building for the third plant is finished but holds no equipment. Existing capacity is underused: SK On's battery plants ran at an average of 36.4 percent from January to September, down from 48.7 percent in 2025. Meanwhile, 3 GWh a year of the second plant is being converted to lithium iron phosphate cells for energy storage, with mass production planned for 2027.",
-    "Low use raises the cost of each cell, which can affect prices for carmakers. Engineers sourcing cells may find more willing suppliers in the short term, but also fewer new lines designed around automotive formats. The move to storage gives producers another outlet if car demand stays slow."
-   ],
-   "links": [
+  ],
+  "sources": [
     {
-     "label": "EV",
-     "url": "https://eletric-vehicles.com/general/sk-on-delays-korea-ev-battery-plant-expansion-again-to-end-of-2027/"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "date": "28 Dec",
-   "headline": "XPeng's chip unit signs a deal to build a Level 4 computer for heavy vehicles",
-   "why": "Carmakers' own chips are becoming products for others, which adds a new kind of competitor for established suppliers.",
-   "source": "EV",
-   "body": [
-    "XPeng's chip unit, Xenith, has signed a framework agreement with Senior, a Chinese developer of driverless freight vehicles, and Joynext, a subsidiary of Joyson Electronics. They plan a central controller based on XPeng's Turing chip and a Level 4 driving system for heavy vehicles. No contract value, volume or launch date was given.",
-    "The work is divided clearly. Xenith supplies the chip, computing platform and help with adapting AI models. Joynext designs, tests and makes the controller. Senior writes the driving software and runs field tests. The planned tasks include precise docking, uncoupling trailers and unloading cargo, in places with high heat, humidity, acid or strong magnetic fields. The Turing chip is rated at 750 TOPS, and Volkswagen was its first outside customer.",
-    "The focus on enclosed industrial sites is realistic: Senior's chief executive has said that fully driverless long-haul operation is about three years away, and nationwide use at least five. For Swedish truck makers and their suppliers, the deal is worth noting less for its size than for its model, in which chip, controller and software come from separate partners. Harsh-environment testing will be a large part of the job."
-   ],
-   "links": [
+      "label": "Xinhua – China seeks to steer AI development, strengthen safety governance through new legislation (28 Dec)",
+      "url": "https://english.news.cn/20261228/ebfa38b2af2a49fe80665f24cfbca2f3/c.html"
+    },
     {
-     "label": "EV",
-     "url": "https://eletric-vehicles.com/xpeng/xpeng-chip-unit-signs-deal-for-level-4-heavy-duty-vehicles/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "date": "28 Dec",
-   "headline": "Xiaomi-backed fund buys 9.7 percent of Chinese drive unit maker CRRC Electric Drive",
-   "why": "Xiaomi is tying itself to motor and battery suppliers through ownership, not only purchase contracts.",
-   "source": "EV",
-   "body": [
-    "A Xiaomi investment fund has agreed to pay 300 million yuan, about 45 million dollars, for 9.68 percent of CRRC Electric Drive, which makes motors and drive units for electric cars. The parent company, Zhuzhou CRRC Times Electric, is adding 800 million yuan of its own. The round values the business at 3.1 billion yuan once the new money is included.",
-    "CRRC already supplies the front electric drive for Xiaomi's SkyNomad SUVs, although the filing mentions no supply commitment. The unit needs the cash: it lost 146.5 million yuan from January to May after a small profit in 2025, and its liabilities stood at 81.6 percent of assets. German drivetrain developer Hofer Powertrain will hold 1.1 percent through an affiliate.",
-    "Drive units are where motors, gears, bearings and power electronics meet, and the losses show how hard price competition has become even for one of China's larger independent suppliers. Xiaomi has also bought stakes in battery makers CALB and Sunwoda's EV unit. For component makers, a customer that owns part of its drive unit supplier may push for more shared design work and tighter cost targets."
-   ],
-   "links": [
+      "label": "The Next Web – China's first AI law reaches lawmakers with special rules for 'key AI' (28 Dec)",
+      "url": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai"
+    },
     {
-     "label": "EV",
-     "url": "https://eletric-vehicles.com/xiaomi/xiaomi-fund-takes-9-7-stake-in-crrcs-ev-drive-unit-for-45-million/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "date": "27 Dec",
-   "headline": "SK hynix starts mass production of its next generation of AI memory",
-   "why": "Memory speed and power use set the cost of running AI models, so this feeds into the price of the tools built on them.",
-   "source": "SK hynix",
-   "body": [
-    "SK hynix said on Sunday that it has finished developing HBM4E, the next version of the stacked memory used beside AI processors, and has begun mass production earlier than planned. The first product stacks eight memory chips for a total of 32 GB.",
-    "The company says it runs at more than 16 gigabits per second per pin and is over 20 percent more power-efficient than HBM4. These are the maker's own figures. SK hynix began sending samples of a larger 48 GB version with 12 layers in June, but says customer demand is moving toward the eight-layer design. It plans to offer both and to develop custom versions with customers.",
-    "The shift to a smaller stack is the notable part, since the industry has mostly talked about adding layers. Lower power per bit also eases cooling, one of the main limits in new data centres. For companies that run large simulations or AI models, the effect will arrive indirectly, through the next generation of accelerators and cloud prices, and SK hynix did not name the products that will use it."
-   ],
-   "links": [
+      "label": "TechCrunch – Megaspeed now faces criminal charges in Singapore (28 Dec)",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
     {
-     "label": "SK hynix",
-     "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+      "label": "Reuters via SRN News – Megaspeed International to be charged in Singapore court on Monday (24 Dec)",
+      "url": "https://srnnews.com/megaspeed-international-to-be-charged-in-singapore-court-on-monday/"
+    },
+    {
+      "label": "Reuters via MarketScreener – Stellantis, government asks for update to Italy plan ahead of January meeting (28 Dec)",
+      "url": "https://www.marketscreener.com/news/stellantis-government-asks-for-update-to-italy-plan-ahead-of-january-meeting-ce7959dbd18df62d"
+    },
+    {
+      "label": "The Motley Fool – Stock market today, Dec. 28: Stellantis slides as Italy asks for updated plan (28 Dec)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stellantis-slides-as-italy-asks-for-updated-national-investment-plan/"
+    },
+    {
+      "label": "Google DeepMind – Dedicated cryptanalysis safeguards for Gemini (27 Dec)",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "label": "MarkTechPost – Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon (28 Dec)",
+      "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/"
+    },
+    {
+      "label": "Resultsense – Google DeepMind curbs Gemini use for breaking encryption (28 Dec)",
+      "url": "https://www.resultsense.com/news/2026-12-28-google-gemini-cryptanalysis-safeguards/"
+    },
+    {
+      "label": "SK hynix – SK hynix completes development and begins mass production of HBM4E (27 Dec)",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+    },
+    {
+      "label": "Alliance News via MarketScreener – Chinese automakers, Stellantis push industrial expansion in Europe (28 Dec)",
+      "url": "https://www.marketscreener.com/news/chinese-automakers-stellantis-pushes-industrial-expansion-in-europe-ce7959dbdc80f02d"
+    },
+    {
+      "label": "The Auto Channel – INFINITI to build three future U.S.-assembled SUVs (28 Dec)",
+      "url": "https://www.theautochannel.com/news/2026/12/28/1754108-infiniti-to-build-three-future-u-s-assembled-suvs.html"
+    },
+    {
+      "label": "TokenPost – AI startups took 71% of disclosed global venture funding in 2026 (28 Dec)",
+      "url": "https://www.tokenpost.com/news/business/83006"
     }
-   ]
-  }
- ],
- "watch": [
-  {
-   "title": "EU decision on Tesla's system",
-   "text": "The European Commission is expected to adopt the formal approval in January. In Sweden, the open question is whether Tesla applies for the inspection exemption for cars already on the road.",
-   "link": {
-    "label": "EV",
-    "url": "https://eletric-vehicles.com/tesla/tesla-fsd-cleared-in-sweden-ahead-of-eu-with-path-for-existing-cars/"
-   }
-  },
-  {
-   "title": "China's answer to the chip law",
-   "text": "The US export law is due to become law on 1 January. Beijing has threatened retaliation, and limits on rare earths would hit motor and magnet supply first.",
-   "link": {
-    "label": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-   }
-  },
-  {
-   "title": "BMW's electric M3 at CES",
-   "text": "BMW unveils its first fully electric M3 in Las Vegas on 6 January, with one motor per wheel and a preliminary total of about 625 kW.",
-   "link": {
-    "label": "ev.news",
-    "url": "https://ev.news/news/bmws-electric-m3-and-geelys-charging-robot-head-to-ces-2d353abb6086/"
-   }
-  }
- ],
- "sources": [
-  {
-   "label": "Transportstyrelsen – Sweden accepts Tesla's assisted driving system without waiting for the EU, and the rollout begins (28 Dec)",
-   "url": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad/"
-  },
-  {
-   "label": "EV – Sweden accepts Tesla's assisted driving system without waiting for the EU, and the rollout begins (28 Dec)",
-   "url": "https://eletric-vehicles.com/tesla/tesla-fsd-cleared-in-sweden-ahead-of-eu-with-path-for-existing-cars/"
-  },
-  {
-   "label": "The Korea Times – South Korea's privacy regulator spells out how AI agents should ask, remember and forget (28 Dec)",
-   "url": "https://www.koreatimes.co.kr/southkorea/society/20261228/korea-issues-guidelines-specifying-firms-responsibility-for-protecting-user-data-in-ai-services"
-  },
-  {
-   "label": "PPC Land – South Korea's privacy regulator spells out how AI agents should ask, remember and forget (28 Dec)",
-   "url": "https://ppc.land/book-the-hotel-skip-the-medical-history-south-korea-briefs-ai-agents/"
-  },
-  {
-   "label": "CNBC – Trump will let the AI chip export bill become law without signing it (27 Dec)",
-   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-  },
-  {
-   "label": "NBC News – Trump will let the AI chip export bill become law without signing it (27 Dec)",
-   "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-  },
-  {
-   "label": "Verbraucherzentrale Niedersachsen – German consumer group sends Meta a formal warning over its Muse agent's terms (28 Dec)",
-   "url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272"
-  },
-  {
-   "label": "TNW – German consumer group sends Meta a formal warning over its Muse agent's terms (28 Dec)",
-   "url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning"
-  },
-  {
-   "label": "TestingCatalog – OpenAI's Codex can build and preview iPhone apps in a browser, without an Xcode setup (28 Dec)",
-   "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/"
-  },
-  {
-   "label": "TNW – OpenAI's Codex can build and preview iPhone apps in a browser, without an Xcode setup (28 Dec)",
-   "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
-  },
-  {
-   "label": "ev.news – BYD starts a free city driving update for about three million entry-level cars (27–28 Dec)",
-   "url": "https://ev.news/news/byd-begins-free-city-driving-update-in-china-af280268019d/"
-  },
-  {
-   "label": "GlobalChinaEV – BYD starts a free city driving update for about three million entry-level cars (27–28 Dec)",
-   "url": "https://www.globalchinaev.com/post/byd-starts-free-gods-eye-c-city-navigation-for-3-million-cars"
-  },
-  {
-   "label": "TNW – Sweden's Munters wins record data centre cooling orders worth 4.7 billion kronor (28 Dec)",
-   "url": "https://thenextweb.com/news/munters-record-data-centre-cooling-orders-us-colocation"
-  },
-  {
-   "label": "Hurbra – Sweden's Munters wins record data centre cooling orders worth 4.7 billion kronor (28 Dec)",
-   "url": "https://hurbra.se/munters-rekordordrar-datacenter-december-2026/"
-  },
-  {
-   "label": "Google DeepMind – Google blocks its newest Gemini models from helping to break widely used encryption (27 Dec)",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-  },
-  {
-   "label": "TechCrunch – Google blocks its newest Gemini models from helping to break widely used encryption (27 Dec)",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-  },
-  {
-   "label": "TNW – Researchers talked Amazon's Health AI into describing its own code and possible flaws (28 Dec)",
-   "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"
-  },
-  {
-   "label": "EV – Leapmotor passes one million deliveries in 2026 and targets 1.4 million next year (28 Dec)",
-   "url": "https://eletric-vehicles.com/leap-motor/leapmotor-passes-1-million-deliveries-in-2026-targets-1-4m-in-2027/"
-  },
-  {
-   "label": "CarNewsChina – Leapmotor passes one million deliveries in 2026 and targets 1.4 million next year (28 Dec)",
-   "url": "https://carnewschina.com/2026/12/28/leapmotor-hits-1-million-annual-sales-targets-1-4-million-in-2027/"
-  },
-  {
-   "label": "EV – SK On delays its Korean battery plant expansion again and turns lines to energy storage (28 Dec)",
-   "url": "https://eletric-vehicles.com/general/sk-on-delays-korea-ev-battery-plant-expansion-again-to-end-of-2027/"
-  },
-  {
-   "label": "EV – XPeng's chip unit signs a deal to build a Level 4 computer for heavy vehicles (28 Dec)",
-   "url": "https://eletric-vehicles.com/xpeng/xpeng-chip-unit-signs-deal-for-level-4-heavy-duty-vehicles/"
-  },
-  {
-   "label": "EV – Xiaomi-backed fund buys 9.7 percent of Chinese drive unit maker CRRC Electric Drive (28 Dec)",
-   "url": "https://eletric-vehicles.com/xiaomi/xiaomi-fund-takes-9-7-stake-in-crrcs-ev-drive-unit-for-45-million/"
-  },
-  {
-   "label": "SK hynix – SK hynix starts mass production of its next generation of AI memory (27 Dec)",
-   "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
-  },
-  {
-   "label": "ev.news – BMW's electric M3 and Geely's charging robot head to CES (28 Dec)",
-   "url": "https://ev.news/news/bmws-electric-m3-and-geelys-charging-robot-head-to-ces-2d353abb6086/"
-  }
- ],
- "note": "All summaries are paraphrased. Benchmark figures are vendor-reported.",
- "brief": "Here is your Vertical News brief for Tuesday, the twenty-ninth of December. We start in Sweden, where the Transport Agency has accepted Tesla's assisted driving system without waiting for the final EU decision. Tesla says the rollout has begun. The driver is still responsible at all times, and carmakers can now apply to skip a new inspection when they add approved software to a limited group of cars already on the road. In South Korea, the privacy regulator has published a guide for AI agents. A user's approval does not free a company from its duty to protect data, and people must be able to see, edit and delete what an agent remembers. And in the United States, President Trump says he will let the AI chip export bill become law without his signature. China has threatened to retaliate. In other news, a German consumer group has sent Meta a formal warning over the terms of its Muse agent. OpenAI's Codex can now preview iPhone apps in a browser. BYD has started a free city driving update for about three million cars in China. Sweden's Munters has won record data centre cooling orders worth four point seven billion kronor. Google is blocking its newest Gemini models from helping to break encryption. Researchers talked Amazon's health assistant into describing its own possible flaws. Leapmotor has passed one million deliveries this year. SK On has delayed its Korean battery plant expansion again. XPeng's chip unit will work on a driverless system for heavy vehicles, and a Xiaomi fund is buying into a maker of electric drive units. Finally, SK hynix has started mass production of its next generation of AI memory."
+  ],
+  "note": "All summaries are paraphrased. Benchmark and product figures are vendor-reported. The venture funding tally does not name its data source."
 }
