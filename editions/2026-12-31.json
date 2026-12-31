@@ -2,9 +2,51 @@
  "date": "2026-12-31",
  "weekday": "Thursday",
  "covers": "Wed 30 Dec",
- "glance": "Stellantis is selling its half of the StarPlus battery plant in Indiana to Samsung SDI, and Oracle is reportedly borrowing up to 16 billion dollars to buy OpenAI's own Jalapeño chips. TUM and SimForge announced an open Munich digital twin with 10,000 driving scenarios, while Geely's Li Shufu said the Chinese export boom is over and wants Volvo, Geely and Lotus to work more closely.",
- "brief": "Here is your Vertical News brief for Thursday, the thirty-first of December. Stellantis has agreed to sell its forty-nine percent stake in the StarPlus Energy battery plant in Indiana to its partner Samsung SDI, which becomes sole owner. Reuters reports a price of about eight hundred and twelve million dollars, and the deal still needs approval from the US Department of Energy. Oracle is borrowing up to sixteen billion dollars to buy Jalapeño, the AI chip OpenAI built with Broadcom, according to The Information. The companies have not confirmed the link. In Munich, the Technical University and the start-up SimForge announced an open digital twin of part of the city with ten thousand unusual driving scenarios. SimForge says a driving model tuned on the data cut at-fault collisions in simulation by about seventy-nine percent, with road tests planned for early 2027. Geely founder Li Shufu said the era of fast Chinese export growth is over and wants Volvo, Geely and Lotus to work more closely. SK hynix will buy six point nine billion dollars of ASML lithography tools through 2028. Leapmotor signed a one hundred gigawatt-hour battery deal with Gotion. Volkswagen will bring Google Maps and the Play Store to some new models from 2027. A leaked recording shows Meta's AI chief Alexandr Wang predicting that AI will replace workers. China's police told companies to tighten payment controls after AI-assisted bank attacks. Cummins recalled electric bus and truck inverters over loose heat-sink screws. And BYD's Hungarian plant has reportedly paused pre-series production until at least the eleventh of January.",
+ "glance": "Trump has signed the law banning Chinese cars from the US until at least 2042, and NIST set an end-of-2027 cutoff for P-256 and Ed25519, two of the most common encryption curves, after findings by AI labs. Stellantis is selling its half of the StarPlus battery plant to Samsung SDI, Oracle is reportedly borrowing up to 16 billion dollars for OpenAI's own chips, and TUM and SimForge announced an open Munich digital twin for driving tests.",
+ "brief": "Here is your Vertical News brief for Thursday, the thirty-first of December. President Trump has signed the law that bans Chinese cars from the United States until at least 2042. The Commerce Department can extend it, and limits on Chinese heavy trucks and buses also follow. The US standards agency NIST has set a deadline for two of the most common encryption curves, P-256 and Ed25519. New use will be disallowed after the end of 2027, following mathematical findings by American AI labs, though officials see no immediate threat. Stellantis is selling its forty-nine percent stake in the StarPlus battery plant in Indiana to Samsung SDI, reportedly for about eight hundred and twelve million dollars. Oracle is borrowing up to sixteen billion dollars to buy OpenAI's own Jalapeño chips, according to The Information. In Munich, the Technical University and SimForge announced an open city digital twin with ten thousand driving scenarios. Geely founder Li Shufu says the era of fast Chinese export growth is over and wants Volvo, Geely and Lotus to work more closely. SK hynix will buy six point nine billion dollars of ASML lithography tools. Leapmotor signed a one hundred gigawatt-hour battery deal with Gotion. Volkswagen will bring Google Maps and the Play Store to some new models from 2027. A leaked recording shows Meta's AI chief predicting that AI will replace workers. Cummins recalled electric bus and truck inverters over loose heat-sink screws. And BYD's Hungarian plant has reportedly paused pre-series production until at least the eleventh of January.",
  "stories": [
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "30 Dec",
+   "headline": "Trump signs the law that bans Chinese cars from the US until at least 2042",
+   "why": "The US and Chinese car markets are now split by law for a generation, shaping platform, software and sourcing plans at global carmakers and suppliers.",
+   "source": "Reuters via Business Recorder",
+   "body": [
+    "President Donald Trump signed legislation on Wednesday that bans Chinese vehicles from the US market through at least 2042, a White House official told Reuters. The Commerce Department will be able to extend the ban indefinitely, and the law also extends prohibitions on Chinese heavy trucks and buses by 2032. Congress passed the measure in mid-December, citing national security and jobs.",
+    "Earlier rules on connected-car software and hardware, along with tariffs above 100 percent on Chinese EVs, already kept most Chinese brands out. The new law fixes that position in statute and puts it beyond the reach of a single administration. As we reported earlier in December, Geely-owned Volvo Cars holds a separate US authorisation for its cars.",
+    "For engineering and purchasing teams, the practical work is traceability: proving where connectivity electronics and software come from and who owns the companies behind them. Suppliers serving both markets should expect more separate US and China variants of the same modules, with the extra validation that brings."
+   ],
+   "links": [
+    {
+     "label": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40456143/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "30 Dec",
+   "headline": "NIST sets a 2027 cutoff for P-256 and Ed25519 after AI labs' maths findings",
+   "why": "Products, vehicles and APIs that sign or exchange keys with these common curves now have a year to plan a move under US guidance.",
+   "source": "The Hacker News · Richard Hicks",
+   "body": [
+    "The US standards agency NIST has brought forward its timetable for retiring today's public-key cryptography. Elliptic curves under 384 bits, including the widely used P-256 and Ed25519, are deprecated now and will be disallowed for new signatures and new key exchange after 31 December 2027. Checking existing signatures stays allowed. RSA and larger curves such as P-384 follow, deprecated after 2028, and NIST plans to disallow quantum-vulnerable public-key methods in general after 2032. In October its plan still pointed to 2030 and 2035.",
+    "A joint statement from the NSA, CISA, NIST and two White House offices says older DSA, outdated Diffie-Hellman groups and pairing-based cryptography should be dealt with immediately. The agencies tie the change to mathematical discoveries by US AI labs, without naming them, and say they still see no immediate, widespread threat. The dates set NIST approval status, not a blanket legal deadline.",
+    "The replacements are the post-quantum standards ML-KEM, ML-DSA and SLH-DSA. Web teams will get much of this through browsers, libraries and cloud providers. Vehicles and industrial equipment are harder, because secure boot and over-the-air update keys can live for many years, so an inventory of where each algorithm is used is the first step."
+   ],
+   "links": [
+    {
+     "label": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    },
+    {
+     "label": "Richard Hicks",
+     "url": "https://directaccess.richardhicks.com/2026/12/30/nist-pqc-timeline-p256-ad-cs/"
+    }
+   ]
+  },
   {
    "cat": "auto",
    "top": true,
@@ -30,7 +72,7 @@
   },
   {
    "cat": "gen",
-   "top": true,
+   "top": false,
    "date": "30 Dec",
    "headline": "Oracle is borrowing up to 16 billion dollars to buy OpenAI's own Jalapeño AI chips, report says",
    "why": "OpenAI's custom silicon is moving from plan to purchase orders, financed by a cloud partner rather than OpenAI itself.",
@@ -49,7 +91,7 @@
   },
   {
    "cat": "vv",
-   "top": true,
+   "top": false,
    "date": "29 Dec",
    "headline": "TUM and SimForge announce an open Munich digital twin with 10,000 driving scenarios",
    "why": "An open, city-scale twin with a scenario library gives automated-driving teams a shared base for simulation-based testing.",
@@ -170,25 +212,6 @@
    ]
   },
   {
-   "cat": "gen",
-   "top": false,
-   "date": "29 Dec",
-   "headline": "China's police tell companies to tighten payment controls after AI-assisted bank attacks",
-   "why": "Attackers using AI to find weak points in company payment systems is a risk for any firm with automated bank links.",
-   "source": "AI Affairs, citing CNA and Caixin",
-   "body": [
-    "China's Ministry of Public Security recommended seven measures on 29 December to protect company bank accounts after a wave of attacks in which hackers used AI tools to find weaknesses and send fake payment orders. The measures include payment limits, two-step approval for online banking, manual confirmation of payments, transfer caps and daily reconciliation against bank records. The ministry warned that attacks often come at night, at weekends and on holidays.",
-    "Caixin reported AI-assisted breaches of settlement accounts linked to more than 50 non-bank payment providers, some on the night of 24 December. One company in Urumqi saw hundreds of unusual transactions over 17 hours. Loss figures differ between sources, from several million to tens of millions of yuan.",
-    "For companies that connect ERP or treasury systems directly to banks, the advice is practical: keep a human check on unusual payments and reconcile daily, especially over holidays."
-   ],
-   "links": [
-    {
-     "label": "AI Affairs",
-     "url": "https://www.aiaffairs.com/government/china-ministry-cybersecurity-ai-payment-attacks/"
-    }
-   ]
-  },
-  {
    "cat": "auto",
    "top": false,
    "date": "30 Dec",
@@ -255,6 +278,18 @@
  ],
  "sources": [
   {
+   "label": "Business Recorder (Reuters) – Trump signs legislation to ban Chinese cars through at least 2042 (31 Dec)",
+   "url": "https://www.brecorder.com/news/40456143/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042"
+  },
+  {
+   "label": "The Hacker News – NSA, CISA urge immediate action on 3 cryptographic systems after AI discoveries (31 Dec)",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+  },
+  {
+   "label": "Richard Hicks – NIST PQC timeline: P-256 disallowed after 2027 (30 Dec)",
+   "url": "https://directaccess.richardhicks.com/2026/12/30/nist-pqc-timeline-p256-ad-cs/"
+  },
+  {
    "label": "GlobeNewswire – Stellantis reaches strategic agreement to sell StarPlus Energy stake to Samsung SDI (30 Dec)",
    "url": "https://www.globenewswire.com/news-release/2026/12/30/3428380/0/en/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi.html"
   },
@@ -297,10 +332,6 @@
   {
    "label": "AI Affairs – Meta AI chief Wang recording (30 Dec)",
    "url": "https://www.aiaffairs.com/news/meta-ai-chief-wang-replace-human-workers-recording/"
-  },
-  {
-   "label": "AI Affairs – China ministry urges safeguards after AI payment attacks (29 Dec)",
-   "url": "https://www.aiaffairs.com/government/china-ministry-cybersecurity-ai-payment-attacks/"
   },
   {
    "label": "The EV Report – Cummins ELFA inverter recall (30 Dec)",
