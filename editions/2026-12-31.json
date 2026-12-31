@@ -2,25 +2,29 @@
  "date": "2026-12-31",
  "weekday": "Thursday",
  "covers": "Wed 30 Dec",
- "glance": "Trump has signed the law banning Chinese cars from the US until at least 2042, while Geely's chairman says the Chinese export boom is over and points to Volvo's Ghent plant as part of the answer. NIST has set an end-of-2027 cutoff for P-256 and Ed25519, two of the web's most common encryption methods, after findings by AI labs. Also: a reported break-in attempt at Anthropic, five bids for the EU's largest AI sites, and Horizon Robotics passing Nvidia in China.",
- "brief": "Here is your Vertical News brief for Thursday, the thirty-first of December. President Trump has signed the law that bans Chinese cars from the United States until at least 2042. It also extends limits on Chinese heavy trucks and buses to 2032. The US standards agency NIST has set a deadline for some of the web's most common encryption. New use of the curves P-256 and Ed25519 will be disallowed after the end of 2027, following findings by American AI labs. Geely's chairman Li Shufu, whose company owns Volvo Cars, says the era of fast Chinese car exports is over, and he points to Volvo's Ghent factory as a key part of building cars locally. In AI, Reuters reports that hackers also tried to break into Anthropic around Christmas, and failed. The New York Times reports that SpaceX engineers used Claude to improve Grok for more than a year. Elon Musk disputes parts of that account. The European Union has received five bids for its largest AI computing sites, including a late one from Italy. And five American tech giants are forecast to invest 1.2 trillion dollars next year. In the car industry, Horizon Robotics passed Nvidia in China's driver assistance chips for the first time in November. XPeng sold more than one hundred thousand cars abroad this year. Leapmotor signed a large battery deal with Gotion. And Geely plans to put its own robots to work in its factories and shops in 2027.",
+ "glance": "Stellantis is selling its half of the StarPlus battery plant in Indiana to Samsung SDI, and Oracle is reportedly borrowing up to 16 billion dollars to buy OpenAI's own Jalapeño chips. TUM and SimForge announced an open Munich digital twin with 10,000 driving scenarios, while Geely's Li Shufu said the Chinese export boom is over and wants Volvo, Geely and Lotus to work more closely.",
+ "brief": "Here is your Vertical News brief for Thursday, the thirty-first of December. Stellantis has agreed to sell its forty-nine percent stake in the StarPlus Energy battery plant in Indiana to its partner Samsung SDI, which becomes sole owner. Reuters reports a price of about eight hundred and twelve million dollars, and the deal still needs approval from the US Department of Energy. Oracle is borrowing up to sixteen billion dollars to buy Jalapeño, the AI chip OpenAI built with Broadcom, according to The Information. The companies have not confirmed the link. In Munich, the Technical University and the start-up SimForge announced an open digital twin of part of the city with ten thousand unusual driving scenarios. SimForge says a driving model tuned on the data cut at-fault collisions in simulation by about seventy-nine percent, with road tests planned for early 2027. Geely founder Li Shufu said the era of fast Chinese export growth is over and wants Volvo, Geely and Lotus to work more closely. SK hynix will buy six point nine billion dollars of ASML lithography tools through 2028. Leapmotor signed a one hundred gigawatt-hour battery deal with Gotion. Volkswagen will bring Google Maps and the Play Store to some new models from 2027. A leaked recording shows Meta's AI chief Alexandr Wang predicting that AI will replace workers. China's police told companies to tighten payment controls after AI-assisted bank attacks. Cummins recalled electric bus and truck inverters over loose heat-sink screws. And BYD's Hungarian plant has reportedly paused pre-series production until at least the eleventh of January.",
  "stories": [
   {
    "cat": "auto",
    "top": true,
    "date": "30 Dec",
-   "headline": "Trump signs the law banning Chinese cars from the US until at least 2042",
-   "why": "The US and Chinese car markets are now split by law for a generation, which affects software sourcing, ownership structures and platform plans at every global carmaker.",
-   "source": "Reuters via WSAU",
+   "headline": "Stellantis sells its half of the StarPlus battery plant in Indiana to Samsung SDI",
+   "why": "Another Western carmaker steps back from owning cell production, leaving battery makers to carry the plants and the risk.",
+   "source": "Stellantis · Mopar Insiders",
    "body": [
-    "President Donald Trump signed the ban on Chinese vehicles on Wednesday, a White House official told Reuters. It runs until at least 2042, and the Commerce Department can extend it indefinitely. The law also extends prohibitions on Chinese heavy trucks and buses to 2032.",
-    "Rules from early 2025 already kept most Chinese carmakers out of the US passenger car market, on the grounds that connected cars could send sensitive driver data to China. Tariffs on Chinese EVs also exceed 100 percent. Before the final vote, lawmakers changed the threshold at which a minority Chinese shareholding triggers the requirements, which Reuters says exempts Mercedes-Benz. The main US industry group, whose members include GM, Toyota, Volkswagen and Hyundai, supported the ban. Beijing objects to it and recently summoned GM and other carmakers to discuss it. As we reported on 11 December, Geely-owned Volvo Cars holds a separate US authorisation, while Polestar is expected to leave the market.",
-    "For engineering teams, the practical work is in traceability: showing where connectivity software and hardware come from, and who owns the companies behind them. Suppliers serving both markets should expect more separate US and Chinese versions of the same electronics."
+    "Stellantis has agreed to sell its 49 percent stake in StarPlus Energy, the battery joint venture it set up with Samsung SDI in 2022 in Kokomo, Indiana. Once the deal closes, Samsung SDI will be the sole owner. The company release gives no price, but Reuters, cited by Mopar Insiders, reports that Samsung SDI disclosed a payment of about 812 million dollars. Closing depends on customary conditions and approval from the US Department of Energy, which backed the project with loans.",
+    "Stellantis calls the sale part of a wider settlement of commercial and contractual matters between the two companies, and both say they will keep working together on battery supply and technical work. Earlier in 2026 Stellantis also left its Canadian cell venture, NextStar Energy, and in December it sold its stake in McEwen Copper, giving up rights to copper from the Los Azules project in Argentina.",
+    "For engineers and buyers on the vehicle side, the pattern is clear: European and US carmakers are pulling capital out of cells and raw materials and going back to buying them. That puts more weight on supplier qualification, cell specifications and validation work at the pack and vehicle level."
    ],
    "links": [
     {
-     "label": "Reuters via WSAU",
-     "url": "https://wsau.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042"
+     "label": "Stellantis release (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/30/3428380/0/en/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi.html"
+    },
+    {
+     "label": "Mopar Insiders",
+     "url": "https://moparinsiders.com/stellantis-starplus-energy-sale-samsung-sdi/"
     }
    ]
   },
@@ -28,218 +32,93 @@
    "cat": "gen",
    "top": true,
    "date": "30 Dec",
-   "headline": "NIST sets a 2027 cutoff for P-256 and Ed25519, encryption used across the web",
-   "why": "If your product, vehicle or API creates signatures or keys with these curves, you now have a year to plan the move under US guidance.",
-   "source": "NIST timelines · Joint statement · The Next Web",
+   "headline": "Oracle is borrowing up to 16 billion dollars to buy OpenAI's own Jalapeño AI chips, report says",
+   "why": "OpenAI's custom silicon is moving from plan to purchase orders, financed by a cloud partner rather than OpenAI itself.",
+   "source": "The Information via AI Affairs",
    "body": [
-    "The US standards agency NIST has brought forward its timetable for retiring today's public-key encryption. Elliptic curves smaller than 384 bits, including the very common P-256 and Ed25519, are deprecated from now. After 31 December 2027 they are disallowed, except for checking existing signatures and recovering information that is already protected.",
-    "RSA and larger curves such as P-384 will be deprecated after 2028, and NIST plans to disallow quantum-vulnerable public-key methods generally after 2032. The same day, five US bodies including the NSA and CISA issued a joint statement. It says the older DSA standard, outdated Diffie-Hellman groups and pairing-based cryptography are the most exposed and should be dealt with immediately. The change follows mathematical findings made by US AI labs. Officials say their assessment has not changed since early December, when they saw no immediate, widespread threat.",
-    "The replacements are the post-quantum standards ML-KEM, ML-DSA and SLH-DSA. Web teams will get much of this through browsers, libraries and cloud providers. Vehicles and industrial equipment are harder, because keys for secure boot and over-the-air updates may need to last for many years. A list of where each algorithm is used is a sensible first step."
+    "Oracle is borrowing up to 16 billion dollars to buy Jalapeño, the AI accelerator OpenAI has developed with Broadcom, according to a report by The Information on 30 December. Earlier this month Oracle disclosed a delayed-draw loan of up to 15.7 billion dollars from an unnamed supplier, and several reports have linked that to the chip deployment, with Broadcom said to be backing most of the financing. Morgan Stanley analysts had already called the supplier loan almost certainly tied to Jalapeño.",
+    "The Financial Times has reported that lenders want shorter terms on OpenAI-related hardware, as short as three years instead of five, and that debt be repaid by the end of the equipment leases. OpenAI has no credit rating and plans very large spending on compute through 2030. None of the companies has confirmed the link between the loan and Jalapeño, so treat it as reported, not confirmed.",
+    "For product teams that build on OpenAI models, more in-house chips could mean more capacity and lower inference prices over time. It also shows how much of the AI build-out now runs on vendor financing."
    ],
    "links": [
     {
-     "label": "NIST timelines",
-     "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+     "label": "AI Affairs",
+     "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
+    }
+   ]
+  },
+  {
+   "cat": "vv",
+   "top": true,
+   "date": "29 Dec",
+   "headline": "TUM and SimForge announce an open Munich digital twin with 10,000 driving scenarios",
+   "why": "An open, city-scale twin with a scenario library gives automated-driving teams a shared base for simulation-based testing.",
+   "source": "SimForge · ai.info",
+   "body": [
+    "The Technical University of Munich and the simulation start-up SimForge have announced an open release of a digital twin of part of Munich, an HD semantic map and 10,000 unusual driving scenarios. The data was built over four months from TUM's EDGAR research vehicle and is due on Hugging Face under the CC BY 4.0 licence. SimForge says its pipeline has generated more than 100,000 scenario variants and can produce hundreds of thousands of scenario definitions a day, depending on compute.",
+    "The partners also fine-tuned an NVIDIA Alpamayo driving model on TUM vehicle data. In closed-loop simulation, SimForge reports a 79.2 percent lower at-fault collision rate than the base model. Real-world tests on EDGAR, which runs the model on NVIDIA Jetson Thor, are planned for early 2027. The results come from SimForge and have not been independently checked, and reports differ on the area covered.",
+    "For virtual validation teams, the interesting part is the open licence: a reusable city model plus edge-case scenarios makes it easier to compare simulation results across groups. Whether simulated gains hold on the road is exactly what the 2027 test drives need to show."
+   ],
+   "links": [
+    {
+     "label": "ai.info",
+     "url": "https://ai.info/news/tum-simforge-munich-driving-twin-scenarios"
     },
     {
-     "label": "Joint statement",
-     "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
-    },
-    {
-     "label": "The Next Web",
-     "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+     "label": "SimForge",
+     "url": "https://simforge.ai/"
     }
    ]
   },
   {
    "cat": "auto",
-   "top": true,
+   "top": false,
    "date": "30 Dec",
-   "headline": "Geely's chairman says the Chinese export boom is over and points to Volvo's Ghent plant",
-   "why": "Volvo Cars' owner is betting on building in Europe rather than shipping there, which could open work for European suppliers and add competition at the same time.",
-   "source": "newmobility.news · Carup",
+   "headline": "Geely's Li Shufu says the era of fast Chinese car export growth is over",
+   "why": "Volvo Cars' owner is signalling consolidation and closer work between Volvo, Geely and Lotus.",
+   "source": "Carup",
    "body": [
-    "Geely chairman Li Shufu used his New Year address to say that the phase of fast, volume-driven Chinese car exports has ended. He expects local production, local supply chains and service to matter more, and he named Volvo's factory in Ghent, Belgium, as one of the building blocks. He also warned that price wars cannot support lasting growth.",
-    "The message comes from a company whose own exports are booming. Geely Auto shipped 1,012,118 cars abroad from January to November, up 166.5 percent, while sales in China fell 23 percent to 1.85 million. Under this month's agreement, Geely companies take 75 percent of Ghent and Volvo Cars keeps 25 percent. The joint venture is due to start in July 2027 if regulators and shareholders approve. Capacity could reach about 300,000 cars a year, compared with 212,177 built in 2025.",
-    "Li praised Volvo's safety heritage and wants closer cooperation between Volvo, Geely and Lotus, Swedish site Carup reports. For suppliers, a multi-brand Ghent could mean new sourcing rounds on shared Geely platforms. Only Volvo's new volume model has been confirmed for the plant so far."
+    "In his New Year speech, presented on 30 December, Geely founder and main owner Li Shufu said the phase of simple volume growth and booming exports in China's car industry is over. He argued that price wars cannot create lasting growth, and that winners will be makers with strong brands, technology, reliable supply chains and service networks.",
+    "He said a more balanced and coordinated Geely is taking shape and wants Volvo Cars, Geely and Lotus to work more closely. Volvo should keep its safety heritage while speeding up electrification, and the group should keep several powertrains, battery electric, hybrid and combustion. The speech follows Volvo's December decisions to move control of its Ghent plant into a Geely-led joint venture and sell its Chengdu plant to a Geely company.",
+    "For Swedish engineering teams and suppliers, the message points to more shared platforms and plants inside the Geely group, and a slower, more selective push into export markets."
    ],
    "links": [
-    {
-     "label": "newmobility.news",
-     "url": "https://newmobility.news/en/2026/12/30/geely-boss-declares-export-era-over-ghent-key-to-global-ambitions/"
-    },
     {
      "label": "Carup",
-     "url": "https://carup.se/volvos-agare-kinesiska-bilexportens-storhetstid-ar-over"
+     "url": "https://carup.se/volvos-agare-kinesiska-bilexportens-storhetstid-ar-over/"
     }
    ]
   },
   {
    "cat": "gen",
+   "top": false,
    "date": "30 Dec",
-   "headline": "Anthropic also faced break-in attempts around the time of the Google theft, Reuters reports",
-   "why": "The Google breach now looks less like an isolated case, so companies that depend on one AI vendor should ask how it protects its models and staging systems.",
-   "source": "The Next Web",
+   "headline": "SK hynix will buy 6.9 billion dollars of ASML DUV scanners through 2028",
+   "why": "Memory makers are still adding capacity for AI, which affects chip supply and prices for every industry that buys them.",
+   "source": "Investing.com via Yahoo Finance",
    "body": [
-    "Hackers tried to get into Anthropic's systems at about the same time as the attack on Google's Gemini test environment, Reuters reported on Wednesday, citing one unnamed source. The person said Anthropic detected and stopped the attempts. Anthropic has not confirmed the report publicly.",
-    "According to the source, the attempts did not affect source code, models, model weights, or customer and staff data. Reuters could not establish whether the same attacker was behind both cases. Google said on Tuesday that it has seen attempts to access or extract code at several AI companies, without naming them. Mistral confirmed on Sunday that an intruder reached some customers' coding workspaces in early November, though nobody has publicly linked that case to the others. The Financial Times says the FBI is investigating the Google theft.",
-    "Treat the Anthropic report with some care, since it rests on a single source. The practical lesson still holds for product and engineering teams. Coding workspaces, test environments and employee credentials are attractive targets, and they often hold customer code. Reviewing what is stored in those tools is worthwhile."
+    "SK hynix said in a regulatory filing on 30 December that it will buy deep-ultraviolet lithography scanners from ASML worth about 9.31 trillion won, or 6.9 billion dollars. The price also covers the installation and changes needed to run the tools. Deliveries are spread over two years, with the last one expected by the end of 2028, and payments made as each unit arrives. The company said the schedule may change after talks with ASML.",
+    "This comes on top of an order of about 11.9 trillion won for ASML's more advanced EUV tools, announced in March and running through 2027. Together the orders show how heavily SK hynix is investing to keep up with demand for high-bandwidth memory used in AI accelerators.",
+    "For automotive buyers, tight memory supply has already pushed up costs for some vehicle electronics. Extra capacity from 2027 could ease that, but most new lines will go first to AI customers."
    ],
    "links": [
     {
-     "label": "The Next Web",
-     "url": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "date": "30 Dec",
-   "headline": "SpaceX engineers used Claude to improve Grok for over a year, New York Times reports",
-   "why": "A dispute between two AI firms briefly cut Tesla's engineers off from a tool they relied on, a clear example of vendor risk.",
-   "source": "The Next Web · Electrek",
-   "body": [
-    "Engineers at SpaceX, which owns the Grok chatbot, secretly used Anthropic's Claude to improve it for more than a year, the New York Times reported on Wednesday. The paper spoke to more than a dozen current and former employees. Training one model on another's answers is known as distillation, and Anthropic's terms forbid it for competing models without approval.",
-    "One project aimed to collect a million examples of Claude solving coding tasks and reached 100,000. After Anthropic complained last month, access was cut, and Tesla engineers lost Claude for a few days too. Staff who train Grok are reportedly blocked for good, and Anthropic can now check how SpaceX uses its models. Elon Musk disputes parts of the account. He says he ended access himself over a disagreement about data, and that the share of Claude material in Grok's training was \"microscopic\". Anthropic declined to comment.",
-    "Tesla was caught in a conflict it was not a direct party to. Teams that build daily work around one AI model should know which contract their access depends on, and keep a tested alternative ready."
-   ],
-   "links": [
-    {
-     "label": "The Next Web",
-     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
-    },
-    {
-     "label": "Electrek",
-     "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "date": "30 Dec",
-   "headline": "Five bids arrive for the EU's largest AI gigafactories, with a late entry from Italy",
-   "why": "These sites are Europe's main attempt to offer large-scale AI computing at home, which matters to firms with data-sovereignty requirements.",
-   "source": "Reuters via Yahoo · The Next Web",
-   "body": [
-    "The European Commission has received five bids to build the EU's largest AI computing sites. Two come from Germany and one each from Italy, Spain and Portugal. Italian AI company Domyn submitted Italy's bid on deadline day, a source told Reuters, after Telecom Italia, which had been expected to lead, dropped out over doubts about the economic return.",
-    "There is room for up to three of the largest sites, so at least two bidders will miss out. Each site needs at least 100,000 AI chips and can receive up to one billion euros from the EU. The wider plan covers seven gigafactories and more than 30 billion euros, of which at least 20 billion should come from private investors. Domyn is small for a project of this size, with 2025 sales of about 2.7 million euros. Its partners, site and financing have not been disclosed.",
-    "A Nordic group that includes Nokia and Telia, announced in November, is not on the list for the largest sites. Applications for up to four smaller sites stay open until 4 February. For industrial users, demand is the open question: Italy's first group withdrew because it was unsure enough customers would come."
-   ],
-   "links": [
-    {
-     "label": "Reuters via Yahoo",
-     "url": "https://www.yahoo.com/news/articles/domyn-leads-italys-bid-host-203245528.html"
-    },
-    {
-     "label": "The Next Web",
-     "url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "date": "30 Dec",
-   "headline": "A Chinese start-up takes on OpenAI's Skydive with a cheaper way to control a computer by voice",
-   "why": "If assistants operate software for people, well-structured, labelled interfaces become a requirement for more than accessibility.",
-   "source": "TechNode",
-   "body": [
-    "Chinese AI hardware start-up CyboPal is testing PauliBot, a desktop assistant that carries out tasks on a computer from voice or text commands. It was shown two days after OpenAI launched Skydive on 14 December, and TechNode compared the two approaches on Wednesday.",
-    "Skydive streams live video of the desktop to its model. PauliBot instead reads text and interface elements directly from the applications, and takes a screenshot only when it needs one. The company says this keeps costs down. In tests by Chinese outlet 36Kr, PauliBot was faster at exporting PDFs and rescheduling meetings, while Skydive did better at saving recipes, changing display modes and moving reminders. CyboPal has open-sourced the Mac client and its protocols, but the service is still an invitation-only beta. Its chief executive expects any lead in models to last only three to six months.",
-    "The technical difference matters to designers. An assistant that reads interface elements depends on clear names, roles and states, much as a screen reader does. Products with unlabelled custom controls may be harder for such assistants to use, so accessibility work could pay off twice."
-   ],
-   "links": [
-    {
-     "label": "TechNode",
-     "url": "https://technode.com/2026/12/30/openais-skydive-has-a-chinese-challenger-is-talking-the-new-clicking/"
-    }
-   ]
-  },
-  {
-   "cat": "pm",
-   "date": "30 Dec",
-   "headline": "Five tech giants are forecast to invest 1.2 trillion dollars in 2027, more than the rest of the S&P 500",
-   "why": "This spending has to be earned back, and it will shape the price and availability of the AI services that product teams build on.",
-   "source": "The Next Web",
-   "body": [
-    "Amazon, Alphabet, Meta, Microsoft and Oracle are expected to invest a combined 1.2 trillion dollars in 2027, according to analyst estimates compiled by Visible Alpha and reported by the Financial Times. Stifel expects their share of all S&P 500 capital spending to reach 51 percent next year, compared with 10 percent in 2019.",
-    "The five spent 610 billion dollars in the first nine months of 2026, about 45 percent of the index total. The 2027 number is a forecast, and none of the companies has given its own figure for the calendar year. Funding is also changing. Morgan Stanley expects about 940 billion dollars of AI-related debt deals next year, up from roughly 670 billion this year. Alphabet and Meta have stopped buying back shares and sold new ones instead.",
-    "There is concentration on the customer side too. OpenAI and Anthropic account for about 40 percent of the 2.5 trillion dollars in signed orders held by four of the companies. For product leaders, it is wise to test business cases against higher or changing AI prices, and to avoid assuming that today's rates will last."
-   ],
-   "links": [
-    {
-     "label": "The Next Web",
-     "url": "https://thenextweb.com/news/big-tech-capex-2027-outspend-sp-500"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "date": "30–31 Dec",
-   "headline": "Geely plans to put its EvaBot robot to work in its own factories and shops in 2027",
-   "why": "Carmakers are becoming their own first customers for robots, which gives them real production data before they sell to anyone else.",
-   "source": "CnEVPost",
-   "body": [
-    "Geely intends to deploy a robot called EvaBot in selected settings during 2027, according to Chinese outlet Cailian's report on an internal strategy meeting held on Wednesday. It would start with workflows at Geely's manufacturing sites and retail stores. Geely has not confirmed the details publicly.",
-    "EvaBot is one of three products planned around the company's Super Eva AI system. EvaCar is a self-driving vehicle for private users, and EvaCab is a package for mobility operators that combines vehicles, charging, maintenance and dispatch. Geely also plans three new business divisions for energy, electronics and AI agents. It has some experience already: a humanoid from partner PaXini works at its Qiantang site on tasks such as wire harness assembly.",
-    "Rivals are moving in the same direction. XPeng plans to begin volume production of its Iron humanoid hardware in January, and Chery's robotics company aims to deliver 10,000 robots in 2027. For manufacturing engineers, wire harness work is worth watching, because flexible parts have long been difficult to automate. Published cycle times and error rates would say more than deployment plans do."
-   ],
-   "links": [
-    {
-     "label": "CnEVPost",
-     "url": "https://cnevpost.com/2026/12/31/geely-plans-deploy-robot-evabot-specific-scenarios-2027/"
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html"
     }
    ]
   },
   {
    "cat": "auto",
+   "top": false,
    "date": "30 Dec",
-   "headline": "Horizon Robotics passes Nvidia in China's driver assistance chips for the first time",
-   "why": "China's driver assistance market is shifting to a local chip platform, and global suppliers may need to support it alongside Nvidia.",
-   "source": "TechNode · Longbridge",
-   "body": [
-    "Beijing-based Horizon Robotics fitted more chips than Nvidia in China's advanced driver assistance controllers in November, the first time it has led in a single month. Data from NE Times puts Horizon at 282,002 installations and a share of 29.65 percent. Nvidia had about 179,000 units and 18.8 percent, and Huawei was third with 13.6 percent.",
-    "The growth came from Horizon's Journey 6 series, as carmakers bring functions such as city navigation assistance to cheaper models. Horizon says it has shipped 17 million Journey chips in total, covering nearly 500 models from more than 40 brands. BYD also plans to raise its stake in the company, in a deal worth up to about 100 million dollars. This is one month of data from one research firm, so it does not yet prove a lasting change.",
-    "The result shows how quickly driver assistance is becoming a volume business in which cost matters more than peak computing power. European carmakers and suppliers developing cars for China will need to plan for software that runs, and is validated, on more than one chip family."
-   ],
-   "links": [
-    {
-     "label": "TechNode",
-     "url": "https://technode.com/2026/12/30/horizon-robotics-overtakes-nvidia-in-chinas-advanced-driver-assistance-chip-market/"
-    },
-    {
-     "label": "Longbridge",
-     "url": "https://longbridge.com/en/news/310047102"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "date": "30 Dec",
-   "headline": "XPeng sells more than 100,000 cars abroad in a year and aims to double that in 2027",
-   "why": "XPeng is growing in Europe at an average price of about 45,000 euros, so it competes directly with established brands and not only on low cost.",
-   "source": "CnEVPost",
-   "body": [
-    "Chinese EV maker XPeng says its overseas sales passed 100,000 cars in 2026, up 122 percent and a record for the company. It wants to more than double that number next year, with Europe making up about half.",
-    "The average price outside China was above 40,000 euros, and about 45,000 euros in Europe. Total sales to date have passed 10,000 cars in each of Denmark, Norway, France and Germany. Its large G9L SUV collected more than 10,000 overseas orders within two months, over 70 percent of them from Europe. The first European-built G9L has completed trial production at Magna's plant in Austria, one of three local production projects alongside Indonesia and Malaysia.",
-    "The 2027 plan goes beyond cars. XPeng intends to deliver its navigation-based driver assistance outside China in the first half of the year, and to offer paid AI subscriptions to new buyers from the second quarter. That will test whether European drivers pay for software when BYD has just made similar functions free in China. For Nordic brands, a rival selling at this price level is a close competitor."
-   ],
-   "links": [
-    {
-     "label": "CnEVPost",
-     "url": "https://cnevpost.com/2026/12/30/xpeng-tops-100000-annual-overseas-sales-first-time/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "date": "29–30 Dec",
    "headline": "Leapmotor signs a three-year, 100 GWh battery deal with Gotion",
-   "why": "The deal secures cells for up to two million low-cost EVs and includes joint supply in Europe, where Leapmotor sells with Stellantis.",
+   "why": "Stellantis' Chinese partner is locking in LFP cells for up to two million cars as it pushes into Europe.",
    "source": "CnEVPost",
    "body": [
-    "Leapmotor and battery maker Gotion High-tech have signed a three-year agreement for 100 GWh of batteries, enough for an estimated 1.6 to 2 million cars. That is about twice what Gotion has delivered to Leapmotor over the past six years. The signing took place on Tuesday in Nanjing.",
-    "Gotion expects to cover 30 to 40 percent of Leapmotor's future needs, mainly with lithium iron phosphate cells. It already supplies all of the brand's core models. The two will also work together on semi-solid and solid-state batteries, and plan to expand in Europe, Africa, Asia-Pacific and the Americas using Gotion's existing plants abroad. Leapmotor reached its 2026 target of one million cars early and is aiming for 1.4 million in 2027.",
-    "The agreement shows how a young carmaker uses volume to lock in cell supply while keeping more than one supplier. For engineers in Europe, it is another sign that iron phosphate chemistry is becoming the default in affordable EVs, with solid-state technology still at the joint development stage."
+    "Leapmotor and Gotion High-tech signed a three-year strategic battery agreement for 100 GWh on 29 December at Gotion's base in Nanjing. That is enough for 1.6 to 2 million vehicles and is expected to cover 30 to 40 percent of Leapmotor's future demand. No price was given. The cells will mainly be lithium iron phosphate, and the companies will also work together on semi-solid and all-solid-state batteries and on expansion abroad.",
+    "Gotion has supplied more than 50 GWh to Leapmotor over six years, enough for over 700,000 vehicles, and passed 20 GWh in a single year for the first time in 2026. Leapmotor reported one million sales for 2026 and targets 1.4 million in 2027.",
+    "Leapmotor builds and sells cars in Europe through its joint venture with Stellantis, so secure LFP supply matters for affordable EVs on European roads. It also shows Chinese carmakers spreading cell sourcing beyond CATL and BYD."
    ],
    "links": [
     {
@@ -250,134 +129,187 @@
   },
   {
    "cat": "auto",
+   "top": false,
    "date": "30 Dec",
-   "headline": "China inspects how BYD, SAIC, Seres and two battery makers pay their suppliers",
-   "why": "Faster payment would ease the pressure on component makers in China, including the local operations of European suppliers.",
-   "source": "CnEVPost",
+   "headline": "VW Group will bring Google Maps and the Play Store to selected models from 2027",
+   "why": "Volkswagen is giving up more of its own infotainment software in favour of Google, a big shift for in-car UX.",
+   "source": "Elektroquatsch · WinFuture",
    "body": [
-    "Chinese regulators have carried out on-site checks of supplier payments at BYD, Seres and SAIC, and separately at battery makers Sunwoda and CALB. The industry ministry announced the inspections on Wednesday. Outside experts looked at payment methods, internal controls and how long suppliers actually wait for their money.",
-    "Several carmakers promised in June 2025 to pay within 60 days, and 11 battery companies made a similar promise to small and medium-sized suppliers this June. The authorities now want to turn the checks into routine supervision. In addition, 17 large carmakers must submit their 2026 payment data by 31 January. The national industry association will then pick at least 15 suppliers per carmaker each year for on-site verification.",
-    "Years of price cuts have squeezed margins throughout China's EV supply chain, and long payment terms or commercial bills have moved part of that burden to suppliers. Stricter enforcement would help component makers directly. It could also raise working capital needs at the carmakers, and so limit how far they can keep cutting prices."
+    "Volkswagen plans to add Google Maps and the Google Play Store to selected VW, Cupra, Seat and Skoda models from 2027 at the earliest, rolled out step by step, according to German EV site Elektroquatsch, which cites a VW release. First in line are newly built cars on the MQB platform, such as the eighth-generation Golf and the Cupra Formentor. Because the change needs new hardware, cars already on the road will not get it through a software update. Audi and Porsche are not included at first.",
+    "The plan follows a Handelsblatt report in November that VW would drop Cariad's own navigation in many combustion models in favour of Google Automotive Services from autumn 2027. Pricing for the data connection has not been announced, and reports differ on how far Google services already reach the newest ID. models.",
+    "For in-car UX designers, this means more VW Group cars will share Google's navigation and app patterns, with brand design moving into themes and services on top. For software teams, it is another sign that carmakers are buying core apps rather than building them."
    ],
    "links": [
     {
-     "label": "CnEVPost",
-     "url": "https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/"
+     "label": "Elektroquatsch",
+     "url": "https://www.elektroquatsch.de/artikel/vw-google-maps-play-store-ab-2027-modelle"
+    },
+    {
+     "label": "WinFuture",
+     "url": "https://winfuture.de/news,162769.html"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "30 Dec",
+   "headline": "Leaked recording shows Meta's AI chief predicting AI will replace workers and founders",
+   "why": "Comments from one of the most powerful people in AI add pressure ahead of February's congressional hearing with tech leaders.",
+   "source": "AI Affairs, citing The Verge and The New York Times",
+   "body": [
+    "A recording of Alexandr Wang, who leads Meta's AI work, surfaced on 29 December. It was made at a private summer retreat for start-up founders organised by investor Greenoaks. In it, Wang tells founders that AI will be better than people at building businesses and will replace workers, and he uses a slur and insulting language about humans. The New York Times reportedly obtained and verified the recording.",
+    "Wang described full replacement combined with great abundance as the best outcome and said governments could redistribute the wealth. He says the excerpts were taken out of context. Meta bought a large stake in his former company Scale AI for about 14 billion dollars in 2025.",
+    "For product and design leaders, the episode shows how the public debate about AI and jobs is sharpening. It also lands weeks before AI company chiefs, including Meta's Mark Zuckerberg, are due to testify to the US Congress."
+   ],
+   "links": [
+    {
+     "label": "AI Affairs",
+     "url": "https://www.aiaffairs.com/news/meta-ai-chief-wang-replace-human-workers-recording/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "29 Dec",
+   "headline": "China's police tell companies to tighten payment controls after AI-assisted bank attacks",
+   "why": "Attackers using AI to find weak points in company payment systems is a risk for any firm with automated bank links.",
+   "source": "AI Affairs, citing CNA and Caixin",
+   "body": [
+    "China's Ministry of Public Security recommended seven measures on 29 December to protect company bank accounts after a wave of attacks in which hackers used AI tools to find weaknesses and send fake payment orders. The measures include payment limits, two-step approval for online banking, manual confirmation of payments, transfer caps and daily reconciliation against bank records. The ministry warned that attacks often come at night, at weekends and on holidays.",
+    "Caixin reported AI-assisted breaches of settlement accounts linked to more than 50 non-bank payment providers, some on the night of 24 December. One company in Urumqi saw hundreds of unusual transactions over 17 hours. Loss figures differ between sources, from several million to tens of millions of yuan.",
+    "For companies that connect ERP or treasury systems directly to banks, the advice is practical: keep a human check on unusual payments and reconcile daily, especially over holidays."
+   ],
+   "links": [
+    {
+     "label": "AI Affairs",
+     "url": "https://www.aiaffairs.com/government/china-ministry-cybersecurity-ai-payment-attacks/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "30 Dec",
+   "headline": "Loose heat-sink screws trigger recall of Cummins traction inverters in electric buses and trucks",
+   "why": "A simple assembly fault in an EV power electronics unit can cause sudden loss of drive, a lesson for drivetrain suppliers.",
+   "source": "The EV Report · NHTSA",
+   "body": [
+    "Cummins has recalled 132 ELFA 3.1 traction inverters built between December 2024 and December 2025 because screws holding the heat sink can loosen and fall out. That can cause a short circuit or isolation fault, sudden loss of drive power and failure to restart, and Cummins also lists a risk of arc flash and fire. Linked recalls cover 217 Thomas Built Jouley electric school buses and 13 Hino Le trucks; the Hino trucks carry a do-not-drive advisory and get free replacement inverters.",
+    "According to the filings, Cummins first saw torque loss while testing the next version, the ELFA 3.2, and added a re-tightening step on the ELFA 3.1 line in December 2025. Daimler Truck North America later found six failed inverters in the field. No crashes, injuries or fires have been reported. The filings do not explain why more vehicles are covered than inverters.",
+    "For drivetrain and test engineers, it is a reminder that fastener preload under thermal cycling and vibration needs to be covered in validation of power electronics, not only in mechanical parts."
+   ],
+   "links": [
+    {
+     "label": "The EV Report",
+     "url": "https://theevreport.com/cummins-elfa-inverter-recall-thomas-built-hino-le"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "30 Dec",
+   "headline": "BYD's Hungarian plant reportedly pauses pre-series production until at least 11 January",
+   "why": "Europe's first big Chinese-owned car plant is a test of whether local production can ramp on time.",
+   "source": "Latest EV News, citing Magyar Hang",
+   "body": [
+    "Pre-series production at BYD's new car plant in Szeged, Hungary, has reportedly been paused until at least 11 January, according to Hungarian outlet Magyar Hang. Employees blame missing heating in parts of the hall. BYD has not confirmed the stoppage, and it is unclear who ordered it, so this should be treated as a report rather than a confirmed fact.",
+    "About 400 pre-series cars were built before the pause, short of an internal target of more than 600 by the end of the year. The plant is planned for 150,000 cars a year in its first phase and up to 300,000 at full capacity, with series production due in 2027. Authorities have carried out 54 labour and safety inspections at the site since 2024.",
+    "For European suppliers hoping to win local content from Chinese carmakers, the speed of the Szeged ramp-up is a key signal. Delays push back the volumes that local sourcing deals depend on."
+   ],
+   "links": [
+    {
+     "label": "Latest EV News",
+     "url": "https://www.latestevnews.com/articles/byd-plant-in-hungary-pre-series-production-paused-until-january-11"
     }
    ]
   }
  ],
  "watch": [
   {
-   "title": "US chip law and China's reply",
-   "text": "The export control law is due to take effect around 1–2 January without Trump's signature. Bloomberg's sources expect Beijing to start with measured steps, possibly including limits on the rare earth yttrium, and to hold tougher ones back.",
+   "title": "StarPlus deal approval",
+   "text": "The sale of Stellantis' stake still needs US Department of Energy approval; watch for the closing date and what happens to the plant's EV lines.",
    "link": {
-    "label": "The Next Web",
-    "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan"
+    "label": "Stellantis release",
+    "url": "https://www.globenewswire.com/news-release/2026/12/30/3428380/0/en/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi.html"
    }
   },
   {
-   "title": "EU gigafactory bids, 7 January",
-   "text": "The EU opens the five bids for the largest AI sites on 7 January and then compares them. Watch for the names behind the German bids and for who is financing Domyn.",
+   "title": "BYD Szeged restart",
+   "text": "Pre-series production is reportedly paused until at least 11 January; a confirmed restart date would show whether 2027 series production stays on track.",
    "link": {
-    "label": "The Next Web",
-    "url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped"
+    "label": "Latest EV News",
+    "url": "https://www.latestevnews.com/articles/byd-plant-in-hungary-pre-series-production-paused-until-january-11"
    }
   },
   {
-   "title": "Tesla's 2026 deliveries",
-   "text": "Tesla usually reports around 2 January. Its Shanghai plant has just built one million cars in a calendar year for the first time, and Deutsche Bank expects about 1.82 million deliveries worldwide for 2026.",
+   "title": "Munich twin on the road",
+   "text": "TUM plans real-world tests on its EDGAR vehicle in early 2027 to check whether gains seen in simulation hold on public roads.",
    "link": {
-    "label": "CnEVPost",
-    "url": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/"
+    "label": "ai.info",
+    "url": "https://ai.info/news/tum-simforge-munich-driving-twin-scenarios"
    }
   }
  ],
  "sources": [
   {
-   "label": "Reuters via WSAU – Trump signs legislation to ban Chinese cars through at least 2042 (30 Dec)",
-   "url": "https://wsau.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042"
+   "label": "GlobeNewswire – Stellantis reaches strategic agreement to sell StarPlus Energy stake to Samsung SDI (30 Dec)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428380/0/en/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi.html"
   },
   {
-   "label": "NIST – Cryptographic algorithm transition timelines (30 Dec)",
-   "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+   "label": "Mopar Insiders – Stellantis to sell its StarPlus Energy stake for 812 million dollars (30 Dec)",
+   "url": "https://moparinsiders.com/stellantis-starplus-energy-sale-samsung-sdi/"
   },
   {
-   "label": "NIST – Follow-up joint statement on post-quantum cryptography (30 Dec)",
-   "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+   "label": "AI Affairs – Oracle borrows up to 16 billion dollars for OpenAI Jalapeño chips (30 Dec)",
+   "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
   },
   {
-   "label": "The Next Web – NSA names encryption at risk from AI (30 Dec)",
-   "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+   "label": "ai.info – TUM and SimForge Munich driving twin and scenarios (29 Dec)",
+   "url": "https://ai.info/news/tum-simforge-munich-driving-twin-scenarios"
   },
   {
-   "label": "newmobility.news – Geely boss declares export era over (30 Dec)",
-   "url": "https://newmobility.news/en/2026/12/30/geely-boss-declares-export-era-over-ghent-key-to-global-ambitions/"
+   "label": "SimForge – company site (29 Dec)",
+   "url": "https://simforge.ai/"
   },
   {
-   "label": "Carup – Volvo's owner: China's car export heyday is over, in Swedish (30 Dec)",
-   "url": "https://carup.se/volvos-agare-kinesiska-bilexportens-storhetstid-ar-over"
+   "label": "Carup – Volvos ägare: Kinesiska bilexportens storhetstid är över (30 Dec)",
+   "url": "https://carup.se/volvos-agare-kinesiska-bilexportens-storhetstid-ar-over/"
   },
   {
-   "label": "The Next Web – Hackers also tried to break into Anthropic, Reuters reports (30 Dec)",
-   "url": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters"
+   "label": "Yahoo Finance – SK Hynix to buy 6.9 billion dollars of ASML DUV scanners through 2028 (30 Dec)",
+   "url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html"
   },
   {
-   "label": "The Next Web – Musk disputes report on SpaceX's use of Claude (30 Dec)",
-   "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
-  },
-  {
-   "label": "Electrek – Tesla lost access to Claude: report (30 Dec)",
-   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
-  },
-  {
-   "label": "Reuters via Yahoo – Domyn leads Italy's bid to host EU AI gigafactory (30 Dec)",
-   "url": "https://www.yahoo.com/news/articles/domyn-leads-italys-bid-host-203245528.html"
-  },
-  {
-   "label": "The Next Web – Italy enters the EU's AI gigafactory race (30–31 Dec)",
-   "url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped"
-  },
-  {
-   "label": "TechNode – OpenAI's Skydive has a Chinese challenger (30 Dec)",
-   "url": "https://technode.com/2026/12/30/openais-skydive-has-a-chinese-challenger-is-talking-the-new-clicking/"
-  },
-  {
-   "label": "The Next Web – Five tech giants may outspend the rest of the S&P 500 (30 Dec)",
-   "url": "https://thenextweb.com/news/big-tech-capex-2027-outspend-sp-500"
-  },
-  {
-   "label": "CnEVPost – Geely plans to deploy EvaBot in 2027 (31 Dec)",
-   "url": "https://cnevpost.com/2026/12/31/geely-plans-deploy-robot-evabot-specific-scenarios-2027/"
-  },
-  {
-   "label": "TechNode – Horizon Robotics overtakes Nvidia in China (30 Dec)",
-   "url": "https://technode.com/2026/12/30/horizon-robotics-overtakes-nvidia-in-chinas-advanced-driver-assistance-chip-market/"
-  },
-  {
-   "label": "Longbridge – Horizon Robotics overtakes Nvidia for the first time (Dec)",
-   "url": "https://longbridge.com/en/news/310047102"
-  },
-  {
-   "label": "CnEVPost – XPeng tops 100,000 annual overseas sales (30 Dec)",
-   "url": "https://cnevpost.com/2026/12/30/xpeng-tops-100000-annual-overseas-sales-first-time/"
-  },
-  {
-   "label": "CnEVPost – Leapmotor signs 100 GWh battery deal with Gotion (30 Dec)",
+   "label": "CnEVPost – Leapmotor signs 3-year, 100 GWh battery deal with Gotion (30 Dec)",
    "url": "https://cnevpost.com/2026/12/30/leapmotor-signs-100-gwh-battery-deal-gotion/"
   },
   {
-   "label": "CnEVPost – MIIT inspects supplier payment practices (30 Dec)",
-   "url": "https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/"
+   "label": "Elektroquatsch – VW holt Google Maps ins Auto, aber nicht für alle (30 Dec)",
+   "url": "https://www.elektroquatsch.de/artikel/vw-google-maps-play-store-ab-2027-modelle"
   },
   {
-   "label": "The Next Web – China may start small in its answer to US chip law (30 Dec)",
-   "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan"
+   "label": "WinFuture – VW gibt eigene Navi-Software auf (18 Nov)",
+   "url": "https://winfuture.de/news,162769.html"
   },
   {
-   "label": "CnEVPost – Tesla Giga Shanghai builds its 1 millionth vehicle of 2026 (30 Dec)",
-   "url": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/"
+   "label": "AI Affairs – Meta AI chief Wang recording (30 Dec)",
+   "url": "https://www.aiaffairs.com/news/meta-ai-chief-wang-replace-human-workers-recording/"
+  },
+  {
+   "label": "AI Affairs – China ministry urges safeguards after AI payment attacks (29 Dec)",
+   "url": "https://www.aiaffairs.com/government/china-ministry-cybersecurity-ai-payment-attacks/"
+  },
+  {
+   "label": "The EV Report – Cummins ELFA inverter recall (30 Dec)",
+   "url": "https://theevreport.com/cummins-elfa-inverter-recall-thomas-built-hino-le"
+  },
+  {
+   "label": "Latest EV News – BYD plant in Hungary pre-series production paused (30 Dec)",
+   "url": "https://www.latestevnews.com/articles/byd-plant-in-hungary-pre-series-production-paused-until-january-11"
   }
  ],
- "note": "All summaries are paraphrased. Sales, market share and forecast figures are company- or analyst-reported. The reports on Anthropic, SpaceX and Geely's robot plans rely on unnamed sources or internal meetings."
+ "note": "All summaries are paraphrased. Benchmark and simulation figures are vendor-reported. Reports not confirmed by the companies involved are labelled as such."
 }
