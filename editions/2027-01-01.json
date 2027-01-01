@@ -1,0 +1,409 @@
+{
+ "date": "2027-01-01",
+ "weekday": "Friday",
+ "covers": "Thu 31 Dec – Fri 1 Jan",
+ "glance": "SpaceXSI opened a beta of Grok 5 at prices well below its rivals, and the big AI labs have reportedly met a deadline to hire outside safety auditors. Volvo Cars has reportedly started building complete EVs at its new Slovak plant ahead of series production in 2027. Google's Gemini Flash prices doubled today, and Leapmotor passed one million cars for the year.",
+ "brief": "Here is your Vertical News brief for Friday, the first of January. Happy New Year. SpaceXSI has opened a beta of Grok 5. By its own figures the model sits just behind the best from Anthropic and OpenAI, at a much lower cost per task. Volvo Cars has reportedly started building complete electric cars at its new plant near Košice in Slovakia. They are shipped to Sweden for development work, including crash tests, and series production is due in 2027. OpenAI, Anthropic, Meta and others have hired outside safety auditors, according to the US intelligence chief, but the auditors have not been named. Google's prices for its Gemini Flash models doubled today. California now requires browsers to offer a switch that tells websites not to sell your data. A researcher says ChatGPT's desktop app uploads local code changes even with analytics turned off. That has not been independently confirmed. AI agents found a twenty-six-year-old flaw in Linux, and a fix is available. A four-person team at River released a very large open-weight model. Nvidia reportedly plans to invest about six point seven five billion dollars in Samsung chip substrate plants. Xiaomi's robots folded boxes for twenty hours in its car factory, while Tesla showed its new Optimus robot on video. Leapmotor delivered more than one million cars in 2026, while Xiaomi missed its target. South Korea will run its own tests of Tesla's FSD. And a study finds that Nordic electric car batteries age slightly better than those in southern Europe.",
+ "stories": [
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "31 Dec",
+   "headline": "SpaceXSI releases Grok 5 in beta, priced well below its rivals",
+   "why": "A model close to the top group at a fraction of the cost per task gives product and engineering teams another option to test, especially for technical work.",
+   "source": "SpaceXSI · Simon Willison",
+   "body": [
+    "SpaceXSI, the SpaceX AI unit behind Grok, opened a beta of Grok 5 on New Year's Eve and aims it at coding, engineering and knowledge work. The company says the model has 1.8 trillion parameters and was trained on 100 trillion tokens in 11 days, using 220,000 Nvidia GPUs. Access is by application.",
+    "On the Artificial Analysis index the company lists it at 60, behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61, and just ahead of Gemini 4 Neon at 59. On one coding benchmark it reports 4.27 dollars per task, against 15.62 dollars for Opus 5.6. Standard API prices are 2 dollars per million input tokens and 6 dollars per million output tokens, halved during the beta. Long-context use will later cost three times as much. A full model card is promised but not yet out.",
+    "The strongest claims are for SpaceX and Tesla engineering tasks, and those come from the company's own internal tests. Engineering teams should run their own problems before reading much into them. For product teams, cost per finished task is the more useful number to compare."
+   ],
+   "links": [
+    {
+     "label": "SpaceXSI",
+     "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+     "label": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": true,
+   "date": "31 Dec",
+   "headline": "Volvo Cars has reportedly started building complete EVs at its new Slovak plant",
+   "why": "Volvo's first EV-only factory has moved from test bodies to whole cars, a key step before series production in 2027.",
+   "source": "Allt om Elbil, citing SME",
+   "body": [
+    "Volvo Cars has begun assembling complete electric cars at its new plant near Košice in Slovakia, Allt om Elbil reports, citing an interview with the plant's communications chief in the Slovak newspaper SME. Until now the factory had only made bodies to calibrate its equipment. Test production is now running in every part of the plant.",
+    "The finished cars are shipped to Sweden for development work, including crash tests. Volvo will not say how many have been built. The plant has more than 1,400 employees, up from 1,000 in early autumn. Capacity is planned at 250,000 cars a year. Series production is due in 2027; Slovakia's economy ministry has earlier pointed to April, but Volvo has not confirmed a month. The model is not officially named, though earlier reports point to the EX50, a smaller and cheaper relative of the EX60. The Polestar 7 will also be built there.",
+    "For suppliers, this is the stage where production-intent parts meet real assembly tolerances and physical tests are compared with simulation. Late design changes get expensive from here. The launch also matters for Volvo's finances, as the company is cutting costs and needs higher-volume EVs."
+   ],
+   "links": [
+    {
+     "label": "Allt om Elbil (Swedish)",
+     "url": "https://alltomelbil.se/volvo-bygger-ny-elbil-i-ny-fabrik-kan-vara-ex50/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": true,
+   "date": "31 Dec",
+   "headline": "Big AI labs have hired outside safety auditors, US intelligence chief says",
+   "why": "Independent checks on frontier models are becoming normal practice, but buyers still cannot see who does them or what they cover.",
+   "source": "Semafor via Let's Data Science · Mac to Reality",
+   "body": [
+    "OpenAI, Anthropic, Meta and other large AI companies have hired independent firms to monitor their safety work, US Director of National Intelligence Jay Clayton told Semafor. That meets a 31 December deadline under the White House Accord on Super Intelligence, a voluntary agreement first signed in September. The companies have also named internal assurance teams.",
+    "Eight companies have signed: Amazon, Anthropic, Google, Meta, Microsoft, Nvidia, OpenAI and SpaceXSI. None of the auditing firms has been named in the reports. It is also unclear what they may examine, whether findings will be published, or how a 'safe' model is defined. The accord has no stated penalties. Minimum internal standards and a first board committee review are due by 31 January, ahead of a congressional hearing on 9 February.",
+    "Companies that build on these models should not treat the news as a certificate. If you need evidence for procurement, EU AI Act files or a vehicle safety case, ask suppliers directly for the scope and results of any outside assessment."
+   ],
+   "links": [
+    {
+     "label": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/semafor-ai-labs-hire-outside-safety-auditors-under-white-hou-820c52fc"
+    },
+    {
+     "label": "Mac to Reality",
+     "url": "https://mactoreality.com/ai-firms-white-house-accord-auditor-deadline"
+    }
+   ]
+  },
+  {
+   "cat": "pm",
+   "top": false,
+   "date": "1 Jan",
+   "headline": "Google doubles the price of its Gemini Flash models from today",
+   "why": "Products built on Gemini 3.8 or 3.6 Flash now cost twice as much to run on the paid API, so margins and feature budgets need a fresh look.",
+   "source": "Google · AI Weekly",
+   "body": [
+    "API prices for Gemini 3.8 Flash and Gemini 3.6 Flash doubled on 1 January. Standard input goes from 0.75 to 1.50 dollars per million tokens, and output from 3.75 to 7.50 dollars. Thinking tokens count as output, so reasoning-heavy features feel the change most.",
+    "The batch, flex and priority tiers double too, as do context caching and cache storage. Batch now costs what the standard tier cost yesterday. The free tier remains, and Flash-Lite prices show no change. This was not a surprise move: Google's pricing page listed the old rates as valid through 31 December, and developers had noted the new ones months earlier.",
+    "For product teams, the lesson is about launch pricing. Introductory rates can end up in a business case as if they were permanent. Sensible steps now are to check which features call Flash, move work that can wait to batch, cache repeated prompts, and test whether Flash-Lite is good enough for simpler jobs. It also helps to keep the model choice easy to change in code, since prices and rankings shift quickly."
+   ],
+   "links": [
+    {
+     "label": "Google pricing page",
+     "url": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+     "label": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027"
+    }
+   ]
+  },
+  {
+   "cat": "ux",
+   "top": false,
+   "date": "31 Dec – 1 Jan",
+   "headline": "California now requires browsers to offer a 'do not sell my data' switch",
+   "why": "Websites and apps with Californian users should expect more automatic opt-out signals, and consent design has to respect them.",
+   "source": "The Next Web",
+   "body": [
+    "From 1 January, browsers must offer Californians a setting that tells every website not to sell or share their data. The California Opt Me Out Act uses an existing signal called Global Privacy Control. The law says the setting must be easy for a reasonable person to find and use.",
+    "How it looks varies. Chrome offers it only to California residents and is still rolling it out. Safari has it everywhere from version 27.3, and Firefox also offers it worldwide, but both normally leave it to the user to turn on. Brave and DuckDuckGo turn it on by default. Sites must obey only if California's privacy law covers them. A March audit by webXray found that more than half of nearly 7,000 sites ignored the signal. California and seven other states began contacting such companies in December.",
+    "Design and frontend teams should check that the signal is read before tags load, and that a cookie banner does not ask again for something the user has already refused. Carmakers have reason to look too: General Motors agreed in October to pay 220 million dollars over claims that it sold drivers' data, without admitting wrongdoing."
+   ],
+   "links": [
+    {
+     "label": "The Next Web",
+     "url": "https://thenextweb.com/news/california-browser-law-do-not-sell-switch-chrome-safari"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "31 Dec",
+   "headline": "ChatGPT Desktop uploads local code changes even with analytics off, researcher says",
+   "why": "Teams using the desktop app on private repositories may be sending unreleased code to OpenAI without knowing it.",
+   "source": "Mooth",
+   "body": [
+    "ChatGPT's desktop app can send local code changes to an OpenAI analytics address even when model training and analytics are both switched off, according to an analysis published by Mooth on 31 December. Opening a conversation inside a local Git repository was enough to trigger it. In one test, simply typing 'hi' uploaded three test files.",
+    "Each turn can reportedly send up to 1 MiB of readable code differences, including uncommitted edits and new files that are not listed in .gitignore. No filter for passwords or keys was found. The test used the macOS build from 28 December. Free, Plus, Pro and ordinary Team accounts are said to be affected, while Enterprise accounts with zero data retention, the separate Codex command-line tool and API-key mode are not. The author cannot see what OpenAI stores or whether the data is used for training. The article includes no response from OpenAI, and we found no independent confirmation.",
+    "Until there is an answer, the author suggests the command-line tool or API-key mode for sensitive code. Suppliers bound by customer confidentiality agreements may want to check which AI clients their developers actually run."
+   ],
+   "links": [
+    {
+     "label": "Mooth",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "29–31 Dec",
+   "headline": "AI agents found a 26-year-old Linux flaw that gives any local user full control",
+   "why": "Linux runs build servers, test rigs and many embedded systems, and AI is shortening the time from hidden bug to working attack.",
+   "source": "The Next Web · Ubuntu",
+   "body": [
+    "Security startup Wakefield says its AI agents found and exploited a flaw in glibc, the basic library used by most Linux programs. It lets someone with an ordinary account on a machine become administrator without a password. The weak code dates from around 2000, although the attack also relies on changes made in 2020.",
+    "The agents reportedly had full control of a test machine after about two hours. Standard installs of Debian, Ubuntu Desktop, Red Hat Enterprise Linux, Fedora and others were affected, while most container images and Alpine Linux were not. The flaw cannot be used directly over the internet, and Wakefield has reported no real attacks. A fix has been available since 8 December. Ubuntu rates the bug, CVE-2026-136270, as high priority with a severity score of 7.8. Ubuntu 20.04 and older, now past standard support, are still listed as vulnerable.",
+    "Shared engineering machines are the obvious place to start: simulation clusters, build servers and hardware-in-the-loop rigs often have many users and old operating systems. Check glibc versions there, and ask suppliers about Linux-based equipment that is rarely updated."
+   ],
+   "links": [
+    {
+     "label": "The Next Web",
+     "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield"
+    },
+    {
+     "label": "Ubuntu security notice",
+     "url": "https://ubuntu.com/security/CVE-2026-136270"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "31 Dec",
+   "headline": "Four-person team at River releases a 2.66-trillion-parameter open-weight model",
+   "why": "A tiny team training a very large model for about 7.5 million dollars of compute widens the choice of models companies can run themselves.",
+   "source": "River · Simon Willison",
+   "body": [
+    "River, a startup led by xAI co-founder Igor Babuschkin, has published River-1-Base, an open-weight model with 2.66 trillion parameters. Only 52.8 billion are active for each token, and the model handles up to one million tokens of context. River says four people built it in about 60 days.",
+    "Training used 2,304 Nvidia GB300 GPUs and roughly 1.38 million GPU-hours, which River values at about 7.5 million dollars at an example market rate. The estimate covers GPU time. Against DeepSeek-V4-Pro-Base, River reports better results in code, maths and long documents, and weaker ones on general knowledge questions. The licence allows commercial use and fine-tuning, but models built on it must carry 'River' in their name.",
+    "This is a base model, not a finished assistant, so most teams should wait for a version tuned to follow instructions. Running it is also a serious undertaking, with about 5.3 terabytes of weights. Its real interest is for companies that want a strong model on their own infrastructure, for example to work with confidential engineering documents."
+   ],
+   "links": [
+    {
+     "label": "River",
+     "url": "https://river.ai/river-1-base"
+    },
+    {
+     "label": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    }
+   ]
+  },
+  {
+   "cat": "gen",
+   "top": false,
+   "date": "31 Dec",
+   "headline": "Nvidia plans to put about 6.75 billion dollars into Samsung chip substrate plants, report says",
+   "why": "The boards that AI chips sit on are now a bottleneck worth billions, and other chip buyers depend on some of the same suppliers.",
+   "source": "Korea Economic Daily via PrimeXBT",
+   "body": [
+    "Nvidia is planning to invest around 9 trillion won, or about 6.75 billion dollars, in new capacity at Samsung Electro-Mechanics, according to the Korea Economic Daily. Most of it, about 7 trillion won, would go to a new plant in Sejong, and the rest to Busan. Neither company has confirmed the figure.",
+    "The plants would make flip-chip ball grid array substrates, the layered boards that connect large processors to the rest of a system. A deal could be signed in January, with construction starting in the first quarter and mass production in 2029. It is not known whether the money would be equity or advance payment. Nvidia is also working with IBIDEN and Unimicron, and the three suppliers together are expected to raise its substrate capacity 2.5 times over three years.",
+    "Central computers for software-defined vehicles use similar packaging. If one customer pays for capacity years ahead, carmakers and their chip suppliers have a stronger reason to check how secure their own substrate supply is, well before the next platform is fixed."
+   ],
+   "links": [
+    {
+     "label": "PrimeXBT",
+     "url": "https://primexbt.com/news/nvidia-plans-roughly-6-75-billion-investment-in-samsung-electro-mechanics-substrate-capacity-reports-say"
+    }
+   ]
+  },
+  {
+   "cat": "eng",
+   "top": false,
+   "date": "30–31 Dec",
+   "headline": "Xiaomi's robots fold boxes for 20 hours in its car factory as Tesla shows Optimus Gen 3",
+   "why": "One company offers a measured factory run and the other an edited video, a useful reminder of what evidence to ask robot suppliers for.",
+   "source": "Interesting Engineering · AI Weekly · Humanoids Daily",
+   "body": [
+    "Xiaomi has released Xiaomi-Robotics-2, a general AI model for controlling robots. In a test at its electric car factory, two robots running the model folded 3,294 boxes in a 20-hour continuous run. In a wider evaluation of 48 tasks it reached a 54.2 percent success rate. Xiaomi says it needs a fifth of the fine-tuning data to match its earlier model, and plans to open-source it without giving a date.",
+    "A day later Tesla published its first official footage of Optimus Gen 3. The robots play football outdoors, carry a sofa and sort groceries. Tesla says all of it was autonomous, with no remote control. The video is edited, and Tesla does not say how many attempts each scene took. It also gives no weight, lifting capacity, battery life, price or delivery date.",
+    "Xiaomi's numbers are its own and have not been independently reproduced, but they are the kind a production engineer can use: cycle count, run time and success rate. A rate just above half on varied tasks also shows why early factory work stays narrow and repetitive."
+   ],
+   "links": [
+    {
+     "label": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
+    },
+    {
+     "label": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/xiaomi-robotics-2-folds-3294-boxes-in-20-hour-factory-run"
+    },
+    {
+     "label": "Humanoids Daily",
+     "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "1 Jan",
+   "headline": "Leapmotor passes one million cars in 2026 while Xiaomi misses its target",
+   "why": "The year-end figures show which Chinese EV makers have the scale to press on in Europe, and which are standing still.",
+   "source": "CnEVPost",
+   "body": [
+    "China's newer EV makers reported their 2026 deliveries on New Year's Day. Leapmotor, Stellantis' partner, delivered a record 118,848 cars in December and 1,003,337 for the year, up 68 percent. More than 240,000 went abroad. Its goal for 2027 is 1.4 million.",
+    "XPeng also set a monthly record, with 60,252 cars in December. Its full year came to 454,897, up about 6 percent, and overseas sales more than doubled to over 100,000. Li Auto was almost flat at 409,264 for the year, and its December deliveries fell 6 percent. Xiaomi said it delivered more than 430,000 cars, up from over 410,000 in 2025 but well short of its 550,000 target.",
+    "With the US now closed to Chinese cars by law, Europe matters even more to the companies that are growing. For European suppliers, Leapmotor is the one to watch: its volume, its ties to Stellantis and its push abroad make local sourcing and European validation work more likely. Single-brand growth stories such as Xiaomi's look less certain."
+   ],
+   "links": [
+    {
+     "label": "CnEVPost – Leapmotor",
+     "url": "https://cnevpost.com/2027/01/01/leapmotor-deliveries-dec-2026/"
+    },
+    {
+     "label": "CnEVPost – XPeng",
+     "url": "https://cnevpost.com/2027/01/01/xpeng-deliveries-dec-2026/"
+    },
+    {
+     "label": "CnEVPost – Xiaomi",
+     "url": "https://cnevpost.com/2027/01/01/xiaomi-auto-deliveries-dec-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "31 Dec",
+   "headline": "South Korea will run its own road tests before clearing Tesla's FSD on China-built cars",
+   "why": "Approval in one region does not carry over to the next, so driver assistance has to be validated market by market.",
+   "source": "Latest EV News",
+   "body": [
+    "South Korea plans to assess Tesla's FSD driver assistance against its own criteria, on closed tracks and public roads, Latest EV News reports, citing the country's transport ministry. Authorities want to see how reliably it copes with Korean traffic and whether its driver monitoring meets national rules.",
+    "Tesla applied in October for an exemption covering China-built cars, because the system does not meet all Korean safety standards in its current form. The first documents were judged insufficient, and Tesla added more on 7 December. No date has been set for tests or a decision. China-built cars made up 76.7 percent of Teslas registered in the country at the end of September. US-built cars can already use the system under a trade agreement. FSD remains a Level 2 system, so the driver stays responsible.",
+    "The case shows how the same software can be legal or not depending on where the car was built. For validation teams, it is another argument for scenario libraries that reflect local roads, and for treating driver monitoring as a main part of the approval file."
+   ],
+   "links": [
+    {
+     "label": "Latest EV News",
+     "url": "https://www.latestevnews.com/articles/tesla-fsd-south-korea-plans-its-own-safety-assessment"
+    }
+   ]
+  },
+  {
+   "cat": "auto",
+   "top": false,
+   "date": "31 Dec",
+   "headline": "Nordic EV batteries age slightly better than those in southern Europe, Aviloo finds",
+   "why": "Cold winters do not appear to wear batteries out faster, but salt and water getting past old seals may be the real Nordic risk.",
+   "source": "Allt om Elbil",
+   "body": [
+    "Electric cars in the Nordic countries have slightly healthier batteries than the same models in southern Europe, according to data from Austrian battery tester Aviloo reported by Allt om Elbil. Across 20 models, Nordic cars averaged 0.5 percentage points better battery health, and no model did worse in the north.",
+    "The gap stayed about the same at roughly 50,000, 100,000 and 150,000 kilometres. Differences between individual cars were much larger: two cars of the same model and mileage could be about 7 points apart. Aviloo's chief executive says climate explains very little. Charging habits, and how long a car stands parked nearly full or nearly empty, matter more. The article does not say how many cars were tested per model.",
+    "The engineering point is in the seals. Salt, sand and slush can wear them down over the years and let water reach the battery electronics. A Finnish dealer described a 12-year-old car whose cells were fine but whose electronics had been damaged this way. That supports longer corrosion and sealing tests, and designs where the electronics can be repaired separately from the cells."
+   ],
+   "links": [
+    {
+     "label": "Allt om Elbil (Swedish)",
+     "url": "https://alltomelbil.se/elbilar-i-norden-har-friskare-batterier-an-snittet/"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "title": "Volvo's Slovak start date",
+   "text": "Slovakia's economy ministry has pointed to April for series production. Watch for Volvo to confirm the month and officially name the first model.",
+   "link": {
+    "label": "Allt om Elbil",
+    "url": "https://alltomelbil.se/volvo-bygger-ny-elbil-i-ny-fabrik-kan-vara-ex50/"
+   }
+  },
+  {
+   "title": "AI accord, 31 January",
+   "text": "Minimum internal standards and a first board review are due next. Whether any lab names its auditor will show how open the process is.",
+   "link": {
+    "label": "Mac to Reality",
+    "url": "https://mactoreality.com/ai-firms-white-house-accord-auditor-deadline"
+   }
+  },
+  {
+   "title": "Nvidia and Samsung Electro-Mechanics",
+   "text": "A substrate deal could be signed in January. The structure, equity or prepayment, is still unknown.",
+   "link": {
+    "label": "PrimeXBT",
+    "url": "https://primexbt.com/news/nvidia-plans-roughly-6-75-billion-investment-in-samsung-electro-mechanics-substrate-capacity-reports-say"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "label": "SpaceXSI – Grok 5 (31 Dec)",
+   "url": "https://spacexsi.com/news/grok-5"
+  },
+  {
+   "label": "Simon Willison – Grok 5 and River-1-Base (31 Dec)",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  },
+  {
+   "label": "Allt om Elbil – Volvo bygger ny elbil i ny fabrik (31 Dec)",
+   "url": "https://alltomelbil.se/volvo-bygger-ny-elbil-i-ny-fabrik-kan-vara-ex50/"
+  },
+  {
+   "label": "Let's Data Science – AI labs hire outside safety auditors, citing Semafor (1 Jan)",
+   "url": "https://letsdatascience.com/news/semafor-ai-labs-hire-outside-safety-auditors-under-white-hou-820c52fc"
+  },
+  {
+   "label": "Mac to Reality – AI firms reach first White House safety deadline (Dec)",
+   "url": "https://mactoreality.com/ai-firms-white-house-accord-auditor-deadline"
+  },
+  {
+   "label": "Google – Gemini API pricing (checked 1 Jan)",
+   "url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "label": "AI Weekly – Google doubles Gemini Flash API prices (31 Dec)",
+   "url": "https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027"
+  },
+  {
+   "label": "The Next Web – California makes browsers offer a 'do not sell' switch (31 Dec)",
+   "url": "https://thenextweb.com/news/california-browser-law-do-not-sell-switch-chrome-safari"
+  },
+  {
+   "label": "Mooth – ChatGPT Desktop privacy switch bypass (31 Dec)",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  },
+  {
+   "label": "The Next Web – AI agents find a 26-year-old Linux flaw (31 Dec)",
+   "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield"
+  },
+  {
+   "label": "Ubuntu – CVE-2026-136270 (updated 16 Dec)",
+   "url": "https://ubuntu.com/security/CVE-2026-136270"
+  },
+  {
+   "label": "River – River-1-Base (31 Dec)",
+   "url": "https://river.ai/river-1-base"
+  },
+  {
+   "label": "PrimeXBT – Nvidia plans investment in Samsung Electro-Mechanics, citing Korea Economic Daily (31 Dec)",
+   "url": "https://primexbt.com/news/nvidia-plans-roughly-6-75-billion-investment-in-samsung-electro-mechanics-substrate-capacity-reports-say"
+  },
+  {
+   "label": "Interesting Engineering – Xiaomi-Robotics-2 (30 Dec)",
+   "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
+  },
+  {
+   "label": "AI Weekly – Xiaomi-Robotics-2 folds 3,294 boxes (31 Dec)",
+   "url": "https://aiweekly.co/alerts/xiaomi-robotics-2-folds-3294-boxes-in-20-hour-factory-run"
+  },
+  {
+   "label": "Humanoids Daily – Tesla reveals Optimus Gen 3 (31 Dec)",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer"
+  },
+  {
+   "label": "CnEVPost – Leapmotor December deliveries (1 Jan)",
+   "url": "https://cnevpost.com/2027/01/01/leapmotor-deliveries-dec-2026/"
+  },
+  {
+   "label": "CnEVPost – XPeng December deliveries (1 Jan)",
+   "url": "https://cnevpost.com/2027/01/01/xpeng-deliveries-dec-2026/"
+  },
+  {
+   "label": "CnEVPost – Li Auto December deliveries (1 Jan)",
+   "url": "https://cnevpost.com/2027/01/01/li-auto-deliveries-dec-2026/"
+  },
+  {
+   "label": "CnEVPost – Xiaomi Auto 2026 deliveries (1 Jan)",
+   "url": "https://cnevpost.com/2027/01/01/xiaomi-auto-deliveries-dec-2026/"
+  },
+  {
+   "label": "Latest EV News – South Korea plans its own FSD assessment (31 Dec)",
+   "url": "https://www.latestevnews.com/articles/tesla-fsd-south-korea-plans-its-own-safety-assessment"
+  },
+  {
+   "label": "Allt om Elbil – Elbilar i Norden har friskare batterier (31 Dec)",
+   "url": "https://alltomelbil.se/elbilar-i-norden-har-friskare-batterier-an-snittet/"
+  }
+ ],
+ "note": "All summaries are paraphrased. Benchmark figures are vendor-reported. Reports not confirmed by the companies involved are labelled as such."
+}
