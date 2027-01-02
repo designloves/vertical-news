@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenAI confirms its desktop app uploaded local code changes even with analytics turned off · Vertical News</title>
+<meta name="description" content="Teams that used the app on proprietary code should check which repositories and secrets may have been exposed.">
+<link rel="canonical" href="https://designloves.github.io/vertical-news/s/2027-01-02/openai-confirms-its-desktop-app-uploaded-local-code-changes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vertical News">
+<meta property="og:title" content="OpenAI confirms its desktop app uploaded local code changes even with analytics turned off">
+<meta property="og:description" content="Teams that used the app on proprietary code should check which repositories and secrets may have been exposed.">
+<meta property="og:url" content="https://designloves.github.io/vertical-news/s/2027-01-02/openai-confirms-its-desktop-app-uploaded-local-code-changes/">
+<meta property="og:image" content="https://designloves.github.io/vertical-news/og/2027-01-02/openai-confirms-its-desktop-app-uploaded-local-code-changes.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OpenAI confirms its desktop app uploaded local code changes even with analytics turned off">
+<meta property="article:published_time" content="2027-01-02">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenAI confirms its desktop app uploaded local code changes even with analytics turned off">
+<meta name="twitter:description" content="Teams that used the app on proprietary code should check which repositories and secrets may have been exposed.">
+<meta name="twitter:image" content="https://designloves.github.io/vertical-news/og/2027-01-02/openai-confirms-its-desktop-app-uploaded-local-code-changes.png">
+<link rel="icon" href="https://designloves.github.io/vertical-news/icons/favicon-32.png?v=3" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="https://designloves.github.io/vertical-news/apple-touch-icon.png?v=3">
+<style>
+:root{color-scheme:light}
+body{margin:0;padding:24px 16px 48px;background:#f7f5ef;color:#2f2d28;font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:640px;margin:0 auto}
+.np{font:400 34px/1 "UnifrakturMaguntia","Old English Text MT",serif;text-decoration:none;color:inherit}
+.k{margin:28px 0 6px;font:600 13px/1.3 "Arial Narrow",Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#625e55}
+h1{margin:0 0 10px;font-size:30px;line-height:1.2}
+.why{font-style:italic}
+a{color:#3f5a70}
+</style>
+<script>location.replace("https://designloves.github.io/vertical-news/#2027-01-02/openai-confirms-its-desktop-app-uploaded-local-code-changes");</script>
+</head>
+<body>
+<main>
+<a class="np" href="https://designloves.github.io/vertical-news/">vertical news</a>
+<p class="k">AI · Saturday 2 January 2027</p>
+<h1>OpenAI confirms its desktop app uploaded local code changes even with analytics turned off</h1>
+<p class="why">Teams that used the app on proprietary code should check which repositories and secrets may have been exposed.</p>
+<p>OpenAI has confirmed a bug that made its ChatGPT desktop app send local code changes to its servers after each turn in a Git repository, even when users had switched analytics off. Security start-up Mooth published an analysis on 31 December, and Codex lead Tibo Sottiaux acknowledged the problem the same day. The bug had been live since June.</p>
+<p>Mooth found that up to 1 MiB of plain-text changes could be sent per turn, including uncommitted work and untracked files not covered by .gitignore, with no filtering of secrets. Free, Plus, Pro and Team accounts without zero data retention were affected. Enterprise accounts with zero data retention and the separate Codex command-line tool were not. Mooth tested one macOS build.</p>
+<p>OpenAI says it has disabled the feature, is deleting the data and did not use it. It also says it cannot tell users which files were sent. A sensible response is to rotate any credentials that sat in affected project folders, and to verify the network traffic of AI coding tools instead of relying on a settings switch.</p>
+<p><a href="https://designloves.github.io/vertical-news/#2027-01-02/openai-confirms-its-desktop-app-uploaded-local-code-changes">Read it in Vertical News, Saturday 2 January 2027</a></p>
+</main>
+</body>
+</html>
