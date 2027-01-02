@@ -1,425 +1,347 @@
 {
- "date": "2027-01-02",
- "weekday": "Saturday",
- "covers": "Thu 31 Dec – Fri 1 Jan",
- "glance": "China's largest carmakers closed 2026 with falling sales at home and record exports, while Norway set a new car record with 98.2 percent electric. New rules took effect on 1 January for EV chargers in the EU, frontier AI in New York and image labels in California. OpenAI and Anthropic both admitted privacy failures in their AI apps, and at least 18 European banks have limited online services after a wave of cyber incidents.",
- "brief": "Here is your Vertical News brief for Saturday, the second of January. China's biggest carmakers ended 2026 selling less at home and much more abroad. BYD was flat at four point six million vehicles, but its overseas sales rose by three quarters. Geely passed one million exports, and Chery passed two million. In Europe, at least eighteen banks have restricted online services in the past two weeks. Some were breached and others acted as a precaution. One attack in Italy cut off about five million customers. A new European Union rule now requires new and renovated car chargers, including private wallboxes, to support the standard behind vehicle-to-grid charging. New York's frontier AI law is in force, with seventy-two hours to report serious incidents. In California, large platforms must show whether an image came from a camera or from AI, when the file carries that data. OpenAI confirmed that its desktop app uploaded local code changes even with analytics switched off. Anthropic apologised for sharing chat titles with a fraud-prevention vendor, and it faces a proposed class action over a hidden device check. Grok 5 opened in a limited beta with low prices. The German cloud company IONOS stayed out of the European tender for AI gigafactories, calling the terms too risky. Norway had its best car year ever, with ninety-eight percent of new cars electric. LG will show a new platform for AI-defined vehicles at CES next week. Tesla now has more than three thousand robotaxis registered in Texas. And robot makers are returning to stock market listings through shell company mergers.",
- "stories": [
-  {
-   "cat": "auto",
-   "top": true,
-   "date": "1 Jan",
-   "headline": "China's big carmakers end 2026 selling far less at home and far more abroad",
-   "why": "European OEMs and suppliers will meet this volume in their own markets, and it also shows where component demand is moving.",
-   "source": "CnEVPost · CnEVPost – Geely · CnEVPost – Chery",
-   "body": [
-    "Year-end figures published on 1 January show the same pattern at three of China's largest carmakers. BYD sold 4.61 million vehicles in 2026, almost exactly the same as in 2025, but overseas sales rose 76.5 percent to 1.85 million. Geely Auto reached a record 3.12 million, with exports up 157 percent to 1.08 million and domestic sales down almost 22 percent. Chery passed 3 million for the first time and exported 2.11 million, while its sales in China fell about 38 percent.",
-    "Newer brands diverged. Leapmotor nearly doubled its December volume to 118,848 and ended the year just above one million cars, with a 2027 goal of 1.4 million. Xpeng had a strong December, up 61 percent. Nio grew 24 percent over the year but fell 26 percent in December, and Huawei's HIMA alliance dropped 57 percent that month.",
-    "Geely is aiming for 3.5 million cars in 2027, about 12 percent more than it sold in 2026. For European suppliers, the numbers suggest that Chinese OEM programmes increasingly have to be engineered for export markets. BYD's figures come before its formal stock exchange filing."
-   ],
-   "links": [
+  "date": "2027-01-02",
+  "weekday": "Saturday",
+  "covers": "Thu 31 Dec – Fri 1 Jan",
+  "glance": "China's EV makers closed 2026 with BYD flat at 4.6 million cars while exports and rivals such as Leapmotor surged. SpaceX's AI unit opened a Grok 5 beta pitched at engineering work, and a new EU rule makes card payment mandatory at older fast chargers. Europe's AI gigafactory plan lost a German bidder as US power and space projects for AI grew ever larger.",
+  "brief": "Here is your Vertical News brief for Saturday, the second of January. BYD sold about 4.6 million vehicles in 2026, almost exactly the same as the year before, its weakest growth in six years. Exports jumped seventy-six percent to about 1.85 million, so sales in China fell, and BYD's growth is now aimed at Europe and other export markets. SpaceX's AI unit, the former xAI, opened a beta of Grok 5, which it says was tuned on engineering tasks. On its own figures it trails Claude Opus 5.6 overall but leads some coding tests at a much lower cost per task. And from the first of January, older fast chargers of fifty kilowatts or more on main EU roads must accept bank cards, so drivers no longer need an app. In other news, Leapmotor passed one million deliveries in 2026, while Xiaomi and Geely missed their targets. German cloud firm IONOS will not bid for the EU's AI gigafactories, saying the fixed-price terms carry too much risk. US regulators cleared Starcloud to launch up to 88,000 data-centre satellites. Xcel Energy will build 4.4 gigawatts of new power for one unnamed AI data centre, for about eight billion dollars. AI screening flagged hundreds of papers for suspected made-up data, and the NIH says it will try to recover grants where fraud is proven. Beijing world-model start-up Manifold AI is now valued above one billion dollars. Two Claude users filed a class action over Anthropic's hidden device checks. And in Sweden, large garages now need charge points, and fuel taxes went up.",
+  "stories": [
     {
-     "label": "CnEVPost",
-     "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
+      "cat": "auto",
+      "top": true,
+      "date": "1 Jan",
+      "headline": "BYD's 2026 sales stall at 4.6 million as exports jump 76 percent",
+      "why": "The world's largest EV maker has hit a ceiling at home, so its growth, and its price pressure, is now pointed at Europe and other export markets.",
+      "source": "EVXL · CnEVPost",
+      "body": [
+        "BYD sold 4,605,774 vehicles in 2026, only about 3,300 more than in 2025, a rise of less than a tenth of a percent. Reuters called it the company's weakest growth in six years. December sales were 483,860, up 15 percent on a year earlier but below November's 500,170.",
+        "The story is in the split. Overseas sales of passenger cars and pickups rose 76.5 percent to about 1.85 million, far above the 1.3 million export goal BYD set at the start of the year. By EVXL's arithmetic, that means sales in China and other non-export channels fell by roughly 800,000 units, or about 22 percent, as price wars and strong rivals such as Leapmotor and Geely took share. BYD did not publish a battery-electric versus plug-in hybrid split.",
+        "For European OEMs and suppliers, the numbers confirm that BYD's growth engine is now outside China. That brings more Chinese-made EVs into Europe, the planned ramp of its Hungarian plant, and more pressure on prices and component costs across the segment."
+      ],
+      "links": [
+        {
+          "label": "EVXL",
+          "url": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
+        },
+        {
+          "label": "CnEVPost",
+          "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
+        }
+      ]
     },
     {
-     "label": "CnEVPost – Geely",
-     "url": "https://cnevpost.com/2027/01/01/geely-sales-dec-2026-sets-2027-sales-target/"
+      "cat": "gen",
+      "top": true,
+      "date": "31 Dec",
+      "headline": "SpaceX's AI unit opens a Grok 5 beta with strong engineering scores and half-price API",
+      "why": "A third frontier lab now claims to match Anthropic, OpenAI and Google on coding and engineering tasks, at a lower price per task.",
+      "source": "TestingCatalog · 9to5Mac · MLQ.ai",
+      "body": [
+        "SpaceX Super Intelligence, the former xAI that became part of SpaceX in 2026, released Grok 5 as a beta on 31 December. Ultra subscribers and invited testers get access in the Grok apps, others can apply, and API access is limited to selected enterprise teams. The API lists at 2 dollars per million input tokens and 6 dollars per million output tokens, with a 50 percent discount during the beta and a 576,000-token context window.",
+        "The company says Grok 5 is a 1.8-trillion-parameter model trained in 11 days on 220,000 Nvidia GPUs, using reinforcement learning on SpaceX and Tesla engineering tasks such as flight software and chip design. On its own chart it scores 60 on the Artificial Analysis index, behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61. It claims leads on several agent and coding tests and about a quarter of Claude's cost per task on one coding benchmark, but it trails on Terminal-Bench and harder reasoning tests. All figures are vendor-reported and no model card is out yet.",
+        "For engineering teams, the notable part is the focus on physical-engineering work and cost per task rather than chat quality. Independent evaluations should follow within weeks."
+      ],
+      "links": [
+        {
+          "label": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/"
+        },
+        {
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        },
+        {
+          "label": "MLQ.ai",
+          "url": "https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/"
+        }
+      ]
     },
     {
-     "label": "CnEVPost – Chery",
-     "url": "https://cnevpost.com/2027/01/01/chery-sales-dec-2026/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": true,
-   "date": "31 Dec",
-   "headline": "At least 18 European banks have restricted online services as cyber incidents climb",
-   "why": "Payment and login outages at banks and their software suppliers hit every digital product that depends on them.",
-   "source": "The Record",
-   "body": [
-    "The Record counts at least 18 banks in six European countries that limited online services over the past two weeks. Some acted after confirmed breaches and others as a precaution, and no authority has linked the cases. In Italy, an attack on CSE, which runs IT for 223 banks, cut about five million customers off from online banking. Its chief executive says the attack was driven by AI and that no money or customer data was taken. Online services there are reportedly suspended until 4 January.",
-    "In the Netherlands, BNG Bank is investigating a security incident that delayed some municipal allowance payments. In France, an attack on software firm Cegid led the business bank Qonto to cut connections for about 22,000 customers. Italy logged 1,422 cyber incidents between 1 October and 28 December, against 137 a year earlier.",
-    "An ECB official has said about 40 percent of major incidents at significant banks started with third-party providers. Product teams should check what happens in their own service when a bank, payment or payroll integration goes dark for days, and have a clear message ready for users."
-   ],
-   "links": [
-    {
-     "label": "The Record",
-     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": true,
-   "date": "1 Jan",
-   "headline": "New EU charging rule makes ISO 15118-20 mandatory for new chargers, including private wallboxes",
-   "why": "Charger makers, OEM charging teams and test labs now have a legal baseline for the protocol behind vehicle-to-grid charging.",
-   "source": "Elsäkerhetsverket · comemso · Daze",
-   "body": [
-    "From 1 January 2027, charging points that are newly installed or renovated in the EU must support EN ISO 15118-20, the standard for how a car and a charger exchange information. The rule comes from the EU's alternative fuels infrastructure regulation, as supplemented by Regulation 2025/656. Sweden's electrical safety authority points out that it covers private charging boxes as well as public ones.",
-    "Industry guides say private Mode 3 and Mode 4 points are included, while chargers already in use can stay as they are. Public points that offer automatic authentication, such as Plug and Charge, must support both the older ISO 15118-2 and the new version. The standard also covers two-way power transfer, so a car can supply a home or the grid if both sides support it.",
-    "The industry group CharIN had recommended a later mandatory date. Engineering teams should expect more interoperability testing between old cars, new cars and dual-protocol chargers. For app and product teams, Plug and Charge and home energy features become easier to design on a common base."
-   ],
-   "links": [
-    {
-     "label": "Elsäkerhetsverket",
-     "url": "https://elsakerhetsverket.se/om-oss/nyheter-och-press/nyheter/2026/2026-12-28-nya-eu-regler-for-kommunikation-mellan-elbil-och-laddbox"
+      "cat": "auto",
+      "top": true,
+      "date": "1 Jan",
+      "headline": "Older EU fast chargers must now take bank cards",
+      "why": "From 1 January, drivers in Sweden and across the EU should be able to pay at older fast chargers on main roads with a card, with no app needed.",
+      "source": "InsideEVs · Nationale Leitstelle · Börskollen",
+      "body": [
+        "A deadline in the EU's Alternative Fuels Infrastructure Regulation (AFIR) took effect on 1 January 2027. Public charge points of 50 kW or more that were installed before 13 April 2024 must now accept payment cards, either through a card reader or a contactless terminal. New fast chargers have had this duty since April 2024. InsideEVs and Sweden's Börskollen describe the rule as covering paid chargers on the TEN-T road network, which in Sweden includes parts of the E4, E6, E18 and E20, and in designated safe truck parking.",
+        "A QR code that opens a payment website is no longer enough for these chargers, but a PIN pad is not required, and one shared terminal can serve several charge points. Ionity said in October it was retrofitting 464 sites in 22 countries with such terminals.",
+        "For OEM and software teams, this reduces the need to steer drivers to charging apps and makes ad hoc charging more predictable across borders. The next AFIR steps are about data formats and charging power along main corridors by the end of 2027."
+      ],
+      "links": [
+        {
+          "label": "InsideEVs",
+          "url": "https://insideevs.com/news/820431/eu-mandatory-fast-charger-card/"
+        },
+        {
+          "label": "Nationale Leitstelle",
+          "url": "https://nationale-leitstelle.de/en/bestand-ausbau/afir/"
+        },
+        {
+          "label": "Börskollen",
+          "url": "https://www.borskollen.se/nyheter/27/snart-slipper-du-appen-vid-snabbladdaren-och-fem-till-nyheter-for-bilister"
+        }
+      ]
     },
     {
-     "label": "comemso",
-     "url": "https://comemso.com/knowledge/iso-15118/"
+      "cat": "auto",
+      "top": false,
+      "date": "1 Jan",
+      "headline": "Leapmotor passes a million cars in 2026 while Xiaomi misses its target",
+      "why": "China's EV start-ups had a record year, and several of them, including Leapmotor with its Stellantis tie-up, are pushing into Europe.",
+      "source": "CnEVPost · EVXL",
+      "body": [
+        "Leapmotor delivered 1,003,337 vehicles in 2026, up 68 percent and just above its one-million goal. December alone brought 118,848 cars, its ninth monthly record in a row, and exports passed 240,000. Its 2027 target is 1.4 million. Xpeng set a December record of 60,252 and finished the year at 454,897, with overseas sales more than doubling to over 100,000. Nio reached a record 404,451 for the year and beat its fourth-quarter guidance.",
+        "Not everyone hit their goals. Xiaomi sold more than 430,000 cars, well short of its 550,000 target, and Li Auto was flat at 409,264. Geely-owned Zeekr grew 70 percent to 381,927, though its December sales fell year on year. EVXL, citing Reuters, reports that Geely Auto, the sister company of Volvo Cars, sold more than 3.1 million vehicles, below its 3.45 million target, and aims for 3.5 million in 2027.",
+        "Fast-growing exporters such as Leapmotor, Xpeng and Zeekr are the Chinese brands most likely to add volume in Europe this year."
+      ],
+      "links": [
+        {
+          "label": "CnEVPost",
+          "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
+        },
+        {
+          "label": "EVXL",
+          "url": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
+        }
+      ]
     },
     {
-     "label": "Daze",
-     "url": "https://www.daze.eu/en/blog/iso-15118-20-ev-charging-europe-2027"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "1 Jan",
-   "headline": "New York's frontier AI law takes effect with a 72-hour deadline for reporting serious incidents",
-   "why": "Companies that build on large models should get more public safety documentation from their vendors.",
-   "source": "New York DFS · Legal Desire",
-   "body": [
-    "New York's RAISE Act came into force on 1 January. Developers of frontier models must report critical safety incidents to a new state office called DIGIT within 72 hours. If there is an imminent risk of death or serious injury, they must alert the appropriate authorities within 24 hours. They must also publish transparency reports when they release new or substantially changed frontier models.",
-    "Large developers have extra duties: a published safety framework, quarterly assessments of catastrophic risk and registration with the state. Six companies are registered so far: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence. According to a legal summary, the large-developer rules apply above 500 million dollars in annual revenue, and fines can reach 1 million dollars for a first violation and 3 million for later ones.",
-    "The law targets model makers, not the companies that use their models. Still, product and engineering teams can use the published reports in vendor reviews, alongside the documentation required under the EU AI Act."
-   ],
-   "links": [
-    {
-     "label": "New York DFS",
-     "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101"
+      "cat": "gen",
+      "top": false,
+      "date": "31 Dec",
+      "headline": "German cloud firm IONOS will not bid for the EU's AI gigafactories",
+      "why": "One of Europe's few large home-grown cloud providers says the EU's flagship AI compute tender does not make business sense.",
+      "source": "IONOS (EQS)",
+      "body": [
+        "IONOS, based in Karlsruhe and Berlin, said on 31 December that it did not take part in the EU procurement for AI gigafactories, the large public-private compute centres the EU wants to build for European AI training. It blamed the tender's economic terms: bidders must keep substantial capacity available for the public sector for several years at fixed prices, while real usage cannot be reliably predicted, leaving most of the risk with the operator.",
+        "Chief executive Achim Weiß said the obligations would have been out of proportion to the expected benefit. IONOS will instead expand its own AI capacity step by step in Germany and Europe based on actual demand, though it gave no figures for compute or investment. The company had submitted an expression of interest in 2025.",
+        "For European product teams counting on sovereign AI infrastructure, this is a sign that the gigafactory programme may attract fewer bidders than Brussels hoped. It is also a reminder that fixed-price, long-term capacity is hard to offer when GPU demand and prices change quickly."
+      ],
+      "links": [
+        {
+          "label": "IONOS via EQS",
+          "url": "https://www.tradingview.com/news/eqs:290e5d9c1094b:0-ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories/"
+        }
+      ]
     },
     {
-     "label": "Legal Desire",
-     "url": "https://legaldesire.com/new-york-raise-act-1-january-2027-frontier-ai-developers/"
-    }
-   ]
-  },
-  {
-   "cat": "ux",
-   "top": false,
-   "date": "1 Jan",
-   "headline": "Large platforms must now show Californian users whether an image came from a camera or AI",
-   "why": "Content labels become a required interface pattern, and upload pipelines that strip metadata become a legal risk.",
-   "source": "Fstoppers",
-   "body": [
-    "The second phase of California's AI Transparency Act started on 1 January. Social networks, file-sharing services, mass messaging services and search engines with more than two million monthly users must check content for provenance data. If that data reliably shows a camera captured the file, or that generative AI made or substantially changed it, the interface has to say so.",
-    "Users must also be able to inspect the data, either on the platform, through a linked viewer or as a download. Where technically feasible, platforms may not knowingly remove provenance data or digital signatures when files are uploaded or served. Services that host AI models may not knowingly offer systems that lack the required disclosures. Penalties are 5,000 dollars per violation, and each day counts separately. Camera and phone makers follow in 2028.",
-    "Design teams need to decide how to show three states clearly: camera, AI, and no data available. The last one matters most, since a missing label does not prove that an image is real."
-   ],
-   "links": [
-    {
-     "label": "Fstoppers",
-     "url": "https://fstoppers.com/legal/california-law-makes-big-platforms-show-if-photos-metadata-says-camera-or-ai-906345"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "31 Dec",
-   "headline": "OpenAI confirms its desktop app uploaded local code changes even with analytics turned off",
-   "why": "Teams that used the app on proprietary code should check which repositories and secrets may have been exposed.",
-   "source": "Mooth · OfficeChai",
-   "body": [
-    "OpenAI has confirmed a bug that made its ChatGPT desktop app send local code changes to its servers after each turn in a Git repository, even when users had switched analytics off. Security start-up Mooth published an analysis on 31 December, and Codex lead Tibo Sottiaux acknowledged the problem the same day. The bug had been live since June.",
-    "Mooth found that up to 1 MiB of plain-text changes could be sent per turn, including uncommitted work and untracked files not covered by .gitignore, with no filtering of secrets. Free, Plus, Pro and Team accounts without zero data retention were affected. Enterprise accounts with zero data retention and the separate Codex command-line tool were not. Mooth tested one macOS build.",
-    "OpenAI says it has disabled the feature, is deleting the data and did not use it. It also says it cannot tell users which files were sent. A sensible response is to rotate any credentials that sat in affected project folders, and to verify the network traffic of AI coding tools instead of relying on a settings switch."
-   ],
-   "links": [
-    {
-     "label": "Mooth",
-     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      "cat": "gen",
+      "top": false,
+      "date": "31 Dec",
+      "headline": "US regulator clears Starcloud to launch 88,000 data-centre satellites",
+      "why": "A second orbital data-centre network has US approval, showing how far the search for AI power and cooling now reaches.",
+      "source": "SiliconANGLE",
+      "body": [
+        "The US Federal Communications Commission approved Nvidia-backed Starcloud's plan for up to 88,000 satellites in low Earth orbit that would run AI workloads in space. Under the licence, Starcloud must start deploying by 30 December 2033 and have the full constellation in orbit by 30 December 2040. The FCC rejected petitions that asked for extra environmental conditions, and astronomers have criticised the plan's likely effect on the night sky.",
+        "The approval follows the FCC's clearance in November of SpaceX's proposal for up to a million data-centre satellites. Starcloud flew one Nvidia H100 GPU on its first satellite in 2025. Its second satellite, with ten times the compute, is due to launch on a Falcon 9 later in January, and a larger third generation is planned for Starship in 2028. The company has raised 450 million dollars.",
+        "Orbital data centres remain unproven at scale, but the approvals show that space-based compute is moving from pitch decks into licensing. It is one more way AI companies are trying to escape power and grid limits on the ground."
+      ],
+      "links": [
+        {
+          "label": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/"
+        }
+      ]
     },
     {
-     "label": "OfficeChai",
-     "url": "https://officechai.com/ai/openai-admits-chatgpt-desktop-sent-users-code-changes-to-its-servers-even-with-analytics-turned-off/"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "30 Dec – 1 Jan",
-   "headline": "Anthropic apologises for two Claude privacy failures and faces a proposed class action",
-   "why": "Vendor data sharing and hidden checks are now a live procurement question for AI tools at work.",
-   "source": "Unite.AI · Hall Attorneys",
-   "body": [
-    "Anthropic's technology chief Rahul Patil has apologised for two privacy incidents. One is the hidden device check in Claude Desktop that we covered on 30 December. The other is new: Anthropic unintentionally shared the titles of chats, projects and artifacts with Sift, a fraud-prevention vendor, from June 2024 to December 2026. Mobile location data was also shared in limited cases, but not full conversations.",
-    "The company promises to publish privacy principles, audit its vendors and its own data collection, and stop collecting data it does not need. Separately, users filed a proposed class action in a federal court in California on 30 December over the device check. Anthropic says the test reached fewer than 10 percent of eligible accounts and did not read chats. The claims are unproven and no class has been certified.",
-    "Titles can reveal project names, clients or unreleased products. Organisations that use AI assistants may want to ask each vendor which third parties receive metadata, and not only message content."
-   ],
-   "links": [
-    {
-     "label": "Unite.AI",
-     "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
+      "cat": "pm",
+      "top": false,
+      "date": "31 Dec",
+      "headline": "Xcel will build 4.4 gigawatts of new power for one unnamed AI data centre",
+      "why": "A single hyperscaler contract now equals several large power plants, a scale that shapes where AI capacity and its costs end up.",
+      "source": "Xcel Energy (SEC filing)",
+      "body": [
+        "US utility Xcel Energy said in a filing on 31 December that it has signed a 20-year electric service agreement with an unnamed hyperscaler for a data centre. Serving it needs about 4,400 megawatts of new generation: 3,000 megawatts owned by Xcel and 1,400 megawatts bought through power purchase agreements. Xcel expects to invest about 8 billion dollars in extra capital.",
+        "The customer will bear the incremental cost of serving its new load for the life of the contract, with credit protections, which is meant to keep the cost away from other ratepayers. The location and customer were not disclosed, and Xcel will file for regulatory approval in 2027.",
+        "For product strategists, this is a reminder that AI pricing rests on very long, very large infrastructure bets. Multi-gigawatt, 20-year commitments from single customers suggest the big cloud providers expect heavy inference demand well into the 2040s, and that energy costs will stay a central part of AI unit economics."
+      ],
+      "links": [
+        {
+          "label": "Xcel Energy 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm"
+        }
+      ]
     },
     {
-     "label": "Hall Attorneys",
-     "url": "https://www.hallattorneys.com/news/anthropic-class-action"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "31 Dec",
-   "headline": "Grok 5 opens in limited beta with low prices and mixed benchmark results",
-   "why": "The price could make it a serious option for long coding and engineering agent runs, once independent tests arrive.",
-   "source": "SpaceXSI",
-   "body": [
-    "SpaceX's AI unit has opened Grok 5 in beta, with access by application. The company describes it as a 1.8-trillion-parameter model trained on 220,000 NVIDIA GPUs, aimed at coding, engineering and knowledge work.",
-    "By the company's own figures, Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61. It is almost level with GPT-6.3 Astra on CodeBench, at 67.5 against 67.7 percent, but clearly behind Opus 5.6 on the Terminal-Bench and HLE-Diamond tests. Price is the main argument: 2 dollars per million input tokens and 6 dollars for output, with half off during the beta. Using the one-million-token context will cost three times as much afterwards.",
-    "The company also claims the best results among public models on internal SpaceX and Tesla engineering tasks, which outsiders cannot check. Engineering teams that are interested should test it on their own work before reading much into that."
-   ],
-   "links": [
-    {
-     "label": "SpaceXSI",
-     "url": "https://spacexsi.com/news/grok-5"
-    }
-   ]
-  },
-  {
-   "cat": "gen",
-   "top": false,
-   "date": "30–31 Dec",
-   "headline": "IONOS skips the EU's AI gigafactory tender as bidding for the largest sites closes",
-   "why": "Europe's plan for its own AI computing capacity depends on private bidders, and some are finding the terms too risky.",
-   "source": "IONOS · CASRAI · EuroHPC JU",
-   "body": [
-    "German cloud provider IONOS said on 31 December that it did not bid in the EU's tender for AI gigafactories. It objects to having to reserve large amounts of capacity for the public sector for several years at prices fixed in advance, when actual use is hard to predict. IONOS had expressed interest together with Hochtief in 2025. It will keep expanding its own AI capacity in Germany and Europe in step with demand.",
-    "Bidding for the large sites closed on 30 December. According to CASRAI, citing Italian and Spanish media, a consortium around TIM and Poste Italiane also stayed out, while Spain submitted a bid for a site in Tarragona. Large sites must start with computing power equal to at least 40,000 NVIDIA H100 chips. Bids are due to be opened on 7 January, and the tender for medium-sized sites is open until 4 February.",
-    "For European engineering companies that want to run simulation or train models on sovereign infrastructure, the gigafactories remain a longer-term prospect. Winning sites have 18 months from signing to be ready."
-   ],
-   "links": [
-    {
-     "label": "IONOS",
-     "url": "https://www.eqs-news.com/news/corporate/ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories/8cb74b81-b06b-4d4d-ba8a-52982801fc78_en"
+      "cat": "gen",
+      "top": false,
+      "date": "29–31 Dec",
+      "headline": "AI screening flags hundreds of papers for suspected made-up data, and NIH vows to recover grants",
+      "why": "Automated checks of published data are becoming a real enforcement tool, which matters for anyone who publishes or relies on research results.",
+      "source": "R&D World",
+      "body": [
+        "The nonprofit Metascience Observatory scanned nearly 9.5 million papers and found 1,803 whose numbers matched the output of random-number generators. An AI model then checked whether the authors had disclosed using generated data, and flagged 606 papers for possible undisclosed use. As of 31 December, human reviewers had confirmed disclosure problems in 48 of them, and 91 percent were still awaiting review. The group says its AI screening is over 97 percent accurate at spotting disclosure issues.",
+        "US National Institutes of Health director Jay Bhattacharya said on 29 December that NIH would refer allegations to the Office of Research Integrity and pursue all legal routes to recover grant money where fraud is proven. He named no specific papers. A separate start-up, Blacklight Science, published its own list of 500 papers in December.",
+        "A statistical match is not proof of misconduct, and many flags may turn out to be honest simulations. But engineering and tribology researchers should expect automated checks of raw data to become routine for journals and funders."
+      ],
+      "links": [
+        {
+          "label": "R&D World",
+          "url": "https://www.rdworldonline.com/nih-research-fraud-ai-screening/"
+        }
+      ]
     },
     {
-     "label": "CASRAI",
-     "url": "https://casrai.org/news/eu-ai-gigafactory-large-site-bids-close-italy-absent-2026"
+      "cat": "eng",
+      "top": false,
+      "date": "31 Dec",
+      "headline": "Beijing robot 'world model' start-up Manifold AI becomes a unicorn",
+      "why": "Investors are paying up for AI that simulates the physical world before a robot acts, the same idea behind simulation-led validation.",
+      "source": "Dealroom",
+      "body": [
+        "Manifold AI, a Beijing start-up founded in 2025 by former SenseTime executive Wu Wei, closed a Series A1 round of more than 300 million yuan, about 45 million dollars, at a valuation above one billion dollars. New backers include Zhongguancun Science City Fund and Beijing's information-industry and AI funds, and earlier investors added money. The company says it has raised more than one billion yuan in total.",
+        "Manifold builds world models: AI systems that predict how a physical scene will change, so a robot can test actions in simulation before it moves. The money will go to scaling these physical-intelligence models, and the company plans two larger models in the first quarter of 2027. Dealroom notes that no paying customers or revenue have been disclosed.",
+        "World models sit close to virtual validation. If they become accurate enough, the same approach could help generate test scenarios and predict system behaviour for factory automation and vehicle development, though model credibility will be the key question."
+      ],
+      "links": [
+        {
+          "label": "Dealroom",
+          "url": "https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/"
+        }
+      ]
     },
     {
-     "label": "EuroHPC JU",
-     "url": "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "1 Jan",
-   "headline": "Norway sets a new car record in 2026, with 98.2 percent of new cars electric",
-   "why": "The Nordic region's most advanced EV market shows both how strongly tax rules steer demand and how fast brand loyalty can shift.",
-   "source": "OFV via NTB",
-   "body": [
-    "Norway registered 191,842 new passenger cars in 2026, up 6.8 percent and the highest figure ever, according to the road traffic council OFV. Electric cars made up 98.2 percent of the total, up from 95.9 percent in 2025. December alone brought 40,252 cars, a monthly record, and 99.2 percent of them were electric.",
-    "Buyers were rushing to beat a tax change. From 1 January, the price limit for VAT exemption on electric cars fell from 300,000 to 150,000 kroner, which adds up to 37,500 kroner to the price. The exemption is due to end completely in 2028. Tesla stayed the largest brand with 30,572 cars but lost share, while Toyota nearly doubled to second place. Chinese brands took 20.1 percent of the market, up from 13.8 percent. Electric vans passed half of the van market for the first time, at 57 percent.",
-    "OFV expects another rush in late 2027 and a sharp drop in 2028. Suppliers and OEMs with Nordic volumes should plan for uneven demand around each tax step."
-   ],
-   "links": [
+      "cat": "gen",
+      "top": false,
+      "date": "30–31 Dec",
+      "headline": "Claude users file a class action over Anthropic's hidden device checks",
+      "why": "The case tests how far AI desktop apps can go in checking users' machines for fraud without clear consent, a design question for every product team.",
+      "source": "IBTimes UK · Daily Caller",
+      "body": [
+        "Two Claude subscribers, from Texas and Michigan, filed a proposed class action against Anthropic in federal court in San Francisco on 30 December. The 56-page complaint brings 11 claims under California, Texas and Michigan law, including privacy violations, unauthorised computer access and fraudulent concealment. It says a component called Umber Finch was shipped in routine Claude Desktop updates without being mentioned in release notes, and that turning off training did not stop the checks.",
+        "Anthropic has said it ran a fraud-prevention test from 15 to 27 December on fewer than 10 percent of consumer desktop accounts, collecting hardware, antivirus, disk-encryption and VPN details, with device identifiers hashed on the machine. It says it did not read chats or files, has disabled the test and is deleting the data. The complaint itself notes that installation does not prove a given user's computer was inspected. No class has been certified.",
+        "For product and UX teams, the lesson is about consent design: anti-abuse telemetry that users cannot see or turn off can quickly become a legal and trust problem."
+      ],
+      "links": [
+        {
+          "label": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/anthropic-sued-claude-subscribers-computer-inspections-1842237"
+        },
+        {
+          "label": "Daily Caller",
+          "url": "https://dailycaller.com/2026/12/31/anthropic-class-action-lawsuit-desktop-privacy-claude-artificial-intelligence/"
+        }
+      ]
+    },
     {
-     "label": "OFV via NTB",
-     "url": "https://kommunikasjon.ntb.no/pressemelding/19190117/fra-brastopp-til-rekordrush-2026-ble-tidenes-bilar?lang=no"
+      "cat": "auto",
+      "top": false,
+      "date": "1 Jan",
+      "headline": "Sweden's new year rules: charge points in large garages and higher fuel tax",
+      "why": "Swedish property owners, fleets and drivers face new charging duties and costs from 1 January.",
+      "source": "Företagarna · Hurbra",
+      "body": [
+        "From 1 January 2027, existing commercial buildings in Sweden with more than 20 indoor parking spaces must have at least one charge point per ten spaces, or cabling for charging at at least half of them, even if the building is not being renovated. Outdoor-only car parks are exempt. New installations funded by the state Ladda bilen grant must also meet AFIR-based technical rules, including digital communication between car and charger.",
+        "Fuel taxes rose with the new year. Energy and carbon tax on standard petrol goes from 4.79 to 4.89 kronor a litre before VAT, and on diesel from 3.961 to 4.046 kronor. The electricity tax rises slightly to 36.2 öre per kilowatt-hour, though the government has proposed cutting it back to 36 öre from 1 February. Driving-licence and vehicle-register fees also go up.",
+        "For Swedish fleets and OEM sales teams, more workplace charging and slightly higher fuel costs both nudge the total-cost case further toward EVs."
+      ],
+      "links": [
+        {
+          "label": "Företagarna",
+          "url": "https://www.foretagarna.se/nyheter/riks/2026/december/nya-lagar-och-regler-fran-arsskiftet-20262027/"
+        },
+        {
+          "label": "Hurbra",
+          "url": "https://hurbra.se/nya-lagar-1-januari-2027/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "31 Dec",
-   "headline": "LG bundles its car technology into Onspire, a platform for AI-defined vehicles",
-   "why": "Another major supplier is offering cockpit, driver monitoring and driver assistance as one package run by an AI agent.",
-   "source": "LG Electronics",
-   "body": [
-    "LG Electronics will introduce LG Onspire at CES 2027 next week as a single identity for its vehicle hardware, software and AI. It joins five areas, namely sensing, computing, connectivity, displays, and AI and software, with a master agent that coordinates them. LG will show it only to invited automotive customers.",
-    "The package includes a driver monitoring system, a wide head-up display and a computer that combines infotainment with driver assistance. LG is working with NVIDIA on driver assistance and computing, with Qualcomm on running infotainment and driver assistance on one chip, and with Google on in-car agents that use Gemini. LG gives no production dates or customer names.",
-    "LG says the approach reduces development complexity and integration risk for carmakers. Putting infotainment and safety-related functions on one chip also raises the bar for validating that they do not interfere with each other. For interface designers, the open question is how much an in-car agent should do without asking the driver."
-   ],
-   "links": [
+  ],
+  "watch": [
     {
-     "label": "LG Electronics",
-     "url": "https://www.lg.com/global/business/insights/mobility/news/20261231-company-lg-onspire-ai-native-mobility-ces-2027/"
-    }
-   ]
-  },
-  {
-   "cat": "auto",
-   "top": false,
-   "date": "1 Jan",
-   "headline": "Tesla has more than 3,000 robotaxis registered in Texas, most of them Cybercabs",
-   "why": "The Texas register gives a rare outside view of how quickly purpose-built driverless cars are being added.",
-   "source": "Drive Tesla",
-   "body": [
-    "Tesla's registered robotaxi fleet in Texas has grown to 3,081 vehicles, after 219 Cybercabs were added on Thursday, Drive Tesla reports from state vehicle department data. Cybercabs now make up 2,347 of them, and the other 734 are Model Ys. A total of 635 Cybercabs were added in eight days.",
-    "Tesla accounts for 54.6 percent of all automated vehicles registered in the state across 17 companies. Waymo follows with 1,615, then Avride with 344 and Zoox with 173. Tesla says its robotaxis have driven more than 20 million autonomous miles. Registration does not mean that a vehicle is in active service, so the real operating fleet may be smaller.",
-    "For engineers, the interesting part is the duty cycle. Robotaxis can cover far more distance per year than private cars, which changes the durability targets for bearings, brakes, tyres and drive units, and makes condition monitoring more valuable."
-   ],
-   "links": [
+      "title": "Independent Grok 5 tests",
+      "text": "All Grok 5 benchmark and cost figures so far come from SpaceX. Independent evaluations and the promised model card will show whether the engineering claims hold.",
+      "link": {
+        "label": "TestingCatalog",
+        "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/"
+      }
+    },
     {
-     "label": "Drive Tesla",
-     "url": "https://driveteslacanada.ca/news/tesla-robotaxi-texas-3000"
-    }
-   ]
-  },
-  {
-   "cat": "eng",
-   "top": false,
-   "date": "1 Jan",
-   "headline": "Robot and autonomous vehicle makers return to SPAC mergers to raise money",
-   "why": "Industrial buyers are being asked to rely on suppliers that are listed early and, in most cases, still unprofitable.",
-   "source": "TechCrunch",
-   "body": [
-    "Six robotics-related start-ups in defence, space and transport went public in the US through mergers with listed shell companies, known as SPACs, in 2026. That is the most since 2021, when 18 did, TechCrunch reports with data from PitchBook. They include the humanoid robot maker Agility and Sweden-founded Einride, which runs autonomous and electric freight.",
-    "Agility, which listed on Nasdaq in November, raised 201 million dollars from private investors and 164 million from public ones. Its chief executive said the deal helped it finance a 300 million dollar contract, its largest so far. May Mobility, truck software firm PlusAI and robot safety company FORT Robotics have deals pending.",
-    "US rules are stricter than in the last boom: sponsors must disclose conflicts of interest, and forecasts have lost a legal protection. Listing also means published accounts. Manufacturers considering humanoid robots or driverless freight can use them to judge whether a supplier is likely to last through a multi-year programme."
-   ],
-   "links": [
+      "title": "EU AI gigafactory bidders",
+      "text": "With IONOS out over fixed-price capacity terms, watch which European consortia did bid and whether Brussels adjusts the economics.",
+      "link": {
+        "label": "IONOS via EQS",
+        "url": "https://www.tradingview.com/news/eqs:290e5d9c1094b:0-ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories/"
+      }
+    },
     {
-     "label": "TechCrunch",
-     "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+      "title": "CES 2027 next week",
+      "text": "CES opens in Las Vegas on 5 January, with suppliers such as LG showing AI-defined vehicle systems; expect a wave of in-car AI and software-defined vehicle announcements.",
+      "link": {
+        "label": "LG Vehicle Solutions",
+        "url": "https://www.lg.com/global/business/mobility/event-and-campaign/ces2027/"
+      }
     }
-   ]
-  }
- ],
- "watch": [
-  {
-   "title": "Tesla's fourth-quarter deliveries",
-   "text": "Tesla is expected to publish its figures today. Analysts expect about 479,600 cars, and 483,900 would match its record year of 2023.",
-   "link": {
-    "label": "Electrek",
-    "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
-   }
-  },
-  {
-   "title": "CES 2027, 6–9 January",
-   "text": "Suppliers are set to push the move from software-defined to AI-defined vehicles. Italdesign and UST will show a joint approach to developing and validating vehicle software.",
-   "link": {
-    "label": "PR Newswire",
-    "url": "https://www.prnewswire.com/news-releases/italdesign-and-ust-to-showcase-an-integrated-approach-to-software-defined-vehicles-at-ces-2027-302970951.html"
-   }
-  },
-  {
-   "title": "Schaeffler's price increase",
-   "text": "List prices for FAG, INA and Ewellix products rise by an average of 6 percent, phased in from early January, according to the distributor PTI.",
-   "link": {
-    "label": "PTI",
-    "url": "https://pti.eu/2026/schaeffler-price-increase-january-2027/"
-   }
-  }
- ],
- "sources": [
-  {
-   "label": "CnEVPost – China EV deliveries roundup, December 2026 (1 Jan 2027)",
-   "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
-  },
-  {
-   "label": "CnEVPost – Geely – Geely Auto sells 262,632 cars in December, sets 2027 target (1 Jan 2027)",
-   "url": "https://cnevpost.com/2027/01/01/geely-sales-dec-2026-sets-2027-sales-target/"
-  },
-  {
-   "label": "CnEVPost – Chery – Chery passes 3 million sales in 2026 (1 Jan 2027)",
-   "url": "https://cnevpost.com/2027/01/01/chery-sales-dec-2026/"
-  },
-  {
-   "label": "The Record – European banks shut online services amid AI fears (31 Dec 2026)",
-   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
-  },
-  {
-   "label": "Elsäkerhetsverket – Nya EU-regler för kommunikation mellan elbil och laddbox (28 Dec 2026)",
-   "url": "https://elsakerhetsverket.se/om-oss/nyheter-och-press/nyheter/2026/2026-12-28-nya-eu-regler-for-kommunikation-mellan-elbil-och-laddbox"
-  },
-  {
-   "label": "comemso – ISO 15118 explained, including AFIR requirements",
-   "url": "https://comemso.com/knowledge/iso-15118/"
-  },
-  {
-   "label": "Daze – ISO 15118-20: what changes for EV charging in Europe from 2027",
-   "url": "https://www.daze.eu/en/blog/iso-15118-20-ev-charging-europe-2027"
-  },
-  {
-   "label": "New York DFS – RAISE Act now in effect (1 Jan 2027)",
-   "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101"
-  },
-  {
-   "label": "Legal Desire – New York RAISE Act: what frontier AI developers must do",
-   "url": "https://legaldesire.com/new-york-raise-act-1-january-2027-frontier-ai-developers/"
-  },
-  {
-   "label": "Fstoppers – California law makes big platforms show if a photo's metadata says camera or AI (30 Dec 2026)",
-   "url": "https://fstoppers.com/legal/california-law-makes-big-platforms-show-if-photos-metadata-says-camera-or-ai-906345"
-  },
-  {
-   "label": "Mooth – ChatGPT Desktop privacy switch bypass (31 Dec 2026)",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-  },
-  {
-   "label": "OfficeChai – OpenAI admits ChatGPT Desktop sent users' code changes (1 Jan 2027)",
-   "url": "https://officechai.com/ai/openai-admits-chatgpt-desktop-sent-users-code-changes-to-its-servers-even-with-analytics-turned-off/"
-  },
-  {
-   "label": "Unite.AI – Anthropic CTO apologizes for Claude privacy lapses and launches audits",
-   "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
-  },
-  {
-   "label": "Hall Attorneys – Boswell et al. v. Anthropic, filed 30 Dec 2026",
-   "url": "https://www.hallattorneys.com/news/anthropic-class-action"
-  },
-  {
-   "label": "SpaceXSI – Grok 5 beta (31 Dec 2026)",
-   "url": "https://spacexsi.com/news/grok-5"
-  },
-  {
-   "label": "IONOS – IONOS will not participate in the EU tender for AI gigafactories (31 Dec 2026)",
-   "url": "https://www.eqs-news.com/news/corporate/ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories/8cb74b81-b06b-4d4d-ba8a-52982801fc78_en"
-  },
-  {
-   "label": "CASRAI – EU AI gigafactory large-site bids close (30 Dec 2026)",
-   "url": "https://casrai.org/news/eu-ai-gigafactory-large-site-bids-close-italy-absent-2026"
-  },
-  {
-   "label": "EuroHPC JU – Call for tenders for AI gigafactories",
-   "url": "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en"
-  },
-  {
-   "label": "OFV via NTB – 2026 ble tidenes bilår (1 Jan 2027)",
-   "url": "https://kommunikasjon.ntb.no/pressemelding/19190117/fra-brastopp-til-rekordrush-2026-ble-tidenes-bilar?lang=no"
-  },
-  {
-   "label": "LG Electronics – LG to unveil LG Onspire at CES 2027 (31 Dec 2026)",
-   "url": "https://www.lg.com/global/business/insights/mobility/news/20261231-company-lg-onspire-ai-native-mobility-ces-2027/"
-  },
-  {
-   "label": "Drive Tesla – Tesla surpasses 3,000 registered robotaxis in Texas (1 Jan 2027)",
-   "url": "https://driveteslacanada.ca/news/tesla-robotaxi-texas-3000"
-  },
-  {
-   "label": "TechCrunch – SPACs are back, and robot makers are lining up to use them (1 Jan 2027)",
-   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
-  },
-  {
-   "label": "Electrek – Tesla needs 483,900 Q4 deliveries to match its 2023 record (28 Dec 2026)",
-   "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
-  },
-  {
-   "label": "PR Newswire – Italdesign and UST at CES 2027",
-   "url": "https://www.prnewswire.com/news-releases/italdesign-and-ust-to-showcase-an-integrated-approach-to-software-defined-vehicles-at-ces-2027-302970951.html"
-  },
-  {
-   "label": "PTI – Schaeffler price increase January 2027 (22 Dec 2026)",
-   "url": "https://pti.eu/2026/schaeffler-price-increase-january-2027/"
-  },
-  {
-   "label": "The EV Report – China EV deliveries, December and full year 2026 (1 Jan 2027)",
-   "url": "https://theevreport.com/china-ev-deliveries-december-2026-full-year"
-  }
- ],
- "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
+  ],
+  "sources": [
+    {
+      "label": "EVXL – BYD sold 4.6 million cars in 2026, and exports hid a slide at home (1 Jan 2027)",
+      "url": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
+    },
+    {
+      "label": "CnEVPost – Roundup: China EV deliveries in December 2026 (1 Jan 2027)",
+      "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/"
+    },
+    {
+      "label": "TestingCatalog – SpaceXSI launches Grok 5 in closed beta (31 Dec 2026)",
+      "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/"
+    },
+    {
+      "label": "9to5Mac – Grok 5 beta access (31 Dec 2026)",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+    },
+    {
+      "label": "MLQ.ai – SpaceX Super Intelligence launches Grok 5 beta with 50% API discount (31 Dec 2026)",
+      "url": "https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/"
+    },
+    {
+      "label": "InsideEVs – EU makes card payment mandatory at older fast chargers (30 Dec 2026)",
+      "url": "https://insideevs.com/news/820431/eu-mandatory-fast-charger-card/"
+    },
+    {
+      "label": "Nationale Leitstelle Ladeinfrastruktur – AFIR overview (Oct 2026)",
+      "url": "https://nationale-leitstelle.de/en/bestand-ausbau/afir/"
+    },
+    {
+      "label": "Börskollen – Snart slipper du appen vid snabbladdaren (28 Dec 2026)",
+      "url": "https://www.borskollen.se/nyheter/27/snart-slipper-du-appen-vid-snabbladdaren-och-fem-till-nyheter-for-bilister"
+    },
+    {
+      "label": "IONOS via EQS – IONOS will not participate in the EU tender for AI gigafactories (31 Dec 2026)",
+      "url": "https://www.tradingview.com/news/eqs:290e5d9c1094b:0-ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories/"
+    },
+    {
+      "label": "SiliconANGLE – FCC approves Starcloud's 88,000 data-centre satellites (31 Dec 2026)",
+      "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/"
+    },
+    {
+      "label": "Xcel Energy – Form 8-K (31 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm"
+    },
+    {
+      "label": "R&D World – NIH targets research fraud as AI flags hundreds of papers (31 Dec 2026)",
+      "url": "https://www.rdworldonline.com/nih-research-fraud-ai-screening/"
+    },
+    {
+      "label": "Dealroom – Manifold AI raises 45M dollar Series A1 at 1B dollar valuation (31 Dec 2026)",
+      "url": "https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/"
+    },
+    {
+      "label": "IBTimes UK – Anthropic sued over Claude Desktop computer inspections (31 Dec 2026)",
+      "url": "https://www.ibtimes.co.uk/anthropic-sued-claude-subscribers-computer-inspections-1842237"
+    },
+    {
+      "label": "Daily Caller – Anthropic class action over desktop privacy (31 Dec 2026)",
+      "url": "https://dailycaller.com/2026/12/31/anthropic-class-action-lawsuit-desktop-privacy-claude-artificial-intelligence/"
+    },
+    {
+      "label": "Företagarna – Nya lagar och regler från årsskiftet 2026/2027 (16 Dec 2026)",
+      "url": "https://www.foretagarna.se/nyheter/riks/2026/december/nya-lagar-och-regler-fran-arsskiftet-20262027/"
+    },
+    {
+      "label": "Hurbra – Nya lagar och regler 1 januari 2027 (31 Dec 2026)",
+      "url": "https://hurbra.se/nya-lagar-1-januari-2027/"
+    }
+  ],
+  "note": "All summaries are paraphrased. Benchmark figures are vendor-reported."
 }
